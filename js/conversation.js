@@ -239,7 +239,7 @@ function render() {
 
 async function init() {
   if (window.APP_CONFIG && APP_CONFIG.siteTitle) {
-    document.getElementById("siteTitle").textContent = APP_CONFIG.siteTitle;
+    document.querySelector("#siteTitle a").textContent = APP_CONFIG.siteTitle;
   }
   const id = qs("id");
   if (!id) {

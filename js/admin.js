@@ -640,25 +640,25 @@ async function handlePublish() {
       segments: item.segments
     };
 
-    log(logId, "Fetching current conversation index…");
-    const existing = await gh.getFile("data/conversations.json");
-    let indexArr = [];
-    if (existing) {
-      try { indexArr = JSON.parse(existing.content); } catch { indexArr = []; }
-    }
     const indexEntry = { id, title, date, duration: item.duration, summary, topics: topics.map((t) => t.name) };
-    const existingIdx = indexArr.findIndex((e) => e.id === id);
-    if (existingIdx >= 0) indexArr[existingIdx] = indexEntry;
-    else indexArr.push(indexEntry);
-
-    const files = [
-      ...audioFileEntries,
-      { path: `data/conversations/${id}.json`, base64: utf8ToBase64(JSON.stringify(detail, null, 2)) },
-      { path: "data/conversations.json", base64: utf8ToBase64(JSON.stringify(indexArr, null, 2)) }
-    ];
-
     const commitMsg = isExistingEdit ? `Update conversation: ${title}` : `Add conversation: ${title}`;
-    const sha = await gh.commitFiles(files, commitMsg, (m) => log(logId, m));
+
+    const sha = await gh.commitWithIndexUpdate({
+      staticFiles: [
+        ...audioFileEntries,
+        { path: `data/conversations/${id}.json`, base64: utf8ToBase64(JSON.stringify(detail, null, 2)) }
+      ],
+      indexPath: "data/conversations.json",
+      // Re-run against a freshly re-fetched index on every retry, so a
+      // conversation someone else published in the meantime isn't lost.
+      updateIndex: (currentArr) => {
+        const idx = currentArr.findIndex((e) => e.id === id);
+        if (idx >= 0) { const copy = currentArr.slice(); copy[idx] = indexEntry; return copy; }
+        return [...currentArr, indexEntry];
+      },
+      message: commitMsg,
+      onProgress: (m) => log(logId, m)
+    });
     log(logId, `Published. Commit ${sha.slice(0, 7)}.`, "ok");
     log(logId, "GitHub Pages may take a minute to rebuild before it shows up live.", "ok");
 
@@ -718,6 +718,6 @@ document.getElementById("cancelReviewBtn").addEventListener("click", handleCance
 wireDropzone();
 
 if (window.APP_CONFIG && APP_CONFIG.siteTitle) {
-  document.getElementById("siteTitle").textContent = APP_CONFIG.siteTitle;
+  document.querySelector("#siteTitle a").textContent = APP_CONFIG.siteTitle;
 }
 determineInitialView();
