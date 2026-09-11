@@ -1,0 +1,4771 @@
+{
+  "id": "2026-03-16-artandsoul-51de05",
+  "title": "ArtandSoul",
+  "date": "2026-03-16",
+  "duration": 2567.916,
+  "audio": [
+    "audio/2026-03-16-artandsoul-51de05.part0.mp3",
+    "audio/2026-03-16-artandsoul-51de05.part1.mp3",
+    "audio/2026-03-16-artandsoul-51de05.part2.mp3"
+  ],
+  "audioFilename": "artandsoul-2026-03-16.mp3",
+  "summary": "The friends discuss the intersection of art and sports, exploring the meaning and emotional impact of both. They delve into personal experiences and opinions about what constitutes art, the role of skill and practice, and the subjective nature of artistic expression.",
+  "topics": [
+    {
+      "name": "meaning in art",
+      "timestamps": [
+        0,
+        18
+      ]
+    },
+    {
+      "name": "defining personal goals",
+      "timestamps": [
+        24,
+        30
+      ]
+    },
+    {
+      "name": "soccer as art",
+      "timestamps": [
+        43,
+        46
+      ]
+    },
+    {
+      "name": "artistic expression and skill",
+      "timestamps": [
+        54,
+        59
+      ]
+    },
+    {
+      "name": "emotional impact of sports",
+      "timestamps": [
+        8,
+        14
+      ]
+    },
+    {
+      "name": "flow state in performance",
+      "timestamps": [
+        8,
+        43
+      ]
+    },
+    {
+      "name": "AI and creativity",
+      "timestamps": [
+        22,
+        30
+      ]
+    },
+    {
+      "name": "failure as a learning tool",
+      "timestamps": [
+        40,
+        46
+      ]
+    },
+    {
+      "name": "education vs. degree",
+      "timestamps": [
+        14,
+        34
+      ]
+    },
+    {
+      "name": "individual paths in life",
+      "timestamps": [
+        18,
+        27
+      ]
+    },
+    {
+      "name": "humility in achievement",
+      "timestamps": [
+        14,
+        46
+      ]
+    },
+    {
+      "name": "artistic innovation",
+      "timestamps": [
+        22,
+        34
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": "Because he wanted to be an artist, and so he, I'm not sure if you know, but you're right, his paintings technically were actually good."
+    },
+    {
+      "start": 8,
+      "end": 14,
+      "text": "But the thing was, he didn't get accepted because his paintings were so lifeless."
+    },
+    {
+      "start": 14,
+      "end": 18,
+      "text": "Even though it was like technically good, it just looked dead."
+    },
+    {
+      "start": 18,
+      "end": 22,
+      "text": "And like, so meaning has art. Art has meaning, right?"
+    },
+    {
+      "start": 22,
+      "end": 24,
+      "text": "And yeah, no, I still agree with that."
+    },
+    {
+      "start": 24,
+      "end": 27,
+      "text": "And that other thing where it's, well, what are you going to be?"
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "text": "You know, what do you want for yourself? Well, maybe that's too hard of a question."
+    },
+    {
+      "start": 30,
+      "end": 34,
+      "text": "What don't you want for yourself? And like, people could definitely think of those things."
+    },
+    {
+      "start": 34,
+      "end": 40,
+      "text": "Like when you ask people what they want to do, like something my dad started doing is saying, what don't you want to do?"
+    },
+    {
+      "start": 40,
+      "end": 43,
+      "text": "You know what I mean? Like you ask my sister, like, what do you want to do?"
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "text": "She's like, I don't know. She went into poli-sci eventually."
+    },
+    {
+      "start": 46,
+      "end": 51,
+      "text": "But then he asked her, what do you not want to do? I don't want to be a physicist."
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "text": "I figured that one out."
+    },
+    {
+      "start": 54,
+      "end": 56,
+      "text": "You know what I mean? Like you narrow it down that way."
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "text": "And honestly, it's a good way to find out what you do want to do."
+    },
+    {
+      "start": 58,
+      "end": 59,
+      "text": "I think so too."
+    },
+    {
+      "start": 59,
+      "end": 60,
+      "text": "Because like, yeah."
+    },
+    {
+      "start": 60,
+      "end": 63,
+      "text": "Well, you said it because you indirectly figure out your priorities."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "text": "Like maybe if you, hey guys, maybe if you think about like in the future, the, what?"
+    },
+    {
+      "start": 72,
+      "end": 74,
+      "text": "Is that a Grammy nomination?"
+    },
+    {
+      "start": 74,
+      "end": 75,
+      "text": "Yeah."
+    },
+    {
+      "start": 75,
+      "end": 76,
+      "text": "Yeah, do it."
+    },
+    {
+      "start": 77,
+      "end": 80,
+      "text": "What is that?"
+    },
+    {
+      "start": 80,
+      "end": 82,
+      "text": "It's a digital recorder."
+    },
+    {
+      "start": 82,
+      "end": 83,
+      "text": "What are you talking about?"
+    },
+    {
+      "start": 83,
+      "end": 85,
+      "text": "We're talking about meaning in art."
+    },
+    {
+      "start": 85,
+      "end": 89,
+      "text": "Oh, that's very interesting."
+    },
+    {
+      "start": 89,
+      "end": 95,
+      "text": "I couldn't, we talked about this in TOK, which I thought this topic was off script."
+    },
+    {
+      "start": 95,
+      "end": 96,
+      "text": "In TOK?"
+    },
+    {
+      "start": 96,
+      "end": 98,
+      "text": "In Theory of Knowledge in high school."
+    },
+    {
+      "start": 98,
+      "end": 102,
+      "text": "We consider ballet art, and people consider ballet also a sport."
+    },
+    {
+      "start": 102,
+      "end": 104,
+      "text": "But would you consider soccer an art?"
+    },
+    {
+      "start": 104,
+      "end": 105,
+      "text": "Yes."
+    },
+    {
+      "start": 105,
+      "end": 106,
+      "text": "You would consider it an art?"
+    },
+    {
+      "start": 106,
+      "end": 107,
+      "text": "Absolutely."
+    },
+    {
+      "start": 107,
+      "end": 108,
+      "text": "Yeah."
+    },
+    {
+      "start": 108,
+      "end": 109,
+      "text": "Soccer is my art in the center of time."
+    },
+    {
+      "start": 109,
+      "end": 115,
+      "text": "Like the reason I'm having so many artistic thoughts right now is because I'm devoid of my soccer art."
+    },
+    {
+      "start": 115,
+      "end": 118,
+      "text": "At first glance, I was like, no, soccer isn't an art."
+    },
+    {
+      "start": 118,
+      "end": 119,
+      "text": "Soccer is a sport."
+    },
+    {
+      "start": 119,
+      "end": 123,
+      "text": "But I don't know why we kind of split a line between sport and art."
+    },
+    {
+      "start": 123,
+      "end": 124,
+      "text": "Like I think they can't be."
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "text": "Yeah, they're the same."
+    },
+    {
+      "start": 125,
+      "end": 126,
+      "text": "They can't."
+    },
+    {
+      "start": 126,
+      "end": 127,
+      "text": "But I don't think all of us can."
+    },
+    {
+      "start": 127,
+      "end": 130,
+      "text": "Well, I think name one sport that isn't an art at the highest level."
+    },
+    {
+      "start": 130,
+      "end": 131,
+      "text": "Do you agree?"
+    },
+    {
+      "start": 131,
+      "end": 134,
+      "text": "No, I mean, there is one thing."
+    },
+    {
+      "start": 134,
+      "end": 137,
+      "text": "They have to be somewhat different or else we wouldn't have two words for them."
+    },
+    {
+      "start": 137,
+      "end": 138,
+      "text": "That's not true."
+    },
+    {
+      "start": 138,
+      "end": 139,
+      "text": "Wait, yes, it is."
+    },
+    {
+      "start": 139,
+      "end": 140,
+      "text": "Hold on."
+    },
+    {
+      "start": 140,
+      "end": 141,
+      "text": "Exactly."
+    },
+    {
+      "start": 141,
+      "end": 142,
+      "text": "I'm so—"
+    },
+    {
+      "start": 142,
+      "end": 143,
+      "text": "No, no."
+    },
+    {
+      "start": 143,
+      "end": 147,
+      "text": "They represent different ideas of the same facets, but I think all of the sports are also arts."
+    },
+    {
+      "start": 147,
+      "end": 148,
+      "text": "They could be, yeah."
+    },
+    {
+      "start": 148,
+      "end": 149,
+      "text": "No, they could be, yeah."
+    },
+    {
+      "start": 149,
+      "end": 150,
+      "text": "At the highest level."
+    },
+    {
+      "start": 150,
+      "end": 151,
+      "text": "At the highest level."
+    },
+    {
+      "start": 151,
+      "end": 152,
+      "text": "Yeah."
+    },
+    {
+      "start": 152,
+      "end": 153,
+      "text": "I guess you could say that."
+    },
+    {
+      "start": 153,
+      "end": 156,
+      "text": "But then at a lower level, they're not art?"
+    },
+    {
+      "start": 156,
+      "end": 157,
+      "text": "Yes."
+    },
+    {
+      "start": 157,
+      "end": 160,
+      "text": "If you play soccer casually and you don't care—"
+    },
+    {
+      "start": 160,
+      "end": 161,
+      "text": "Is that an art now?"
+    },
+    {
+      "start": 161,
+      "end": 164,
+      "text": "I don't think you're doing it as an artistic release, but I am."
+    },
+    {
+      "start": 164,
+      "end": 166,
+      "text": "And it's not that I have such a high level."
+    },
+    {
+      "start": 166,
+      "end": 173,
+      "text": "It's just that I know enough to say this is like—to look at the little nuances of my movements and say,"
+    },
+    {
+      "start": 173,
+      "end": 177,
+      "text": "this is—or watch a professional game and go, this is beautiful."
+    },
+    {
+      "start": 177,
+      "end": 185,
+      "text": "The nuances of that movement, what you've done, that little thing that other people do slightly differently is artistic."
+    },
+    {
+      "start": 185,
+      "end": 189,
+      "text": "As in, is it up to the person who's doing it to the child?"
+    },
+    {
+      "start": 189,
+      "end": 191,
+      "text": "I would say it's in the eye of the beholder."
+    },
+    {
+      "start": 191,
+      "end": 193,
+      "text": "Not in the eye of the seer?"
+    },
+    {
+      "start": 193,
+      "end": 194,
+      "text": "Or the watcher?"
+    },
+    {
+      "start": 194,
+      "end": 196,
+      "text": "Wait, the beholder is the watcher, right?"
+    },
+    {
+      "start": 196,
+      "end": 197,
+      "text": "No."
+    },
+    {
+      "start": 197,
+      "end": 198,
+      "text": "I think, yeah."
+    },
+    {
+      "start": 198,
+      "end": 201,
+      "text": "Is the art determined by you playing soccer or by someone watching the soccer game?"
+    },
+    {
+      "start": 201,
+      "end": 202,
+      "text": "Well, for—"
+    },
+    {
+      "start": 202,
+      "end": 203,
+      "text": "Or both?"
+    },
+    {
+      "start": 203,
+      "end": 206,
+      "text": "Wouldn't they, at the highest level, wouldn't they just both collide?"
+    },
+    {
+      "start": 206,
+      "end": 207,
+      "text": "It's both, yeah."
+    },
+    {
+      "start": 207,
+      "end": 208,
+      "text": "Like, when I watch—"
+    },
+    {
+      "start": 208,
+      "end": 209,
+      "text": "Just a thought."
+    },
+    {
+      "start": 209,
+      "end": 215,
+      "text": "When I watch, I perceive art, but also when I play, I try to—that's how I release my art, right?"
+    },
+    {
+      "start": 215,
+      "end": 217,
+      "text": "It's how I express myself."
+    },
+    {
+      "start": 217,
+      "end": 223,
+      "text": "So you clearly seem very adamant about this, but if someone were to say, I don't believe soccer is an art, then we can agree to disagree."
+    },
+    {
+      "start": 223,
+      "end": 225,
+      "text": "No, then I would argue that they don't—"
+    },
+    {
+      "start": 225,
+      "end": 226,
+      "text": "So you think you're right."
+    },
+    {
+      "start": 226,
+      "end": 227,
+      "text": "They don't understand sport."
+    },
+    {
+      "start": 227,
+      "end": 228,
+      "text": "Yeah."
+    },
+    {
+      "start": 228,
+      "end": 229,
+      "text": "I mean, I think all sports are arts."
+    },
+    {
+      "start": 229,
+      "end": 230,
+      "text": "Yeah."
+    },
+    {
+      "start": 230,
+      "end": 233,
+      "text": "I mean, I think plenty, plenty of things that people don't consider arts are arts."
+    },
+    {
+      "start": 233,
+      "end": 235,
+      "text": "But you're saying this as a statement."
+    },
+    {
+      "start": 235,
+      "end": 236,
+      "text": "I mean, it's my opinion."
+    },
+    {
+      "start": 236,
+      "end": 237,
+      "text": "So it is—"
+    },
+    {
+      "start": 237,
+      "end": 239,
+      "text": "But I wouldn't say agree to disagree."
+    },
+    {
+      "start": 239,
+      "end": 243,
+      "text": "I would try to convince them, because I think that anybody can see it if we give them the right answer."
+    },
+    {
+      "start": 243,
+      "end": 247,
+      "text": "How is sport not—at the highest level, how is sport not an art?"
+    },
+    {
+      "start": 247,
+      "end": 249,
+      "text": "Like, where are you coming from there?"
+    },
+    {
+      "start": 249,
+      "end": 252,
+      "text": "I think at just, like, first glance, I'm like, no, I don't think it's an art."
+    },
+    {
+      "start": 252,
+      "end": 253,
+      "text": "It's, like, an activity."
+    },
+    {
+      "start": 253,
+      "end": 254,
+      "text": "It's something that I'm doing."
+    },
+    {
+      "start": 254,
+      "end": 255,
+      "text": "I'm working out."
+    },
+    {
+      "start": 255,
+      "end": 256,
+      "text": "But what is it?"
+    },
+    {
+      "start": 256,
+      "end": 257,
+      "text": "Yeah, I was about to ask that."
+    },
+    {
+      "start": 257,
+      "end": 260,
+      "text": "Then we also talk about, like, oh, define art."
+    },
+    {
+      "start": 260,
+      "end": 261,
+      "text": "We really struggle with that."
+    },
+    {
+      "start": 261,
+      "end": 263,
+      "text": "I don't think I can give you a definition of art right now."
+    },
+    {
+      "start": 263,
+      "end": 267,
+      "text": "See, most people think, like, paintings and stuff, but that would be, like, visual art."
+    },
+    {
+      "start": 267,
+      "end": 268,
+      "text": "That's just fine art."
+    },
+    {
+      "start": 268,
+      "end": 269,
+      "text": "But that's also just an activity, right?"
+    },
+    {
+      "start": 269,
+      "end": 270,
+      "text": "You just paint."
+    },
+    {
+      "start": 270,
+      "end": 271,
+      "text": "Like, I can paint."
+    },
+    {
+      "start": 271,
+      "end": 272,
+      "text": "But am I doing art when I—"
+    },
+    {
+      "start": 272,
+      "end": 273,
+      "text": "Like, high key, no."
+    },
+    {
+      "start": 273,
+      "end": 274,
+      "text": "I'm not doing art when I paint."
+    },
+    {
+      "start": 274,
+      "end": 275,
+      "text": "I'm shit at painting."
+    },
+    {
+      "start": 275,
+      "end": 276,
+      "text": "Yeah, me neither, bro."
+    },
+    {
+      "start": 276,
+      "end": 278,
+      "text": "I'm not touching my soul."
+    },
+    {
+      "start": 278,
+      "end": 280,
+      "text": "But when I play soccer, I high key am."
+    },
+    {
+      "start": 280,
+      "end": 281,
+      "text": "And so that's the whole point."
+    },
+    {
+      "start": 281,
+      "end": 283,
+      "text": "Like, art is thought-provoking."
+    },
+    {
+      "start": 283,
+      "end": 287,
+      "text": "Like, art is supposed to get you to think about stuff or make you feel emotions."
+    },
+    {
+      "start": 287,
+      "end": 291,
+      "text": "Like, they say, oh, art makes the uncomfortable uncomfortable and the comfortable uncomfortable."
+    },
+    {
+      "start": 291,
+      "end": 292,
+      "text": "Something along those lines."
+    },
+    {
+      "start": 292,
+      "end": 293,
+      "text": "Yeah."
+    },
+    {
+      "start": 293,
+      "end": 299,
+      "text": "So, yeah, I guess you could say that if a sport evokes emotions from you, then it's considered art."
+    },
+    {
+      "start": 300,
+      "end": 302,
+      "text": "I don't think he's narrowing it down for that."
+    },
+    {
+      "start": 302,
+      "end": 303,
+      "text": "I don't know."
+    },
+    {
+      "start": 303,
+      "end": 304,
+      "text": "I don't know about—"
+    },
+    {
+      "start": 304,
+      "end": 305,
+      "text": "Right, because—"
+    },
+    {
+      "start": 305,
+      "end": 306,
+      "text": "I don't know if it's about emotion, though."
+    },
+    {
+      "start": 306,
+      "end": 308,
+      "text": "Because, like, if I go to a soccer game and I don't care."
+    },
+    {
+      "start": 308,
+      "end": 312,
+      "text": "Like, my sister, I took her to—I dragged her to a soccer game, and she ended up really liking it."
+    },
+    {
+      "start": 312,
+      "end": 314,
+      "text": "But the point was just that, like, she was having fun, you know?"
+    },
+    {
+      "start": 314,
+      "end": 316,
+      "text": "Like, it's emotion, but, like, she was having fun."
+    },
+    {
+      "start": 316,
+      "end": 317,
+      "text": "Wait, she went where?"
+    },
+    {
+      "start": 317,
+      "end": 320,
+      "text": "Like, we went to Toronto last year, and I was like, oh, my gosh."
+    },
+    {
+      "start": 320,
+      "end": 322,
+      "text": "She was, like, playing, like, tonight."
+    },
+    {
+      "start": 322,
+      "end": 323,
+      "text": "Oh, nice."
+    },
+    {
+      "start": 323,
+      "end": 326,
+      "text": "So we went to the Toronto game, and it was, like, it was fun."
+    },
+    {
+      "start": 326,
+      "end": 327,
+      "text": "My sister had fun."
+    },
+    {
+      "start": 327,
+      "end": 328,
+      "text": "Right."
+    },
+    {
+      "start": 328,
+      "end": 330,
+      "text": "It's not like she could appreciate the art of the soccer game."
+    },
+    {
+      "start": 330,
+      "end": 331,
+      "text": "Right, right, right, right."
+    },
+    {
+      "start": 331,
+      "end": 332,
+      "text": "She was just having fun."
+    },
+    {
+      "start": 332,
+      "end": 336,
+      "text": "In a way, it evoked emotion, but I wouldn't say that she appreciated the art."
+    },
+    {
+      "start": 336,
+      "end": 337,
+      "text": "Right."
+    },
+    {
+      "start": 337,
+      "end": 343,
+      "text": "So art would be probably one of many qualities that would define the art we're talking about in sports."
+    },
+    {
+      "start": 343,
+      "end": 346,
+      "text": "See, but we're not sure—I don't think we're sure of the other qualities."
+    },
+    {
+      "start": 346,
+      "end": 347,
+      "text": "I mean, I guess we agree with you."
+    },
+    {
+      "start": 347,
+      "end": 348,
+      "text": "Of what?"
+    },
+    {
+      "start": 348,
+      "end": 350,
+      "text": "Like, so art at the highest level."
+    },
+    {
+      "start": 350,
+      "end": 351,
+      "text": "Yeah."
+    },
+    {
+      "start": 351,
+      "end": 353,
+      "text": "So in sport, like, what could that be?"
+    },
+    {
+      "start": 353,
+      "end": 357,
+      "text": "I mean, in some real sense, you can't even—you can't even—you can consciously point it,"
+    },
+    {
+      "start": 357,
+      "end": 360,
+      "text": "but there's some unconscious element to it, too, right?"
+    },
+    {
+      "start": 360,
+      "end": 361,
+      "text": "Because when you're—"
+    },
+    {
+      "start": 361,
+      "end": 362,
+      "text": "So is every art."
+    },
+    {
+      "start": 362,
+      "end": 364,
+      "text": "Every art has an unconscious element, right?"
+    },
+    {
+      "start": 364,
+      "end": 365,
+      "text": "Oh!"
+    },
+    {
+      "start": 365,
+      "end": 367,
+      "text": "When you watch an emotive—exactly, an emotive film, right?"
+    },
+    {
+      "start": 367,
+      "end": 368,
+      "text": "Yeah."
+    },
+    {
+      "start": 368,
+      "end": 371,
+      "text": "They build a story, and it touches you in a particular way."
+    },
+    {
+      "start": 371,
+      "end": 374,
+      "text": "Okay, thank you."
+    },
+    {
+      "start": 374,
+      "end": 376,
+      "text": "Are you going to lunch?"
+    },
+    {
+      "start": 376,
+      "end": 377,
+      "text": "Okay."
+    },
+    {
+      "start": 377,
+      "end": 378,
+      "text": "When?"
+    },
+    {
+      "start": 378,
+      "end": 379,
+      "text": "1230?"
+    },
+    {
+      "start": 379,
+      "end": 381,
+      "text": "She would hold the book like I was going to die."
+    },
+    {
+      "start": 381,
+      "end": 383,
+      "text": "That's just because she didn't want to—"
+    },
+    {
+      "start": 383,
+      "end": 384,
+      "text": "Nice backpack."
+    },
+    {
+      "start": 385,
+      "end": 387,
+      "text": "What's it do?"
+    },
+    {
+      "start": 387,
+      "end": 389,
+      "text": "What major is she in?"
+    },
+    {
+      "start": 389,
+      "end": 391,
+      "text": "She's in arts."
+    },
+    {
+      "start": 391,
+      "end": 393,
+      "text": "She's going to be an international development, I think."
+    },
+    {
+      "start": 393,
+      "end": 394,
+      "text": "Oh, okay, okay."
+    },
+    {
+      "start": 394,
+      "end": 396,
+      "text": "I'm not sure she knows yet, but yeah."
+    },
+    {
+      "start": 396,
+      "end": 397,
+      "text": "Okay."
+    },
+    {
+      "start": 397,
+      "end": 398,
+      "text": "Anyway."
+    },
+    {
+      "start": 398,
+      "end": 399,
+      "text": "Anyway."
+    },
+    {
+      "start": 399,
+      "end": 401,
+      "text": "So, yeah, I think—"
+    },
+    {
+      "start": 401,
+      "end": 403,
+      "text": "You don't think it's conscious?"
+    },
+    {
+      "start": 403,
+      "end": 404,
+      "text": "I don't—I mean—"
+    },
+    {
+      "start": 404,
+      "end": 405,
+      "text": "Because here's the thing."
+    },
+    {
+      "start": 405,
+      "end": 410,
+      "text": "You do art—you're playing soccer, and you're performing to the best—see, okay, so what"
+    },
+    {
+      "start": 410,
+      "end": 411,
+      "text": "does that mean?"
+    },
+    {
+      "start": 411,
+      "end": 413,
+      "text": "You're performing to the best of your ability."
+    },
+    {
+      "start": 414,
+      "end": 416,
+      "text": "Because this is the thing."
+    },
+    {
+      "start": 416,
+      "end": 417,
+      "text": "This is the difference."
+    },
+    {
+      "start": 417,
+      "end": 422,
+      "text": "When you have art and when you have sport, in sport, again, it's like man-made."
+    },
+    {
+      "start": 422,
+      "end": 423,
+      "text": "It's one of those absolute things."
+    },
+    {
+      "start": 423,
+      "end": 426,
+      "text": "You can win, you can lose, you can drop, right?"
+    },
+    {
+      "start": 426,
+      "end": 430,
+      "text": "And when the ball crosses the line, which is an objective thing, you gain a point, right?"
+    },
+    {
+      "start": 430,
+      "end": 434,
+      "text": "And so in that way, we have—in that way, that's the goal."
+    },
+    {
+      "start": 434,
+      "end": 437,
+      "text": "And so the closer you get to that goal, the better you're playing, right?"
+    },
+    {
+      "start": 437,
+      "end": 441,
+      "text": "So we have some criteria about what a good performance is."
+    },
+    {
+      "start": 441,
+      "end": 445,
+      "text": "But if I ignore all the technical—"
+    },
+    {
+      "start": 445,
+      "end": 446,
+      "text": "Right, right, right, right, right."
+    },
+    {
+      "start": 446,
+      "end": 449,
+      "text": "Like, imagine, like—what is it called?"
+    },
+    {
+      "start": 449,
+      "end": 450,
+      "text": "Mangolian throat singing, right?"
+    },
+    {
+      "start": 450,
+      "end": 453,
+      "text": "Which we know nothing about the technical aspects of."
+    },
+    {
+      "start": 453,
+      "end": 455,
+      "text": "We don't know what makes it nice."
+    },
+    {
+      "start": 455,
+      "end": 457,
+      "text": "We don't know what not nice sounds like."
+    },
+    {
+      "start": 457,
+      "end": 460,
+      "text": "Just think about, like, if you heard five different ones, right?"
+    },
+    {
+      "start": 460,
+      "end": 462,
+      "text": "And they were all, like, okay."
+    },
+    {
+      "start": 462,
+      "end": 464,
+      "text": "Like, it's not about who did it better."
+    },
+    {
+      "start": 464,
+      "end": 467,
+      "text": "It's just about who, like, touched their soul more, you know what I mean?"
+    },
+    {
+      "start": 467,
+      "end": 468,
+      "text": "Right, right."
+    },
+    {
+      "start": 468,
+      "end": 477,
+      "text": "Just like in soccer, like, the best performance isn't necessarily the one that it does what people would consider the best for the game."
+    },
+    {
+      "start": 477,
+      "end": 479,
+      "text": "It's the one that touches the soul."
+    },
+    {
+      "start": 479,
+      "end": 480,
+      "text": "Right, okay, okay."
+    },
+    {
+      "start": 480,
+      "end": 481,
+      "text": "So let's say—"
+    },
+    {
+      "start": 481,
+      "end": 483,
+      "text": "It's the most artistic expression."
+    },
+    {
+      "start": 483,
+      "end": 484,
+      "text": "Oftentimes, I think they collide."
+    },
+    {
+      "start": 484,
+      "end": 490,
+      "text": "And I think when you are able to touch your soul, you're actually able to, like, interact with the way around you."
+    },
+    {
+      "start": 490,
+      "end": 492,
+      "text": "That ends up being really good for the sport, too."
+    },
+    {
+      "start": 492,
+      "end": 493,
+      "text": "Right, right, right, right."
+    },
+    {
+      "start": 493,
+      "end": 496,
+      "text": "But I think there's a distinction between the two."
+    },
+    {
+      "start": 497,
+      "end": 498,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 498,
+      "end": 502,
+      "text": "I mean, I guess what I thought of it was, like, highest level."
+    },
+    {
+      "start": 502,
+      "end": 503,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 503,
+      "end": 507,
+      "text": "You touch your soul no matter, like, best performance."
+    },
+    {
+      "start": 507,
+      "end": 508,
+      "text": "Like what you said."
+    },
+    {
+      "start": 508,
+      "end": 509,
+      "text": "So I agree with you there."
+    },
+    {
+      "start": 509,
+      "end": 510,
+      "text": "Yeah."
+    },
+    {
+      "start": 510,
+      "end": 511,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 511,
+      "end": 512,
+      "text": "So let's go with that, then."
+    },
+    {
+      "start": 512,
+      "end": 513,
+      "text": "Right, right."
+    },
+    {
+      "start": 513,
+      "end": 517,
+      "text": "So touching your soul, right, like, what that girl was trying to say."
+    },
+    {
+      "start": 517,
+      "end": 518,
+      "text": "Alya, yeah."
+    },
+    {
+      "start": 518,
+      "end": 519,
+      "text": "Alya?"
+    },
+    {
+      "start": 519,
+      "end": 520,
+      "text": "Yeah."
+    },
+    {
+      "start": 520,
+      "end": 522,
+      "text": "What Alya was trying to say."
+    },
+    {
+      "start": 522,
+      "end": 528,
+      "text": "What I was trying to say to her, I think, was when you watch someone play soccer, or maybe you're doing it."
+    },
+    {
+      "start": 528,
+      "end": 533,
+      "text": "And you're performing to the—when I say to the best of your—I'm using kind of your definition."
+    },
+    {
+      "start": 533,
+      "end": 534,
+      "text": "Oh, the soul thing."
+    },
+    {
+      "start": 534,
+      "end": 535,
+      "text": "The soul thing."
+    },
+    {
+      "start": 535,
+      "end": 536,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 536,
+      "end": 537,
+      "text": "The soul thing."
+    },
+    {
+      "start": 537,
+      "end": 544,
+      "text": "So when you're doing the best of your performance, which is that soul thing, like, sure, you could consciously figure out why that is."
+    },
+    {
+      "start": 544,
+      "end": 548,
+      "text": "But I really think there's an unconscious element to it, you know, because—"
+    },
+    {
+      "start": 548,
+      "end": 549,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 549,
+      "end": 550,
+      "text": "I don't know."
+    },
+    {
+      "start": 550,
+      "end": 551,
+      "text": "Why what is?"
+    },
+    {
+      "start": 551,
+      "end": 552,
+      "text": "Why I'm performing the best?"
+    },
+    {
+      "start": 552,
+      "end": 555,
+      "text": "No, just why is it touching your soul?"
+    },
+    {
+      "start": 555,
+      "end": 556,
+      "text": "Oh."
+    },
+    {
+      "start": 556,
+      "end": 557,
+      "text": "You know—"
+    },
+    {
+      "start": 557,
+      "end": 558,
+      "text": "You can't explain it."
+    },
+    {
+      "start": 558,
+      "end": 559,
+      "text": "Right."
+    },
+    {
+      "start": 559,
+      "end": 560,
+      "text": "And we shouldn't try to."
+    },
+    {
+      "start": 560,
+      "end": 561,
+      "text": "It's magical."
+    },
+    {
+      "start": 561,
+      "end": 562,
+      "text": "No, and you shouldn't try to."
+    },
+    {
+      "start": 562,
+      "end": 563,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 563,
+      "end": 564,
+      "text": "That's what I was writing."
+    },
+    {
+      "start": 564,
+      "end": 565,
+      "text": "And it's magical, you know."
+    },
+    {
+      "start": 565,
+      "end": 567,
+      "text": "And just think of other things because the more you—"
+    },
+    {
+      "start": 567,
+      "end": 568,
+      "text": "And it's also—"
+    },
+    {
+      "start": 568,
+      "end": 569,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 569,
+      "end": 570,
+      "text": "It's so weird."
+    },
+    {
+      "start": 570,
+      "end": 571,
+      "text": "It's so big."
+    },
+    {
+      "start": 571,
+      "end": 572,
+      "text": "And here's the thing."
+    },
+    {
+      "start": 572,
+      "end": 574,
+      "text": "Here's how you know that it's touching your soul."
+    },
+    {
+      "start": 575,
+      "end": 581,
+      "text": "Like, tell me what you think of this, but kind of like everything else, you don't worry about anything else."
+    },
+    {
+      "start": 581,
+      "end": 584,
+      "text": "It's a flow, some sort of flow thing, and you're in the present."
+    },
+    {
+      "start": 584,
+      "end": 588,
+      "text": "You're in the present, you know, and time flies."
+    },
+    {
+      "start": 588,
+      "end": 590,
+      "text": "You're having an IU moment."
+    },
+    {
+      "start": 592,
+      "end": 593,
+      "text": "Yeah."
+    },
+    {
+      "start": 593,
+      "end": 594,
+      "text": "Yeah."
+    },
+    {
+      "start": 594,
+      "end": 597,
+      "text": "But that's a lovely feeling, you know, and you should try to explain that."
+    },
+    {
+      "start": 597,
+      "end": 600,
+      "text": "And we see that unconsciously sometimes, right?"
+    },
+    {
+      "start": 600,
+      "end": 602,
+      "text": "So imagine, like, you know, the Pilo erection?"
+    },
+    {
+      "start": 602,
+      "end": 604,
+      "text": "So you see something really great and you get goosebumps."
+    },
+    {
+      "start": 604,
+      "end": 606,
+      "text": "Yeah, the Grand Canyon."
+    },
+    {
+      "start": 606,
+      "end": 607,
+      "text": "Pardon?"
+    },
+    {
+      "start": 607,
+      "end": 608,
+      "text": "The Grand Canyon."
+    },
+    {
+      "start": 609,
+      "end": 610,
+      "text": "Wait, whoa."
+    },
+    {
+      "start": 610,
+      "end": 612,
+      "text": "But that's that same thing."
+    },
+    {
+      "start": 612,
+      "end": 613,
+      "text": "Yeah."
+    },
+    {
+      "start": 613,
+      "end": 614,
+      "text": "That's that same thing."
+    },
+    {
+      "start": 614,
+      "end": 615,
+      "text": "Yeah."
+    },
+    {
+      "start": 615,
+      "end": 618,
+      "text": "Maybe, well, maybe it isn't art, but it's still that—"
+    },
+    {
+      "start": 618,
+      "end": 620,
+      "text": "No, it's like the grandiosity of nature."
+    },
+    {
+      "start": 620,
+      "end": 621,
+      "text": "That's right."
+    },
+    {
+      "start": 621,
+      "end": 622,
+      "text": "It still touches your soul in some way."
+    },
+    {
+      "start": 622,
+      "end": 624,
+      "text": "And you can't—and that's unconscious."
+    },
+    {
+      "start": 624,
+      "end": 626,
+      "text": "And it's also kind of humbling, right?"
+    },
+    {
+      "start": 626,
+      "end": 628,
+      "text": "Especially with the grandiosity of nature, we see it."
+    },
+    {
+      "start": 628,
+      "end": 630,
+      "text": "But also when you—"
+    },
+    {
+      "start": 630,
+      "end": 632,
+      "text": "Whoa, this is going to sound so religious."
+    },
+    {
+      "start": 632,
+      "end": 633,
+      "text": "Oh, my gosh."
+    },
+    {
+      "start": 633,
+      "end": 634,
+      "text": "Go for it."
+    },
+    {
+      "start": 634,
+      "end": 639,
+      "text": "But when—like, I remember last season, my last season that I played at soccer in high school,"
+    },
+    {
+      "start": 639,
+      "end": 641,
+      "text": "I did so, so well."
+    },
+    {
+      "start": 641,
+      "end": 644,
+      "text": "And I literally played, like, the best season of my life, like, by far."
+    },
+    {
+      "start": 644,
+      "end": 645,
+      "text": "I was so good."
+    },
+    {
+      "start": 645,
+      "end": 646,
+      "text": "I was, like, the star of the team."
+    },
+    {
+      "start": 646,
+      "end": 647,
+      "text": "That's amazing."
+    },
+    {
+      "start": 647,
+      "end": 648,
+      "text": "All this shit."
+    },
+    {
+      "start": 648,
+      "end": 649,
+      "text": "Whatever."
+    },
+    {
+      "start": 649,
+      "end": 655,
+      "text": "But, like, the point was I remember, like, I remember there was this, like, famous player,"
+    },
+    {
+      "start": 655,
+      "end": 656.3200000524521,
+      "text": "Neymar, you know Neymar?"
+    },
+    {
+      "start": 656.3200000524521,
+      "end": 657.1600000858307,
+      "text": "Of course."
+    },
+    {
+      "start": 657.1600000858307,
+      "end": 660.079999923706,
+      "text": "Anyway, so there was this one time I watched an interview"
+    },
+    {
+      "start": 660.079999923706,
+      "end": 660.920000076294,
+      "text": "and they asked him like,"
+    },
+    {
+      "start": 660.920000076294,
+      "end": 663.7600002288818,
+      "text": "why did you decide to do like the scissors like that"
+    },
+    {
+      "start": 663.7600002288818,
+      "end": 664.6000003814697,
+      "text": "to get around him?"
+    },
+    {
+      "start": 664.6000003814697,
+      "end": 665.4399995803833,
+      "text": "And he was like, I don't know,"
+    },
+    {
+      "start": 665.4399995803833,
+      "end": 669.3199996948242,
+      "text": "like that was just like what my intuition was at that moment"
+    },
+    {
+      "start": 669.3199996948242,
+      "end": 672.079999923706,
+      "text": "and that's an idea that you get in the flow state,"
+    },
+    {
+      "start": 672.079999923706,
+      "end": 672.920000076294,
+      "text": "you know what I mean?"
+    },
+    {
+      "start": 672.920000076294,
+      "end": 673.7399997711182,
+      "text": "Right."
+    },
+    {
+      "start": 673.7399997711182,
+      "end": 675.3199996948242,
+      "text": "Like there was this one time where this one,"
+    },
+    {
+      "start": 675.3199996948242,
+      "end": 679.4400005340576,
+      "text": "it was like we were in the middle of the field"
+    },
+    {
+      "start": 679.4400005340576,
+      "end": 682.920000076294,
+      "text": "and like some dude like slipped and so the ball was loose"
+    },
+    {
+      "start": 682.920000076294,
+      "end": 685.3999996185303,
+      "text": "and so I like, but like I had to race this guy"
+    },
+    {
+      "start": 685.3999996185303,
+      "end": 687.1599998474121,
+      "text": "to get to the ball and so I was so much farther"
+    },
+    {
+      "start": 687.1599998474121,
+      "end": 689.6800003051758,
+      "text": "but I remember I just like ran, ran, ran, ran, ran"
+    },
+    {
+      "start": 689.6800003051758,
+      "end": 691.5200004577637,
+      "text": "and then the problem is, this is always my problem,"
+    },
+    {
+      "start": 691.5200004577637,
+      "end": 694.2400016784668,
+      "text": "it's the first touch, like how do I, he's right here,"
+    },
+    {
+      "start": 694.2400016784668,
+      "end": 695.0800018310547,
+      "text": "I'm right here."
+    },
+    {
+      "start": 695.0800018310547,
+      "end": 695.9000015258789,
+      "text": "Yeah, what do you do?"
+    },
+    {
+      "start": 695.9000015258789,
+      "end": 696.7400016784668,
+      "text": "Right here."
+    },
+    {
+      "start": 696.7400016784668,
+      "end": 698.2000007629395,
+      "text": "How do I get away from this guy?"
+    },
+    {
+      "start": 698.2000007629395,
+      "end": 700.4799995422363,
+      "text": "And what I did and I didn't even like mean to do it"
+    },
+    {
+      "start": 700.4799995422363,
+      "end": 703.439998626709,
+      "text": "was I kicked the ball slightly here and I ran this way,"
+    },
+    {
+      "start": 703.439998626709,
+      "end": 704.2799987792969,
+      "text": "right?"
+    },
+    {
+      "start": 704.2799987792969,
+      "end": 705.7599983215332,
+      "text": "And he was lost, he was befuddled."
+    },
+    {
+      "start": 705.7599983215332,
+      "end": 707.3199996948242,
+      "text": "Wow, that's really cool."
+    },
+    {
+      "start": 707.3199996948242,
+      "end": 710.9599990844727,
+      "text": "And then I went on to run like another 40 meters and score,"
+    },
+    {
+      "start": 710.9599990844727,
+      "end": 711.7999992370605,
+      "text": "right?"
+    },
+    {
+      "start": 711.7999992370605,
+      "end": 712.6199989318848,
+      "text": "Wow."
+    },
+    {
+      "start": 713.3199996948242,
+      "end": 714.1599998474121,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 714.1599998474121,
+      "end": 717.5400009155273,
+      "text": "It's just like, I hate to say that like God spoke through me"
+    },
+    {
+      "start": 717.5400009155273,
+      "end": 720.6999969482422,
+      "text": "but like it high key like sounds like that,"
+    },
+    {
+      "start": 720.6999969482422,
+      "end": 721.5400009155273,
+      "text": "you know what I mean?"
+    },
+    {
+      "start": 721.5400009155273,
+      "end": 724.5400009155273,
+      "text": "Like it's me touching, how I would put it as an atheist"
+    },
+    {
+      "start": 724.5400009155273,
+      "end": 728.6999969482422,
+      "text": "is like it touches my soul in a way that's just like."
+    },
+    {
+      "start": 728.6999969482422,
+      "end": 730.5400009155273,
+      "text": "Atheists are the most religious, by the way."
+    },
+    {
+      "start": 730.5400009155273,
+      "end": 731.4599990844727,
+      "text": "I think so."
+    },
+    {
+      "start": 734.8199996948242,
+      "end": 735.6600036621094,
+      "text": "Okay, yeah, go, go."
+    },
+    {
+      "start": 735.6600036621094,
+      "end": 736.7399978637695,
+      "text": "Yeah."
+    },
+    {
+      "start": 736.7399978637695,
+      "end": 738.5400009155273,
+      "text": "Sorry, I shouldn't have said that."
+    },
+    {
+      "start": 738.5400009155273,
+      "end": 739.4599990844727,
+      "text": "You didn't do it, okay."
+    },
+    {
+      "start": 739.4599990844727,
+      "end": 740.3000030517578,
+      "text": "Yeah."
+    },
+    {
+      "start": 741.3000030517578,
+      "end": 743.1399993896484,
+      "text": "No, but yeah, like, you know what I mean?"
+    },
+    {
+      "start": 743.1399993896484,
+      "end": 744.9400024414062,
+      "text": "Like, you know what I'm saying?"
+    },
+    {
+      "start": 744.9400024414062,
+      "end": 745.7799987792969,
+      "text": "It's that, it's that."
+    },
+    {
+      "start": 745.7799987792969,
+      "end": 748.8199996948242,
+      "text": "It's ineffable, that's the art."
+    },
+    {
+      "start": 748.8199996948242,
+      "end": 749.6600036621094,
+      "text": "Right, right."
+    },
+    {
+      "start": 749.6600036621094,
+      "end": 751.0999984741211,
+      "text": "And it ends up, yeah."
+    },
+    {
+      "start": 751.0999984741211,
+      "end": 753.5400009155273,
+      "text": "And I think that's like, you have to have that"
+    },
+    {
+      "start": 753.5400009155273,
+      "end": 757.0999984741211,
+      "text": "if you want to say, well, this is art, right?"
+    },
+    {
+      "start": 757.0999984741211,
+      "end": 759.5800018310547,
+      "text": "Like that has to be in there somewhere."
+    },
+    {
+      "start": 759.5800018310547,
+      "end": 761.7399978637695,
+      "text": "Like, and I'm trying to think what the other,"
+    },
+    {
+      "start": 761.7399978637695,
+      "end": 763.7399978637695,
+      "text": "because he said, well, emotion, art."
+    },
+    {
+      "start": 763.7399978637695,
+      "end": 765.2200012207031,
+      "text": "Well, no, it's not just emotion."
+    },
+    {
+      "start": 765.2200012207031,
+      "end": 766.7799987792969,
+      "text": "Yeah, it's not just emotion."
+    },
+    {
+      "start": 766.7799987792969,
+      "end": 767.620002746582,
+      "text": "That's right."
+    },
+    {
+      "start": 767.620002746582,
+      "end": 768.4599990844727,
+      "text": "But it's definitely a component of it."
+    },
+    {
+      "start": 768.4599990844727,
+      "end": 769.4199981689453,
+      "text": "It's definitely a component."
+    },
+    {
+      "start": 769.5400009155273,
+      "end": 771.0199966430664,
+      "text": "And I would say that like,"
+    },
+    {
+      "start": 771.0199966430664,
+      "end": 773.0999984741211,
+      "text": "that ineffableness is also a component."
+    },
+    {
+      "start": 773.0999984741211,
+      "end": 776.0599975585938,
+      "text": "And like, it's so hard to see."
+    },
+    {
+      "start": 776.0599975585938,
+      "end": 777.0999984741211,
+      "text": "Oh, oh, oh, here's the thing."
+    },
+    {
+      "start": 777.0999984741211,
+      "end": 777.9400024414062,
+      "text": "Yeah, yeah, go for it."
+    },
+    {
+      "start": 777.9400024414062,
+      "end": 778.7799987792969,
+      "text": "Sorry, sorry, sorry."
+    },
+    {
+      "start": 778.7799987792969,
+      "end": 779.620002746582,
+      "text": "No, no, go for it."
+    },
+    {
+      "start": 779.620002746582,
+      "end": 780.9400024414062,
+      "text": "The whole thing about humbling, right?"
+    },
+    {
+      "start": 780.9400024414062,
+      "end": 782.8600006103516,
+      "text": "When, like, people are like,"
+    },
+    {
+      "start": 782.8600006103516,
+      "end": 784.3399963378906,
+      "text": "like when I scored that goal,"
+    },
+    {
+      "start": 784.3399963378906,
+      "end": 785.4600067138672,
+      "text": "they were like, oh my God,"
+    },
+    {
+      "start": 785.4600067138672,
+      "end": 787.0200042724609,
+      "text": "like that's a crazy goal to score."
+    },
+    {
+      "start": 787.0200042724609,
+      "end": 789.2599945068359,
+      "text": "And I'm just like, for some reason,"
+    },
+    {
+      "start": 789.2599945068359,
+      "end": 790.5,
+      "text": "it was just kind of like,"
+    },
+    {
+      "start": 791.4600067138672,
+      "end": 793.1000061035156,
+      "text": "I'm not responsible for this, right?"
+    },
+    {
+      "start": 793.1000061035156,
+      "end": 795.6600036621094,
+      "text": "Like, that wasn't like, sure, like I did that,"
+    },
+    {
+      "start": 795.6600036621094,
+      "end": 797.6600036621094,
+      "text": "but like, not really, guys."
+    },
+    {
+      "start": 797.6600036621094,
+      "end": 800.6199951171875,
+      "text": "Like, not that I was thinking like, this is God's work,"
+    },
+    {
+      "start": 800.6199951171875,
+      "end": 801.4600067138672,
+      "text": "but I was thinking like,"
+    },
+    {
+      "start": 801.4600067138672,
+      "end": 803.1799926757812,
+      "text": "that's just my subconscious working, right?"
+    },
+    {
+      "start": 803.1799926757812,
+      "end": 805.4600067138672,
+      "text": "Like, you shouldn't congratulate me"
+    },
+    {
+      "start": 805.4600067138672,
+      "end": 807.5399932861328,
+      "text": "for something that my subconscious did really well."
+    },
+    {
+      "start": 807.5399932861328,
+      "end": 808.3800048828125,
+      "text": "That's really funny."
+    },
+    {
+      "start": 808.3800048828125,
+      "end": 809.2200012207031,
+      "text": "And so it's just like."
+    },
+    {
+      "start": 809.2200012207031,
+      "end": 810.3399963378906,
+      "text": "That's so funny, actually."
+    },
+    {
+      "start": 810.3399963378906,
+      "end": 812.0200042724609,
+      "text": "That's like a psycho."
+    },
+    {
+      "start": 812.0200042724609,
+      "end": 812.8600006103516,
+      "text": "Right."
+    },
+    {
+      "start": 812.8600006103516,
+      "end": 814.5800018310547,
+      "text": "So I just kind of ran back"
+    },
+    {
+      "start": 814.5800018310547,
+      "end": 817.7400054931641,
+      "text": "to the side of the field and giving high fives."
+    },
+    {
+      "start": 817.7400054931641,
+      "end": 821.9799957275391,
+      "text": "Like, that's fine, like, guys, really, like, it's fine."
+    },
+    {
+      "start": 821.9799957275391,
+      "end": 823.4600067138672,
+      "text": "And, but it was just like,"
+    },
+    {
+      "start": 823.4600067138672,
+      "end": 825.0599975585938,
+      "text": "it was just like, yeah, it's the humility again."
+    },
+    {
+      "start": 825.0599975585938,
+      "end": 826.5399932861328,
+      "text": "It's like, I'm touching my soul."
+    },
+    {
+      "start": 826.5399932861328,
+      "end": 827.5399932861328,
+      "text": "The world is huge."
+    },
+    {
+      "start": 828.3800048828125,
+      "end": 829.2200012207031,
+      "text": "I've been able to create for me"
+    },
+    {
+      "start": 829.2200012207031,
+      "end": 830.8999938964844,
+      "text": "what has been like a beautiful moment"
+    },
+    {
+      "start": 830.8999938964844,
+      "end": 834.0599975585938,
+      "text": "and what has been a positive thing for my team, right?"
+    },
+    {
+      "start": 834.0599975585938,
+      "end": 836.2599945068359,
+      "text": "But at the end of the day, like,"
+    },
+    {
+      "start": 836.2599945068359,
+      "end": 839.4600067138672,
+      "text": "this has made me more humble of a person, right?"
+    },
+    {
+      "start": 839.4600067138672,
+      "end": 840.6600036621094,
+      "text": "Rather than anything else."
+    },
+    {
+      "start": 840.6600036621094,
+      "end": 841.5,
+      "text": "Yeah."
+    },
+    {
+      "start": 841.5,
+      "end": 842.3399963378906,
+      "text": "Right, right."
+    },
+    {
+      "start": 842.3399963378906,
+      "end": 843.6199951171875,
+      "text": "And let me just add on to that."
+    },
+    {
+      "start": 843.6199951171875,
+      "end": 844.4600067138672,
+      "text": "Okay."
+    },
+    {
+      "start": 844.4600067138672,
+      "end": 845.3000030517578,
+      "text": "Like when you're there,"
+    },
+    {
+      "start": 845.3000030517578,
+      "end": 847.5800018310547,
+      "text": "the reason why other people think that's so cool,"
+    },
+    {
+      "start": 847.5800018310547,
+      "end": 849.9400024414062,
+      "text": "this is why people watch sports games, for example,"
+    },
+    {
+      "start": 849.9400024414062,
+      "end": 852.7799987792969,
+      "text": "mostly men, but people think like,"
+    },
+    {
+      "start": 852.7799987792969,
+      "end": 854.3000030517578,
+      "text": "why would you watch a hockey game?"
+    },
+    {
+      "start": 854.3000030517578,
+      "end": 856.1399993896484,
+      "text": "Why would you watch a soccer game?"
+    },
+    {
+      "start": 856.1399993896484,
+      "end": 857.8999938964844,
+      "text": "Why would you watch a soccer game?"
+    },
+    {
+      "start": 858.8999938964844,
+      "end": 859.7400054931641,
+      "text": "See, the thing is,"
+    },
+    {
+      "start": 859.7400054931641,
+      "end": 862.4199981689453,
+      "text": "is because they're navigating uncharted territory."
+    },
+    {
+      "start": 862.4199981689453,
+      "end": 863.2599945068359,
+      "text": "That's what you're doing."
+    },
+    {
+      "start": 863.2599945068359,
+      "end": 866.6999969482422,
+      "text": "And you're making some charted territory out of that."
+    },
+    {
+      "start": 866.6999969482422,
+      "end": 867.5399932861328,
+      "text": "Right?"
+    },
+    {
+      "start": 867.5399932861328,
+      "end": 870.5,
+      "text": "And so the uncharted territory could be,"
+    },
+    {
+      "start": 870.5,
+      "end": 874.1399993896484,
+      "text": "well, other people don't do that stuff as well as you could."
+    },
+    {
+      "start": 874.1399993896484,
+      "end": 876.6999969482422,
+      "text": "So like kick a ball or like do these dekes and stuff."
+    },
+    {
+      "start": 876.6999969482422,
+      "end": 878.2200012207031,
+      "text": "That's uncharted territory."
+    },
+    {
+      "start": 878.2200012207031,
+      "end": 880.1000061035156,
+      "text": "And even if you're very good at that,"
+    },
+    {
+      "start": 880.1000061035156,
+      "end": 881.4199981689453,
+      "text": "it's still uncharted territory."
+    },
+    {
+      "start": 881.4199981689453,
+      "end": 882.9400024414062,
+      "text": "Cause well, you got opponents and stuff"
+    },
+    {
+      "start": 882.9400024414062,
+      "end": 886.1799926757812,
+      "text": "and it's never the same game, right?"
+    },
+    {
+      "start": 886.1799926757812,
+      "end": 887.5800018310547,
+      "text": "It's never the same game."
+    },
+    {
+      "start": 887.5800018310547,
+      "end": 890.0200042724609,
+      "text": "And so that's chaotic,"
+    },
+    {
+      "start": 890.0200042724609,
+      "end": 893.6999969482422,
+      "text": "but they find some way to navigate through that chaos."
+    },
+    {
+      "start": 893.6999969482422,
+      "end": 895.8600006103516,
+      "text": "And so you're on the edge of,"
+    },
+    {
+      "start": 895.8600006103516,
+      "end": 900.2599945068359,
+      "text": "you're literally on the edge of doing something so well,"
+    },
+    {
+      "start": 900.2599945068359,
+      "end": 903.7400054931641,
+      "text": "while, because if you're playing at that highest level,"
+    },
+    {
+      "start": 903.7400054931641,
+      "end": 905.8600006103516,
+      "text": "the slightest thing, you could really fuck up."
+    },
+    {
+      "start": 905.8600006103516,
+      "end": 909.8600006103516,
+      "text": "So you're playing to the edge of your ability."
+    },
+    {
+      "start": 909.8600006103516,
+      "end": 912.0199890136719,
+      "text": "And by doing that, you're charting"
+    },
+    {
+      "start": 913.5400085449219,
+      "end": 916.2200012207031,
+      "text": "on your charting unknown territory"
+    },
+    {
+      "start": 916.2200012207031,
+      "end": 918.4200134277344,
+      "text": "and you're making a path through it."
+    },
+    {
+      "start": 918.4200134277344,
+      "end": 919.260009765625,
+      "text": "Yeah."
+    },
+    {
+      "start": 919.260009765625,
+      "end": 920.1000061035156,
+      "text": "Yeah."
+    },
+    {
+      "start": 920.1000061035156,
+      "end": 922.0199890136719,
+      "text": "That's why people love that."
+    },
+    {
+      "start": 922.0199890136719,
+      "end": 922.8599853515625,
+      "text": "Right?"
+    },
+    {
+      "start": 922.8599853515625,
+      "end": 925.0199890136719,
+      "text": "Yeah, but it's not, it's not just any path, right?"
+    },
+    {
+      "start": 925.0199890136719,
+      "end": 927.1000061035156,
+      "text": "Like it's your path."
+    },
+    {
+      "start": 927.1000061035156,
+      "end": 930.1400146484375,
+      "text": "Nobody else would, no two people would do the same thing."
+    },
+    {
+      "start": 930.1400146484375,
+      "end": 930.9800109863281,
+      "text": "Right."
+    },
+    {
+      "start": 930.9800109863281,
+      "end": 935.9800109863281,
+      "text": "And also it's when it's so close to them as beings."
+    },
+    {
+      "start": 936.260009765625,
+      "end": 937.1000061035156,
+      "text": "That's really more."
+    },
+    {
+      "start": 937.1000061035156,
+      "end": 937.9400024414062,
+      "text": "There's something about it."
+    },
+    {
+      "start": 937.9400024414062,
+      "end": 939.260009765625,
+      "text": "There's something spiritual about it."
+    },
+    {
+      "start": 939.260009765625,
+      "end": 940.260009765625,
+      "text": "It's so funny you say that"
+    },
+    {
+      "start": 940.260009765625,
+      "end": 942.8999938964844,
+      "text": "because now that just goes back to what you said before"
+    },
+    {
+      "start": 943.739990234375,
+      "end": 948.739990234375,
+      "text": "about how privileged students are just being here."
+    },
+    {
+      "start": 948.8599853515625,
+      "end": 950.1799926757812,
+      "text": "It's like."
+    },
+    {
+      "start": 950.1799926757812,
+      "end": 951.0199890136719,
+      "text": "How do you connect?"
+    },
+    {
+      "start": 951.0199890136719,
+      "end": 951.8599853515625,
+      "text": "How are you going to connect?"
+    },
+    {
+      "start": 951.8599853515625,
+      "end": 956.8599853515625,
+      "text": "Well, because you said, because if you're not in class,"
+    },
+    {
+      "start": 957.1000061035156,
+      "end": 959.0599975585938,
+      "text": "because of something and then you go back to class,"
+    },
+    {
+      "start": 959.0599975585938,
+      "end": 960.5,
+      "text": "you're going to feel like, yes,"
+    },
+    {
+      "start": 960.5,
+      "end": 963.0199890136719,
+      "text": "you know, like I'm really privileged."
+    },
+    {
+      "start": 963.0199890136719,
+      "end": 964.8200073242188,
+      "text": "But also it goes to the fact,"
+    },
+    {
+      "start": 964.8200073242188,
+      "end": 967.6199951171875,
+      "text": "I think too, that that's so motivational"
+    },
+    {
+      "start": 967.6199951171875,
+      "end": 969.6199951171875,
+      "text": "for people who are lost in university,"
+    },
+    {
+      "start": 969.6199951171875,
+      "end": 970.4599914550781,
+      "text": "you know what I mean?"
+    },
+    {
+      "start": 970.4599914550781,
+      "end": 971.6199951171875,
+      "text": "And I think that's part of this education"
+    },
+    {
+      "start": 971.6199951171875,
+      "end": 974.1000061035156,
+      "text": "because they, because what do you do?"
+    },
+    {
+      "start": 974.1000061035156,
+      "end": 976.2200012207031,
+      "text": "You compare yourself to people you know"
+    },
+    {
+      "start": 976.2200012207031,
+      "end": 977.6199951171875,
+      "text": "or you heard about on the internet,"
+    },
+    {
+      "start": 977.6199951171875,
+      "end": 981.739990234375,
+      "text": "because what, well, you have to in some real sense,"
+    },
+    {
+      "start": 981.739990234375,
+      "end": 985.0199890136719,
+      "text": "but no, you could carve your own path too."
+    },
+    {
+      "start": 985.0199890136719,
+      "end": 985.8599853515625,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 985.8599853515625,
+      "end": 988.2200012207031,
+      "text": "Just because everyone's getting,"
+    },
+    {
+      "start": 988.2200012207031,
+      "end": 989.5400085449219,
+      "text": "just because everyone's doing this"
+    },
+    {
+      "start": 989.5400085449219,
+      "end": 992.7799987792969,
+      "text": "doesn't mean you have to do this, you know?"
+    },
+    {
+      "start": 992.7799987792969,
+      "end": 994.1000061035156,
+      "text": "And I think that's something,"
+    },
+    {
+      "start": 994.1000061035156,
+      "end": 996.5400085449219,
+      "text": "like my poetics teacher one time said,"
+    },
+    {
+      "start": 996.5400085449219,
+      "end": 998.5799865722656,
+      "text": "sorry, I'm tilting this back more to the education,"
+    },
+    {
+      "start": 998.5799865722656,
+      "end": 1003.5799865722656,
+      "text": "but he said, people should come for an education,"
+    },
+    {
+      "start": 1003.7000122070312,
+      "end": 1005.1799926757812,
+      "text": "not a degree."
+    },
+    {
+      "start": 1005.1799926757812,
+      "end": 1007.3399963378906,
+      "text": "And oh my God, that's so true."
+    },
+    {
+      "start": 1007.3399963378906,
+      "end": 1008.5400085449219,
+      "text": "And that changed your life."
+    },
+    {
+      "start": 1008.5400085449219,
+      "end": 1011.1000061035156,
+      "text": "Yeah, no, but it did."
+    },
+    {
+      "start": 1011.1000061035156,
+      "end": 1012.5799865722656,
+      "text": "And the reason why, well,"
+    },
+    {
+      "start": 1012.5799865722656,
+      "end": 1015.2200012207031,
+      "text": "part of the reason why that spoke to me so much"
+    },
+    {
+      "start": 1015.2200012207031,
+      "end": 1016.8200073242188,
+      "text": "was because I'm noticing"
+    },
+    {
+      "start": 1016.8200073242188,
+      "end": 1017.8599853515625,
+      "text": "and I see it in other people,"
+    },
+    {
+      "start": 1017.8599853515625,
+      "end": 1019.7799987792969,
+      "text": "they just do it for the degree."
+    },
+    {
+      "start": 1019.7799987792969,
+      "end": 1023.4599914550781,
+      "text": "And I don't, well, I don't like that."
+    },
+    {
+      "start": 1023.4599914550781,
+      "end": 1024.2999877929688,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 1024.2999877929688,
+      "end": 1026.5,
+      "text": "Like, and I feel like at this point,"
+    },
+    {
+      "start": 1026.5,
+      "end": 1029.7000122070312,
+      "text": "like this is the whole follow your resources thing, right?"
+    },
+    {
+      "start": 1029.7000122070312,
+      "end": 1031.739990234375,
+      "text": "Like if I were to follow my degree,"
+    },
+    {
+      "start": 1031.739990234375,
+      "end": 1034.5400085449219,
+      "text": "I would love to, honestly, I don't know if I would,"
+    },
+    {
+      "start": 1034.5400085449219,
+      "end": 1036.8999938964844,
+      "text": "but let's say I were to drop out"
+    },
+    {
+      "start": 1036.8999938964844,
+      "end": 1041.8999938964844,
+      "text": "and like do whatever my thing was for three more years"
+    },
+    {
+      "start": 1042.8200073242188,
+      "end": 1045.9400024414062,
+      "text": "and say, yo, like, I'm gonna, you know,"
+    },
+    {
+      "start": 1045.9400024414062,
+      "end": 1047.739990234375,
+      "text": "I'm gonna do all of my arts."
+    },
+    {
+      "start": 1047.739990234375,
+      "end": 1049.6199951171875,
+      "text": "I'm gonna play a shit ton of soccer."
+    },
+    {
+      "start": 1049.6199951171875,
+      "end": 1050.6600036621094,
+      "text": "I'm gonna film it all."
+    },
+    {
+      "start": 1050.6600036621094,
+      "end": 1052.6600036621094,
+      "text": "I'm gonna make narratives about it."
+    },
+    {
+      "start": 1052.6600036621094,
+      "end": 1053.5,
+      "text": "I'm gonna-"
+    },
+    {
+      "start": 1053.5,
+      "end": 1054.3399963378906,
+      "text": "You combine both."
+    },
+    {
+      "start": 1054.3399963378906,
+      "end": 1056.4200134277344,
+      "text": "Exactly, combine all of the things that I do."
+    },
+    {
+      "start": 1057.3399963378906,
+      "end": 1058.1799926757812,
+      "text": "I'm gonna make YouTube videos."
+    },
+    {
+      "start": 1058.1799926757812,
+      "end": 1059.6600036621094,
+      "text": "Like, I don't know, whatever."
+    },
+    {
+      "start": 1059.6600036621094,
+      "end": 1061.1000061035156,
+      "text": "All of the things that I do,"
+    },
+    {
+      "start": 1061.1000061035156,
+      "end": 1062.6600036621094,
+      "text": "I'm gonna pick my guitar again, whatever."
+    },
+    {
+      "start": 1062.6600036621094,
+      "end": 1064.3399963378906,
+      "text": "Like all of these things, right?"
+    },
+    {
+      "start": 1064.3399963378906,
+      "end": 1065.3399963378906,
+      "text": "But it's just like,"
+    },
+    {
+      "start": 1069.2999877929688,
+      "end": 1073.5400085449219,
+      "text": "I definitely, like the resources of going to school"
+    },
+    {
+      "start": 1073.5400085449219,
+      "end": 1076.6199951171875,
+      "text": "and being in that part of society,"
+    },
+    {
+      "start": 1076.6199951171875,
+      "end": 1080.5400085449219,
+      "text": "which is so, so widely accepted as the right path"
+    },
+    {
+      "start": 1080.5400085449219,
+      "end": 1083.8200073242188,
+      "text": "is like, you have to follow those resources, right?"
+    },
+    {
+      "start": 1083.8200073242188,
+      "end": 1085.4200134277344,
+      "text": "And it's then it becomes a game"
+    },
+    {
+      "start": 1085.8200073242188,
+      "end": 1087.9800109863281,
+      "text": "of how much can you balance it, right?"
+    },
+    {
+      "start": 1087.9800109863281,
+      "end": 1091.6600036621094,
+      "text": "Because then it's, oh, I'm in school,"
+    },
+    {
+      "start": 1091.6600036621094,
+      "end": 1094.2999877929688,
+      "text": "but also, can I also do my art on the side?"
+    },
+    {
+      "start": 1094.2999877929688,
+      "end": 1095.4200134277344,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 1095.4200134277344,
+      "end": 1097.3399963378906,
+      "text": "Can I do both of those things?"
+    },
+    {
+      "start": 1097.3399963378906,
+      "end": 1098.1799926757812,
+      "text": "Yeah."
+    },
+    {
+      "start": 1098.1799926757812,
+      "end": 1099.0199890136719,
+      "text": "And I think I can."
+    },
+    {
+      "start": 1099.0199890136719,
+      "end": 1100.2200012207031,
+      "text": "Like, I think you can."
+    },
+    {
+      "start": 1100.2200012207031,
+      "end": 1103.5799865722656,
+      "text": "As a person, find a midpoint"
+    },
+    {
+      "start": 1103.5799865722656,
+      "end": 1107.0199890136719,
+      "text": "between doing what society wants you to do and being you."
+    },
+    {
+      "start": 1107.0199890136719,
+      "end": 1107.8599853515625,
+      "text": "I think so, yeah."
+    },
+    {
+      "start": 1107.8599853515625,
+      "end": 1109.8200073242188,
+      "text": "And that way, I think you achieve the best thing, actually."
+    },
+    {
+      "start": 1109.8200073242188,
+      "end": 1110.6600036621094,
+      "text": "Right."
+    },
+    {
+      "start": 1110.6600036621094,
+      "end": 1112.1400146484375,
+      "text": "Because it's not just that you're taking a leap of faith"
+    },
+    {
+      "start": 1112.1400146484375,
+      "end": 1114.2200012207031,
+      "text": "and everybody around you doubts you"
+    },
+    {
+      "start": 1114.260009765625,
+      "end": 1117.1000061035156,
+      "text": "for six years before you make it big, right?"
+    },
+    {
+      "start": 1117.1000061035156,
+      "end": 1117.9400024414062,
+      "text": "Yeah, yeah, yeah."
+    },
+    {
+      "start": 1117.9400024414062,
+      "end": 1119.8200073242188,
+      "text": "Because not only does that suck,"
+    },
+    {
+      "start": 1119.8200073242188,
+      "end": 1121.4599914550781,
+      "text": "like, that's so demotivational, right?"
+    },
+    {
+      "start": 1121.4599914550781,
+      "end": 1122.2999877929688,
+      "text": "And the thing is-"
+    },
+    {
+      "start": 1122.2999877929688,
+      "end": 1123.1799926757812,
+      "text": "Give it like 10 years."
+    },
+    {
+      "start": 1123.1799926757812,
+      "end": 1124.0199890136719,
+      "text": "Right, right."
+    },
+    {
+      "start": 1124.0199890136719,
+      "end": 1126.5,
+      "text": "Like, that's, like, I hate to be that guy"
+    },
+    {
+      "start": 1126.5,
+      "end": 1128.1000061035156,
+      "text": "or see that guy, right?"
+    },
+    {
+      "start": 1128.1000061035156,
+      "end": 1130.7799987792969,
+      "text": "Like, it's so hard to believe in them."
+    },
+    {
+      "start": 1130.7799987792969,
+      "end": 1131.6199951171875,
+      "text": "Right."
+    },
+    {
+      "start": 1131.6199951171875,
+      "end": 1133.0199890136719,
+      "text": "The way that they believe in themselves."
+    },
+    {
+      "start": 1135.0199890136719,
+      "end": 1136.4200134277344,
+      "text": "But also, I just think,"
+    },
+    {
+      "start": 1137.4200134277344,
+      "end": 1138.7000122070312,
+      "text": "yeah, like, I think you can do it."
+    },
+    {
+      "start": 1138.7000122070312,
+      "end": 1140.4200134277344,
+      "text": "Like, I think you can get here"
+    },
+    {
+      "start": 1140.4200134277344,
+      "end": 1141.8599853515625,
+      "text": "and do still what you love"
+    },
+    {
+      "start": 1141.8999938964844,
+      "end": 1144.4200134277344,
+      "text": "and find the best way out of it."
+    },
+    {
+      "start": 1144.4200134277344,
+      "end": 1145.5,
+      "text": "Better than a degree."
+    },
+    {
+      "start": 1145.5,
+      "end": 1146.3399963378906,
+      "text": "I think so."
+    },
+    {
+      "start": 1146.3399963378906,
+      "end": 1148.0599975585938,
+      "text": "I feel like my problem now, though,"
+    },
+    {
+      "start": 1148.0599975585938,
+      "end": 1151.4200134277344,
+      "text": "is I'm not doing the other things that I like."
+    },
+    {
+      "start": 1151.4200134277344,
+      "end": 1152.260009765625,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 1152.260009765625,
+      "end": 1153.1000061035156,
+      "text": "Why not?"
+    },
+    {
+      "start": 1154.6199951171875,
+      "end": 1155.5400085449219,
+      "text": "I think it's stress."
+    },
+    {
+      "start": 1155.5400085449219,
+      "end": 1157.4599914550781,
+      "text": "I think it's stress, honestly."
+    },
+    {
+      "start": 1157.4599914550781,
+      "end": 1158.5400085449219,
+      "text": "I think it's the,"
+    },
+    {
+      "start": 1159.7799987792969,
+      "end": 1160.8599853515625,
+      "text": "I'm saying this with the mind"
+    },
+    {
+      "start": 1160.8599853515625,
+      "end": 1163.2200012207031,
+      "text": "that this is gonna be recorded forever."
+    },
+    {
+      "start": 1163.2200012207031,
+      "end": 1164.739990234375,
+      "text": "But the damn English department, you know,"
+    },
+    {
+      "start": 1164.739990234375,
+      "end": 1166.3399963378906,
+      "text": "they really fucked up."
+    },
+    {
+      "start": 1166.3399963378906,
+      "end": 1171.219970703125,
+      "text": "Because back at Dawson, when I had that literature degree,"
+    },
+    {
+      "start": 1171.219970703125,
+      "end": 1174.1400146484375,
+      "text": "I just got it just because I wanted to."
+    },
+    {
+      "start": 1174.1400146484375,
+      "end": 1175.5800170898438,
+      "text": "I wanted to learn how to write."
+    },
+    {
+      "start": 1175.5800170898438,
+      "end": 1177.219970703125,
+      "text": "But I knew I was gonna take that time"
+    },
+    {
+      "start": 1177.219970703125,
+      "end": 1178.5399780273438,
+      "text": "to read the best that's been written."
+    },
+    {
+      "start": 1178.5399780273438,
+      "end": 1179.4199829101562,
+      "text": "That's just me."
+    },
+    {
+      "start": 1179.4199829101562,
+      "end": 1181.9000244140625,
+      "text": "I wanna read the best that's been written."
+    },
+    {
+      "start": 1181.9000244140625,
+      "end": 1184.6199951171875,
+      "text": "And I read, like, 200 books."
+    },
+    {
+      "start": 1184.6199951171875,
+      "end": 1185.4600219726562,
+      "text": "You know?"
+    },
+    {
+      "start": 1185.4600219726562,
+      "end": 1186.9400024414062,
+      "text": "This is so, my God."
+    },
+    {
+      "start": 1186.9400024414062,
+      "end": 1188.260009765625,
+      "text": "But I'm not doing that anymore."
+    },
+    {
+      "start": 1188.260009765625,
+      "end": 1189.1799926757812,
+      "text": "This is what we used to talk about."
+    },
+    {
+      "start": 1189.1799926757812,
+      "end": 1192.1400146484375,
+      "text": "Reading the best thing is watching the best art."
+    },
+    {
+      "start": 1192.1400146484375,
+      "end": 1192.97998046875,
+      "text": "Right?"
+    },
+    {
+      "start": 1192.97998046875,
+      "end": 1195.5,
+      "text": "Right, right, right, right, right."
+    },
+    {
+      "start": 1195.5,
+      "end": 1196.3400268554688,
+      "text": "Yeah."
+    },
+    {
+      "start": 1196.3400268554688,
+      "end": 1197.1799926757812,
+      "text": "Yeah, anyway, just an idea."
+    },
+    {
+      "start": 1197.1799926757812,
+      "end": 1198.7000122070312,
+      "text": "Right, right, right, no, that's true."
+    },
+    {
+      "start": 1198.7000122070312,
+      "end": 1199.9000244140625,
+      "text": "So true."
+    },
+    {
+      "start": 1199.9000244140625,
+      "end": 1200.739990234375,
+      "text": "Right."
+    },
+    {
+      "start": 1201.2999877929688,
+      "end": 1203.5,
+      "text": "It also goes back to that thing where,"
+    },
+    {
+      "start": 1203.5,
+      "end": 1204.3400268554688,
+      "text": "like, if you're writing,"
+    },
+    {
+      "start": 1204.3400268554688,
+      "end": 1206.5399780273438,
+      "text": "or even if you're making a movie, for example,"
+    },
+    {
+      "start": 1206.5399780273438,
+      "end": 1208.3800048828125,
+      "text": "why do you pick, like, for a movie,"
+    },
+    {
+      "start": 1208.3800048828125,
+      "end": 1209.6199951171875,
+      "text": "why do you pick this lighting?"
+    },
+    {
+      "start": 1209.6199951171875,
+      "end": 1210.8200073242188,
+      "text": "You know, why do you pick,"
+    },
+    {
+      "start": 1210.8200073242188,
+      "end": 1212.9400024414062,
+      "text": "there's so much things you could pick"
+    },
+    {
+      "start": 1212.9400024414062,
+      "end": 1215.9000244140625,
+      "text": "to make just one scene, one scene."
+    },
+    {
+      "start": 1215.9000244140625,
+      "end": 1218.02001953125,
+      "text": "That's, well, that's unknown, that's chaotic."
+    },
+    {
+      "start": 1218.02001953125,
+      "end": 1220.8599853515625,
+      "text": "And you're weaving your own path through that."
+    },
+    {
+      "start": 1220.8599853515625,
+      "end": 1222.0999755859375,
+      "text": "That's amazing."
+    },
+    {
+      "start": 1222.0999755859375,
+      "end": 1224.1799926757812,
+      "text": "Right, and you're doing the same thing when you write."
+    },
+    {
+      "start": 1224.1799926757812,
+      "end": 1225.02001953125,
+      "text": "Right."
+    },
+    {
+      "start": 1225.02001953125,
+      "end": 1227.02001953125,
+      "text": "You could use this work, but why do you use this work?"
+    },
+    {
+      "start": 1227.02001953125,
+      "end": 1227.8599853515625,
+      "text": "You know?"
+    },
+    {
+      "start": 1228.2999877929688,
+      "end": 1231.3800048828125,
+      "text": "Unless you're one of those surrealists"
+    },
+    {
+      "start": 1231.3800048828125,
+      "end": 1233.0599975585938,
+      "text": "where they don't actually think about writing,"
+    },
+    {
+      "start": 1233.0599975585938,
+      "end": 1233.9000244140625,
+      "text": "they just write."
+    },
+    {
+      "start": 1233.9000244140625,
+      "end": 1234.739990234375,
+      "text": "They just write."
+    },
+    {
+      "start": 1234.739990234375,
+      "end": 1235.8200073242188,
+      "text": "And then they publish it."
+    },
+    {
+      "start": 1235.8200073242188,
+      "end": 1236.739990234375,
+      "text": "Yeah."
+    },
+    {
+      "start": 1236.739990234375,
+      "end": 1238.5,
+      "text": "But it's also, like."
+    },
+    {
+      "start": 1238.5,
+      "end": 1239.3400268554688,
+      "text": "Yeah."
+    },
+    {
+      "start": 1241.6199951171875,
+      "end": 1243.1400146484375,
+      "text": "I feel like the artists who make it"
+    },
+    {
+      "start": 1243.1400146484375,
+      "end": 1245.4199829101562,
+      "text": "are the ones who have enough skills"
+    },
+    {
+      "start": 1245.4199829101562,
+      "end": 1247.8599853515625,
+      "text": "and who are able to tap into themselves enough"
+    },
+    {
+      "start": 1247.8599853515625,
+      "end": 1250.02001953125,
+      "text": "to combine that to make something"
+    },
+    {
+      "start": 1250.02001953125,
+      "end": 1251.5,
+      "text": "that most people find beautiful,"
+    },
+    {
+      "start": 1251.5,
+      "end": 1252.5800170898438,
+      "text": "that many people find beautiful."
+    },
+    {
+      "start": 1252.5800170898438,
+      "end": 1254.3800048828125,
+      "text": "Right, right, right, right, right."
+    },
+    {
+      "start": 1254.3800048828125,
+      "end": 1255.6199951171875,
+      "text": "Right."
+    },
+    {
+      "start": 1255.6199951171875,
+      "end": 1256.4600219726562,
+      "text": "Yeah."
+    },
+    {
+      "start": 1256.4600219726562,
+      "end": 1257.2999877929688,
+      "text": "It's so."
+    },
+    {
+      "start": 1257.780029296875,
+      "end": 1259.8200073242188,
+      "text": "Because it's also, like, it is a lot of skill, right?"
+    },
+    {
+      "start": 1259.8200073242188,
+      "end": 1260.6599731445312,
+      "text": "Like, there's."
+    },
+    {
+      "start": 1260.6599731445312,
+      "end": 1261.5,
+      "text": "Oh, for sure."
+    },
+    {
+      "start": 1262.4600219726562,
+      "end": 1263.2999877929688,
+      "text": "Yeah."
+    },
+    {
+      "start": 1263.2999877929688,
+      "end": 1264.1400146484375,
+      "text": "Like, it becomes."
+    },
+    {
+      "start": 1264.1400146484375,
+      "end": 1264.97998046875,
+      "text": "Oh, I have an idea."
+    },
+    {
+      "start": 1264.97998046875,
+      "end": 1266.4199829101562,
+      "text": "It becomes so much skill, great,"
+    },
+    {
+      "start": 1266.4199829101562,
+      "end": 1269.4600219726562,
+      "text": "that you don't even see it anymore."
+    },
+    {
+      "start": 1269.4600219726562,
+      "end": 1271.2999877929688,
+      "text": "Like, you know what I mean?"
+    },
+    {
+      "start": 1271.2999877929688,
+      "end": 1272.1400146484375,
+      "text": "I think that's perfect."
+    },
+    {
+      "start": 1272.1400146484375,
+      "end": 1274.5,
+      "text": "Like, you have all these rules of art"
+    },
+    {
+      "start": 1274.5,
+      "end": 1276.3400268554688,
+      "text": "and so many disciplines, like of music,"
+    },
+    {
+      "start": 1276.3400268554688,
+      "end": 1277.5399780273438,
+      "text": "like it should be this, it should be that,"
+    },
+    {
+      "start": 1277.5399780273438,
+      "end": 1278.3800048828125,
+      "text": "it should be whatever."
+    },
+    {
+      "start": 1278.3800048828125,
+      "end": 1281.4199829101562,
+      "text": "And then all the big artists, like, they break them all."
+    },
+    {
+      "start": 1281.4199829101562,
+      "end": 1283.7000122070312,
+      "text": "But it's just, like, why do we all love this thing"
+    },
+    {
+      "start": 1283.7000122070312,
+      "end": 1284.739990234375,
+      "text": "that you made?"
+    },
+    {
+      "start": 1284.739990234375,
+      "end": 1287.0599975585938,
+      "text": "And it's just, like, they broke it in just the right way."
+    },
+    {
+      "start": 1287.8200073242188,
+      "end": 1288.6599731445312,
+      "text": "And it's, like, to learn the right way,"
+    },
+    {
+      "start": 1288.6599731445312,
+      "end": 1290.02001953125,
+      "text": "like, 10,000 hours, man."
+    },
+    {
+      "start": 1290.02001953125,
+      "end": 1291.5,
+      "text": "Like, you gotta put the time in, right?"
+    },
+    {
+      "start": 1291.5,
+      "end": 1292.9000244140625,
+      "text": "Oh, for sure."
+    },
+    {
+      "start": 1292.9000244140625,
+      "end": 1293.8200073242188,
+      "text": "For sure."
+    },
+    {
+      "start": 1293.8200073242188,
+      "end": 1294.8599853515625,
+      "text": "Yeah, anyway, go on."
+    },
+    {
+      "start": 1294.8599853515625,
+      "end": 1295.780029296875,
+      "text": "No, no, wait, wait, wait, wait."
+    },
+    {
+      "start": 1295.780029296875,
+      "end": 1297.260009765625,
+      "text": "Oh, my God."
+    },
+    {
+      "start": 1297.260009765625,
+      "end": 1299.2999877929688,
+      "text": "Oh, there's two things there."
+    },
+    {
+      "start": 1299.2999877929688,
+      "end": 1300.1400146484375,
+      "text": "There's two."
+    },
+    {
+      "start": 1300.1400146484375,
+      "end": 1300.97998046875,
+      "text": "Wait, wait, wait."
+    },
+    {
+      "start": 1300.97998046875,
+      "end": 1303.9000244140625,
+      "text": "So, what I think art is,"
+    },
+    {
+      "start": 1303.9000244140625,
+      "end": 1306.0999755859375,
+      "text": "because if, well, you do something,"
+    },
+    {
+      "start": 1306.0999755859375,
+      "end": 1307.5399780273438,
+      "text": "you do something so good,"
+    },
+    {
+      "start": 1307.5399780273438,
+      "end": 1309.3800048828125,
+      "text": "and then someone else copies you."
+    },
+    {
+      "start": 1309.3800048828125,
+      "end": 1310.219970703125,
+      "text": "Well."
+    },
+    {
+      "start": 1310,
+      "end": 1314.960000038147,
+      "text": "Do people say that's art? They kind of say no, no, no that was taken from this guy"
+    },
+    {
+      "start": 1314.960000038147,
+      "end": 1319.5600004196167,
+      "text": "You know, like I would consider that art. It's his art. It's his art. It's his art, right River, right?"
+    },
+    {
+      "start": 1320,
+      "end": 1327.4400005340576,
+      "text": "Well, I think one of the other you just sparked something which is one of the other conditions maybe for what art is is something"
+    },
+    {
+      "start": 1327.4400005340576,
+      "end": 1328.5599994659424,
+      "text": "that's"
+    },
+    {
+      "start": 1328.5599994659424,
+      "end": 1334.7000007629395,
+      "text": "Innovated enough so that no one's have has ever done it before but that is still somewhat"
+    },
+    {
+      "start": 1335.2600002288818,
+      "end": 1341.5,
+      "text": "That you yeah, yeah that you could still somewhat see right because if it's a novel you just won't understand it inspiration"
+    },
+    {
+      "start": 1341.5,
+      "end": 1346.8600006103516,
+      "text": "Pardon, you can absolutely see the inspirations of plenty of things a plenty of our thing, right?"
+    },
+    {
+      "start": 1346.8600006103516,
+      "end": 1353.0200004577637,
+      "text": "We're right, but the reason why that's art is because you see the inspiration but you see how they differ and they add their own"
+    },
+    {
+      "start": 1353.5800018310547,
+      "end": 1357.8199996948242,
+      "text": "And they add their own they add their own path, right? Right, right, right, right?"
+    },
+    {
+      "start": 1358.7799987792969,
+      "end": 1363.4199981689453,
+      "text": "That's really amazing. This is actually good because I think about this a lot. Yeah, right?"
+    },
+    {
+      "start": 1363.5,
+      "end": 1365.5,
+      "text": "Okay, because"
+    },
+    {
+      "start": 1365.9799995422363,
+      "end": 1373.340000152588,
+      "text": "Because I really for a long time. I had a lot of trouble differentiating AI from humans in that way, right? Like we are"
+    },
+    {
+      "start": 1374.1399993896484,
+      "end": 1376.1399993896484,
+      "text": "in my"
+    },
+    {
+      "start": 1376.1399993896484,
+      "end": 1378.1399993896484,
+      "text": "and my fundamental"
+    },
+    {
+      "start": 1378.2200012207031,
+      "end": 1381.8199996948242,
+      "text": "View of the world like we are like input output robots, right?"
+    },
+    {
+      "start": 1381.8199996948242,
+      "end": 1387.0199966430664,
+      "text": "Like we take in and then we combine with our genetics and shit"
+    },
+    {
+      "start": 1387.5800018310547,
+      "end": 1389.5800018310547,
+      "text": "keyword"
+    },
+    {
+      "start": 1390.4599990844727,
+      "end": 1392.4599990844727,
+      "text": "And then we output something right"
+    },
+    {
+      "start": 1393.0199966430664,
+      "end": 1394.0599975585938,
+      "text": "but"
+    },
+    {
+      "start": 1394.0599975585938,
+      "end": 1400.879997253418,
+      "text": "I think that's exactly what the AI art is missing right is the combined there are no there are no genetics"
+    },
+    {
+      "start": 1401.2600021362305,
+      "end": 1404.8600006103516,
+      "text": "Right. It just has all of the things in the world ever"
+    },
+    {
+      "start": 1405.5,
+      "end": 1412.7799987792969,
+      "text": "But like just that that's the thing. Yeah, it's missing the soul. It's missing the path, right? We're right the path is"
+    },
+    {
+      "start": 1413.6600036621094,
+      "end": 1418.5400009155273,
+      "text": "The path is nothing the path is the path is all of the words the internet is that's right"
+    },
+    {
+      "start": 1419.1800003051758,
+      "end": 1421.900001525879,
+      "text": "and like but like amalgamated but like right but like"
+    },
+    {
+      "start": 1423.1800003051758,
+      "end": 1428.2200012207031,
+      "text": "That doesn't mean anything. No, right, right, right, right. Um, and so it's it's that which separates"
+    },
+    {
+      "start": 1429.900001525879,
+      "end": 1435.2600021362305,
+      "text": "Us from from them, right? Yeah, right. We're right. Okay. Yeah, that's so interesting. Um,"
+    },
+    {
+      "start": 1436.1399993896484,
+      "end": 1441.6600036621094,
+      "text": "First thing is that it's output input for some scenarios and not output input for other scenarios, right?"
+    },
+    {
+      "start": 1441.740005493164,
+      "end": 1443.740005493164,
+      "text": "like what do you what is right because"
+    },
+    {
+      "start": 1443.8200073242188,
+      "end": 1445.4199981689453,
+      "text": "okay, so like"
+    },
+    {
+      "start": 1445.4199981689453,
+      "end": 1447.6600036621094,
+      "text": "What is it? Although these russian neuro?"
+    },
+    {
+      "start": 1448.2200012207031,
+      "end": 1452.6199951171875,
+      "text": "I I knew how the development of ai started actually it was the idea"
+    },
+    {
+      "start": 1452.6199951171875,
+      "end": 1458.7799987792969,
+      "text": "I'm, not sure if you know, but it was the idea of perception. Okay, and so these ai guys thought you perceive the world"
+    },
+    {
+      "start": 1459.4199981689453,
+      "end": 1464.5399932861328,
+      "text": "You kind of like think about it and then you act. Yeah the input output, right, but it turns out that's not"
+    },
+    {
+      "start": 1465.6600036621094,
+      "end": 1467.8999938964844,
+      "text": "I don't think that's actually the case. Okay, because"
+    },
+    {
+      "start": 1469.1799926757812,
+      "end": 1470.3000030517578,
+      "text": "um"
+    },
+    {
+      "start": 1470.3000030517578,
+      "end": 1473.3399963378906,
+      "text": "Well, they realized that and they were having such a difficult time getting ahead"
+    },
+    {
+      "start": 1474.1399993896484,
+      "end": 1479.1000061035156,
+      "text": "Turns out we're a bit more complex than that. Anyways, that's perception. Okay, but wait, wait in what ways are we more complex?"
+    },
+    {
+      "start": 1479.3399963378906,
+      "end": 1481.1799926757812,
+      "text": "Okay. Okay. So for"
+    },
+    {
+      "start": 1481.1799926757812,
+      "end": 1486.9400024414062,
+      "text": "You have a snake. Okay, you don't see the snake think about the snake biting you and then act. Oh, yeah"
+    },
+    {
+      "start": 1486.9400024414062,
+      "end": 1488.9400024414062,
+      "text": "there's different models of how"
+    },
+    {
+      "start": 1489.6600036621094,
+      "end": 1491.6600036621094,
+      "text": "Of how we react with this"
+    },
+    {
+      "start": 1492.3000030517578,
+      "end": 1494.3000030517578,
+      "text": "Right, but don't you"
+    },
+    {
+      "start": 1494.3800048828125,
+      "end": 1498.5399932861328,
+      "text": "Isn't there like a more complex system than input? This is just a genuine question"
+    },
+    {
+      "start": 1498.5399932861328,
+      "end": 1501.5,
+      "text": "I I think you know what I mean? Like how it works in the brain. Yeah"
+    },
+    {
+      "start": 1503.020004272461,
+      "end": 1505.020004272461,
+      "text": "Okay, there's there's two different things that place you"
+    },
+    {
+      "start": 1506.3000030517578,
+      "end": 1508.5399932861328,
+      "text": "so the first one is like the thinking right like when I I"
+    },
+    {
+      "start": 1509.1000061035156,
+      "end": 1512.5399932861328,
+      "text": "and have you read thinking fast and slow I have okay, right so the"
+    },
+    {
+      "start": 1513.259994506836,
+      "end": 1515.259994506836,
+      "text": "the two things right but like"
+    },
+    {
+      "start": 1516.1399993896484,
+      "end": 1517.979995727539,
+      "text": "what i'm saying is is"
+    },
+    {
+      "start": 1517.979995727539,
+      "end": 1523.020004272461,
+      "text": "Is that it's kind of like there and in psychology we learned about the different models of thinking and reacting"
+    },
+    {
+      "start": 1523.3399963378906,
+      "end": 1526.2200012207031,
+      "text": "So it's like I can talk to you and think and then talk"
+    },
+    {
+      "start": 1526.5399932861328,
+      "end": 1529.020004272461,
+      "text": "But like the snake like it'll go straight to my amygdala, right?"
+    },
+    {
+      "start": 1529.020004272461,
+      "end": 1534.5399932861328,
+      "text": "Like it'll trigger all sorts of shit in my brain and I won't think about it. I'll just like do something. Um,"
+    },
+    {
+      "start": 1536.4600067138672,
+      "end": 1538.4600067138672,
+      "text": "The thing is I still think that's input output"
+    },
+    {
+      "start": 1538.8600006103516,
+      "end": 1542.6199951171875,
+      "text": "My input is still a snake and at the end of the day i'm still there. Oh, I see. It doesn't really matter"
+    },
+    {
+      "start": 1542.6199951171875,
+      "end": 1546.0599975585938,
+      "text": "I'm a more of a behaviorist in that sense. I don't really care what goes on here"
+    },
+    {
+      "start": 1546.3800048828125,
+      "end": 1548.3800048828125,
+      "text": "It's just like at the end of the day we are humans"
+    },
+    {
+      "start": 1548.5399932861328,
+      "end": 1553.3399963378906,
+      "text": "We have learned that snakes are dangerous and we've implanted that enough deep enough in our minds that we don't have to think"
+    },
+    {
+      "start": 1553.8200073242188,
+      "end": 1558.6999969482422,
+      "text": "About if snakes are dangerous, we just see one. We go out scary. Bye. Yeah. Goodbye, right?"
+    },
+    {
+      "start": 1559.740005493164,
+      "end": 1566.4599914550781,
+      "text": "Fair enough. Yeah. No fair enough. Okay, right. So in what ways in what situation are we not input output? Um,"
+    },
+    {
+      "start": 1567.260009765625,
+      "end": 1569.260009765625,
+      "text": "I concede you're right"
+    },
+    {
+      "start": 1571.1799926757812,
+      "end": 1574.8599853515625,
+      "text": "I didn't think of that. Okay. Okay. You clarify the definitional thing. No, no, right, right, right, right"
+    },
+    {
+      "start": 1575.8200073242188,
+      "end": 1580.8599853515625,
+      "text": "Right, I guess it was more okay. Yeah fair enough. Yeah, that makes sense actually because like perception. Yeah. Yeah"
+    },
+    {
+      "start": 1581.739990234375,
+      "end": 1583.5,
+      "text": "Okay, right now"
+    },
+    {
+      "start": 1583.5,
+      "end": 1585.5799865722656,
+      "text": "let's get back to that ai thing, which is um"
+    },
+    {
+      "start": 1587.739990234375,
+      "end": 1591.8200073242188,
+      "text": "Right, it's soulless it's soulless and it's oh my god"
+    },
+    {
+      "start": 1593.3399963378906,
+      "end": 1595.4200134277344,
+      "text": "I lost my train of thought. I love no"
+    },
+    {
+      "start": 1597.0199890136719,
+      "end": 1601.0199890136719,
+      "text": "It's so that's the ai guys they were looking at perception right and"
+    },
+    {
+      "start": 1601.5799865722656,
+      "end": 1607.8200073242188,
+      "text": "They were thinking about how we don't just see things react and they were having trouble getting ahead and yeah"
+    },
+    {
+      "start": 1612.7000122070312,
+      "end": 1614.7000122070312,
+      "text": "No, I lost oh no"
+    },
+    {
+      "start": 1616.2999877929688,
+      "end": 1618.2999877929688,
+      "text": "I fucking hate when this happens"
+    },
+    {
+      "start": 1618.8599853515625,
+      "end": 1620.8599853515625,
+      "text": "Yeah"
+    },
+    {
+      "start": 1621.3399963378906,
+      "end": 1623.3399963378906,
+      "text": "No"
+    },
+    {
+      "start": 1623.5799865722656,
+      "end": 1625.6600036621094,
+      "text": "What were you saying before that too"
+    },
+    {
+      "start": 1626.5400085449219,
+      "end": 1630.6199951171875,
+      "text": "The ai how it doesn't have the ability to combine with the genetics, right?"
+    },
+    {
+      "start": 1630.7799987792969,
+      "end": 1634.1400146484375,
+      "text": "Like it's not making anything new. It just has all of the texts on the internet"
+    },
+    {
+      "start": 1634.2999877929688,
+      "end": 1636.5400085449219,
+      "text": "It doesn't have a soul right input output, right?"
+    },
+    {
+      "start": 1636.7000122070312,
+      "end": 1642.1400146484375,
+      "text": "The path ahead of it is just like the path that we make as humans like it's just all of the text on the internet"
+    },
+    {
+      "start": 1642.1400146484375,
+      "end": 1643.6600036621094,
+      "text": "Like it's not"
+    },
+    {
+      "start": 1643.6600036621094,
+      "end": 1645.6600036621094,
+      "text": "Something right, right, right on its own"
+    },
+    {
+      "start": 1646.7799987792969,
+      "end": 1651.3399963378906,
+      "text": "Right. Okay. This is sorry. I just had another idea which is this is really interesting because"
+    },
+    {
+      "start": 1651.4200134277344,
+      "end": 1655.1000061035156,
+      "text": "So white so you would think both of them would be right, but that's the thing"
+    },
+    {
+      "start": 1655.6600036621094,
+      "end": 1659.1000061035156,
+      "text": "That's this is what I what i'm trying what i've saw enough fair enough"
+    },
+    {
+      "start": 1659.1000061035156,
+      "end": 1662.7000122070312,
+      "text": "Fair enough is that we have something to combine with right?"
+    },
+    {
+      "start": 1663.260009765625,
+      "end": 1666.7000122070312,
+      "text": "We come in and then the question for me has always been"
+    },
+    {
+      "start": 1667.3399963378906,
+      "end": 1671.9200134277344,
+      "text": "Do we create something new right and it's such a huge question that has so many implications"
+    },
+    {
+      "start": 1672.9400024414062,
+      "end": 1674.9400024414062,
+      "text": "Devastating question to you"
+    },
+    {
+      "start": 1675.8999938964844,
+      "end": 1680.5400085449219,
+      "text": "I don't know if you know about it, but it's just the idea that you cannot create or destroy matter, right?"
+    },
+    {
+      "start": 1680.7000122070312,
+      "end": 1683.5799865722656,
+      "text": "And this is true in the world, right? Right if I burn this"
+    },
+    {
+      "start": 1684.7000122070312,
+      "end": 1686.7000122070312,
+      "text": "Like I will in the landfill"
+    },
+    {
+      "start": 1686.7799987792969,
+      "end": 1688.7799987792969,
+      "text": "It'll get converted into"
+    },
+    {
+      "start": 1689.0199890136719,
+      "end": 1692.7799987792969,
+      "text": "Heat energy and then I'll be able to use that energy to create new things"
+    },
+    {
+      "start": 1693.3399963378906,
+      "end": 1695.9800109863281,
+      "text": "And then I'll be able to use that energy to create new things"
+    },
+    {
+      "start": 1696.5400085449219,
+      "end": 1699.3399963378906,
+      "text": "And then I'll be able to use that energy to create new things"
+    },
+    {
+      "start": 1700.2999877929688,
+      "end": 1702.2999877929688,
+      "text": "Like I will in the landfill"
+    },
+    {
+      "start": 1702.3800048828125,
+      "end": 1704.2200012207031,
+      "text": "It'll get converted into"
+    },
+    {
+      "start": 1704.2200012207031,
+      "end": 1708.0599975585938,
+      "text": "Uh heat energy and ash which is a physical thing again"
+    },
+    {
+      "start": 1708.5400085449219,
+      "end": 1712.0599975585938,
+      "text": "And then that'll get turned into gas like it the no matter will be destroyed"
+    },
+    {
+      "start": 1712.2200012207031,
+      "end": 1717.1799926757812,
+      "text": "Basically, is it possible to destroy or just create matter? Wow. It doesn't exist. Hey"
+    },
+    {
+      "start": 1718.0599975585938,
+      "end": 1719.0199890136719,
+      "text": "um"
+    },
+    {
+      "start": 1719.0199890136719,
+      "end": 1726.2999877929688,
+      "text": "Right. Yeah, so the gas just never leaves right right like it just becomes something I really didn't know that everything becomes something else. Wow"
+    },
+    {
+      "start": 1726.4599914550781,
+      "end": 1727.9800109863281,
+      "text": "um"
+    },
+    {
+      "start": 1727.9800109863281,
+      "end": 1732.9400024414062,
+      "text": "And so right right. This is just like, you know, i've never yeah, that's really cool. This is the basis of our world"
+    },
+    {
+      "start": 1733.5799865722656,
+      "end": 1734.6199951171875,
+      "text": "um"
+    },
+    {
+      "start": 1734.6199951171875,
+      "end": 1740.8599853515625,
+      "text": "And so in the same way can humans ever create anything right? We love to say we create art"
+    },
+    {
+      "start": 1742.1400146484375,
+      "end": 1747.260009765625,
+      "text": "But in my head that was always just i'm taking in all the things that i've seen and i'm spitting them out"
+    },
+    {
+      "start": 1747.5,
+      "end": 1749.5,
+      "text": "Right in a way that works for me, I guess"
+    },
+    {
+      "start": 1750.0599975585938,
+      "end": 1751.5,
+      "text": "but I think"
+    },
+    {
+      "start": 1751.5,
+      "end": 1753.5,
+      "text": "What this ai problem has made me realize"
+    },
+    {
+      "start": 1753.9800109863281,
+      "end": 1755.5799865722656,
+      "text": "is that"
+    },
+    {
+      "start": 1755.5799865722656,
+      "end": 1757.4200134277344,
+      "text": "our creation of something"
+    },
+    {
+      "start": 1757.4200134277344,
+      "end": 1762.6199951171875,
+      "text": "Like of course everything is like a remix of something else right like in some way and I still concur with that"
+    },
+    {
+      "start": 1762.9400024414062,
+      "end": 1766.2999877929688,
+      "text": "but what has changed in my view with the ai thing was is that"
+    },
+    {
+      "start": 1766.9400024414062,
+      "end": 1769.739990234375,
+      "text": "we're able to combine it with our"
+    },
+    {
+      "start": 1770.2999877929688,
+      "end": 1776.7000122070312,
+      "text": "We're able to touch our souls right in a way that the that the ai can't in a way that we"
+    },
+    {
+      "start": 1777.1799926757812,
+      "end": 1781.8999938964844,
+      "text": "But what does that mean? Okay. Okay. No fair enough. Yeah, I don't I don't know. I don't I don't know"
+    },
+    {
+      "start": 1782.3800048828125,
+      "end": 1784.0599975585938,
+      "text": "I haven't completely figured it out, right?"
+    },
+    {
+      "start": 1784.0599975585938,
+      "end": 1789.0199890136719,
+      "text": "But I I do believe that we can create something just not in the same way that I thought so before"
+    },
+    {
+      "start": 1789.8200073242188,
+      "end": 1791.8200073242188,
+      "text": "Right. No, I agree with you, right?"
+    },
+    {
+      "start": 1792.2200012207031,
+      "end": 1797.8999938964844,
+      "text": "And so that's what separates us from the thing. They're both input output, but we have something to combine with we have a right"
+    },
+    {
+      "start": 1798.5400085449219,
+      "end": 1804.2200012207031,
+      "text": "Essence. Yeah something that oh, that's so interesting look at or make its own path with right"
+    },
+    {
+      "start": 1805.8200073242188,
+      "end": 1807.5,
+      "text": "Right because because"
+    },
+    {
+      "start": 1807.5,
+      "end": 1812.7000122070312,
+      "text": "Right because as humans, okay, so here's the thing because as humans we're always taking in. Um, yeah"
+    },
+    {
+      "start": 1812.7799987792969,
+      "end": 1817.6600036621094,
+      "text": "We're always taking in information too, right? Like we're kind of doing the same thing that the computers are doing"
+    },
+    {
+      "start": 1817.9800109863281,
+      "end": 1823.260009765625,
+      "text": "But different what we're doing, but how how are we doing it different because our brains have limitations, right?"
+    },
+    {
+      "start": 1823.8200073242188,
+      "end": 1828.0599975585938,
+      "text": "What ai does is reads that's really that's really fair millions of words"
+    },
+    {
+      "start": 1828.6199951171875,
+      "end": 1832.2999877929688,
+      "text": "And outputs this very good model at very a lot of things. Yeah"
+    },
+    {
+      "start": 1832.4600219726562,
+      "end": 1836,
+      "text": "But what we do is we take in a lot lot lot less information"
+    },
+    {
+      "start": 1836.6400146484375,
+      "end": 1840.3200073242188,
+      "text": "Orders of magnitude of less information and we do so much more with it"
+    },
+    {
+      "start": 1840.8800048828125,
+      "end": 1846.0800170898438,
+      "text": "Right. I see our brain. We're trained on that. And so we only see the color red"
+    },
+    {
+      "start": 1846.239990234375,
+      "end": 1848.8800048828125,
+      "text": "Maybe I didn't notice the little nuance on the thing"
+    },
+    {
+      "start": 1848.9600219726562,
+      "end": 1854,
+      "text": "But if I send it up if I send tragedy a picture of it, it will it'll see all of it, right?"
+    },
+    {
+      "start": 1854.7000122070312,
+      "end": 1857.760009765625,
+      "text": "tragedy follows all of the rules, but somehow"
+    },
+    {
+      "start": 1858.7999877929688,
+      "end": 1864.8800048828125,
+      "text": "That's not right. Yeah, it's not good art. No, like even as art even right you don't tell me it's just not"
+    },
+    {
+      "start": 1865.4199829101562,
+      "end": 1870.6400146484375,
+      "text": "Soulful art right? No, right and that's what the essence of art is, right, right?"
+    },
+    {
+      "start": 1871.5999755859375,
+      "end": 1878.4000244140625,
+      "text": "Yeah, what is art? If not, if what is good art, if not soulful art only gets prized prized priced"
+    },
+    {
+      "start": 1878.8800048828125,
+      "end": 1880.4000244140625,
+      "text": "very highly"
+    },
+    {
+      "start": 1880.4000244140625,
+      "end": 1885.4400024414062,
+      "text": "Because of the of the author or the the artist and what they've been through. Yeah. Yeah. Yeah and what it means, right?"
+    },
+    {
+      "start": 1885.5999755859375,
+      "end": 1890.8800048828125,
+      "text": "Right, right, right. That's a really good way to put it touch them and their soul and you understand where they come from"
+    },
+    {
+      "start": 1891.1199951171875,
+      "end": 1893.9199829101562,
+      "text": "Yeah, and if you buy it and you appreciate that right, right?"
+    },
+    {
+      "start": 1894.8800048828125,
+      "end": 1896.8800048828125,
+      "text": "I would not buy shit from"
+    },
+    {
+      "start": 1898.8800048828125,
+      "end": 1902.239990234375,
+      "text": "No kidding like it's not even about like this was made by a robot I don't care"
+    },
+    {
+      "start": 1902.8800048828125,
+      "end": 1906.719970703125,
+      "text": "Like even I do but even if I didn't I still wouldn't buy it because it's just not"
+    },
+    {
+      "start": 1907.1199951171875,
+      "end": 1912.239990234375,
+      "text": "No, it's not so and and and it kind of defeats the purpose of what you use it for too, right?"
+    },
+    {
+      "start": 1912.3200073242188,
+      "end": 1914.3200073242188,
+      "text": "Like look you shouldn't be saying"
+    },
+    {
+      "start": 1914.7999877929688,
+      "end": 1916.4000244140625,
+      "text": "write me"
+    },
+    {
+      "start": 1916.4000244140625,
+      "end": 1919.6799926757812,
+      "text": "You shouldn't be saying, you know, write me an essay. You shouldn't be saying. Um"
+    },
+    {
+      "start": 1920.5599975585938,
+      "end": 1923.2000122070312,
+      "text": "Write me this like super creative short story"
+    },
+    {
+      "start": 1923.8400268554688,
+      "end": 1927.1199951171875,
+      "text": "No, that's what we're for. You could use it to help you"
+    },
+    {
+      "start": 1927.6799926757812,
+      "end": 1932.4000244140625,
+      "text": "Right, you know you could use it to help you. I mean, yeah in some ways I do have an exception for that"
+    },
+    {
+      "start": 1932.47998046875,
+      "end": 1936.3200073242188,
+      "text": "But yeah, what's the exception? My exception is if it's a means to an end"
+    },
+    {
+      "start": 1936.9600219726562,
+      "end": 1941.52001953125,
+      "text": "so what that means is if i'm making a youtube video and then I need a"
+    },
+    {
+      "start": 1942.0800170898438,
+      "end": 1945.1199951171875,
+      "text": "A shot of like a cat walking through a tokyo night"
+    },
+    {
+      "start": 1946,
+      "end": 1948.719970703125,
+      "text": "I have three options. I can either go there and do it myself"
+    },
+    {
+      "start": 1949.52001953125,
+      "end": 1955.760009765625,
+      "text": "Ask somebody to do it pay for somebody in tokyo to do it third ask ai to do it. Definitely not ai"
+    },
+    {
+      "start": 1956.1599731445312,
+      "end": 1959.760009765625,
+      "text": "Definitely not. Ai. Yeah, I think ai really and the reason why is just because"
+    },
+    {
+      "start": 1960.0800170898438,
+      "end": 1964.7999877929688,
+      "text": "Because it's not important to the art of my video, right? It's just if i'm talking about okay, that's something and I need"
+    },
+    {
+      "start": 1965,
+      "end": 1971.3600001335144,
+      "text": "It's just a means to an end in my video. Oh, that's really it contributes towards a larger project that it has"
+    },
+    {
+      "start": 1971.3600001335144,
+      "end": 1975.9799995422363,
+      "text": "It doesn't really need to be right like if I if I say I only I exclusively play soccer"
+    },
+    {
+      "start": 1976.579999923706,
+      "end": 1978.579999923706,
+      "text": "Because I want to run a lot"
+    },
+    {
+      "start": 1978.8599996566772,
+      "end": 1984.2999992370605,
+      "text": "Then you don't need to do soccer as art. Okay, I don't blame you. No, right, right and if you and if you"
+    },
+    {
+      "start": 1984.8999996185303,
+      "end": 1989.8600006103516,
+      "text": "Do soccer in a way where you'd literally just run around a shit-ton and and you aren't really good"
+    },
+    {
+      "start": 1989.8600006103516,
+      "end": 1994.079999923706,
+      "text": "But like you are accomplishing your goal, you know good for you. That's fine runs, right?"
+    },
+    {
+      "start": 1995,
+      "end": 2000.159999847412,
+      "text": "But that's not art and that's okay. Yeah, that's for sure. That's just fine. Like it's fine. That's that's your goal"
+    },
+    {
+      "start": 2000.159999847412,
+      "end": 2001.3600006103516,
+      "text": "I think you okay"
+    },
+    {
+      "start": 2001.3600006103516,
+      "end": 2006.6800003051758,
+      "text": "I'll believe in watching but I think in that way in that way when it's a means to an end and you're not doing it"
+    },
+    {
+      "start": 2006.6800003051758,
+      "end": 2011.159999847412,
+      "text": "For art at all when it doesn't contribute to the art of my video. I think it's fine. It's cheaper"
+    },
+    {
+      "start": 2011.159999847412,
+      "end": 2017.2599983215332,
+      "text": "I can do it in 10 seconds. I can manipulate it in every little nuance that I want. It's not art and that's okay"
+    },
+    {
+      "start": 2017.439998626709,
+      "end": 2022.0400009155273,
+      "text": "Yeah, this is what I wanted out of it, right? You're right, right? Okay, I'll give you that. That's my exception in the rate"
+    },
+    {
+      "start": 2022.0400009155273,
+      "end": 2023.6800003051758,
+      "text": "That's so interesting"
+    },
+    {
+      "start": 2023.6800003051758,
+      "end": 2029.120002746582,
+      "text": "Only if it doesn't actually like let's say let's say let's say the title is cat in Tokyo, right?"
+    },
+    {
+      "start": 2029.120002746582,
+      "end": 2033.2799987792969,
+      "text": "But like then then yeah, then yeah, then probably not but I agree with you"
+    },
+    {
+      "start": 2033.2799987792969,
+      "end": 2038.7200012207031,
+      "text": "Yeah, and I actually think we do do that and we lied to ourselves doing what do you mean? Okay, so for example, like"
+    },
+    {
+      "start": 2039.2799987792969,
+      "end": 2044.400001525879,
+      "text": "Some you know, sometimes sometimes it's a you're reading somewhere. I don't know"
+    },
+    {
+      "start": 2044.400001525879,
+      "end": 2049.5599975585938,
+      "text": "Maybe maybe you're reading something and says it happens here and I'm like, hey, I have no clue where that place is"
+    },
+    {
+      "start": 2049.599998474121,
+      "end": 2054.9599990844727,
+      "text": "Well, I'm gonna use you know, I'm gonna use maybe I'm touching a different subject, but I'm gonna use you know"
+    },
+    {
+      "start": 2054.9599990844727,
+      "end": 2056.9599990844727,
+      "text": "My phone and see where that place is. Yeah"
+    },
+    {
+      "start": 2057.8399963378906,
+      "end": 2061.900001525879,
+      "text": "Right, and I think we do it sometimes for ideas to where it's well"
+    },
+    {
+      "start": 2061.900001525879,
+      "end": 2065.279998779297,
+      "text": "What did he think like tell me what this philosopher thinks of?"
+    },
+    {
+      "start": 2065.279998779297,
+      "end": 2069.9599990844727,
+      "text": "Uh-huh, um just to get a sense, you know what I mean? It's kind of should be to do that. What?"
+    },
+    {
+      "start": 2070.8399963378906,
+      "end": 2072.8399963378906,
+      "text": "if it doesn't if"
+    },
+    {
+      "start": 2072.879997253418,
+      "end": 2079.0800018310547,
+      "text": "The paper you're talking about like if the paper you're talking about is on one thing and you just have to mention that there's a"
+    },
+    {
+      "start": 2079.199996948242,
+      "end": 2082.879997253418,
+      "text": "Philosopher, you're not right. You don't have to be touched by the arts, right?"
+    },
+    {
+      "start": 2082.879997253418,
+      "end": 2088.5199966430664,
+      "text": "Right, like of course it would help if you were but that's completely right outcome outcome, right?"
+    },
+    {
+      "start": 2088.5199966430664,
+      "end": 2090.5199966430664,
+      "text": "But that's also like completely like air"
+    },
+    {
+      "start": 2092.5199966430664,
+      "end": 2099.5599975585938,
+      "text": "Not unrealistic like to say oh because I mentioned Hegel now you have to read all of his works and truly understand his life"
+    },
+    {
+      "start": 2099.5599975585938,
+      "end": 2105.479995727539,
+      "text": "And whatever like that's that's once tragedy becomes conscious that we're cooked because it's gonna be able to do that"
+    },
+    {
+      "start": 2105.479995727539,
+      "end": 2107.479995727539,
+      "text": "right, but like"
+    },
+    {
+      "start": 2109.0800018310547,
+      "end": 2113.1600036621094,
+      "text": "Because like, of course it has all of the text and it's able to do that in a couple seconds"
+    },
+    {
+      "start": 2113.1600036621094,
+      "end": 2119.720001220703,
+      "text": "So like then we're fucked but fuck that's scary until then we have art. Yeah, bro. You gotta stop"
+    },
+    {
+      "start": 2121.9199981689453,
+      "end": 2125.4400024414062,
+      "text": "Right, we're right all this all is getting to something else in June. Yeah"
+    },
+    {
+      "start": 2126.759994506836,
+      "end": 2132.1199951171875,
+      "text": "Right. I just had an idea because we don't use words like that too, right? Because why is it that um,"
+    },
+    {
+      "start": 2132.5599975585938,
+      "end": 2136.039993286133,
+      "text": "See people think they know words and then and then you are no, but it's true"
+    },
+    {
+      "start": 2137.039993286133,
+      "end": 2138.3600006103516,
+      "text": "Okay"
+    },
+    {
+      "start": 2138.3600006103516,
+      "end": 2140.3600006103516,
+      "text": "but it's true because um"
+    },
+    {
+      "start": 2140.8800048828125,
+      "end": 2146.720001220703,
+      "text": "You don't I don't think people I don't think I think we presume that we know the definitions of words"
+    },
+    {
+      "start": 2146.759994506836,
+      "end": 2149.960006713867,
+      "text": "More than we like to a man more than we"
+    },
+    {
+      "start": 2151.220001220703,
+      "end": 2156.4400024414062,
+      "text": "We don't know the definitions of words more than we're willing to a man"
+    },
+    {
+      "start": 2156.520004272461,
+      "end": 2163.1799926757812,
+      "text": "So for example, like there's a whole bunch of words, you know, like potential for example, you know, you ask people what potential is"
+    },
+    {
+      "start": 2163.1799926757812,
+      "end": 2165.259994506836,
+      "text": "I'm just using as an example. Most people say"
+    },
+    {
+      "start": 2166.259994506836,
+      "end": 2167.259994506836,
+      "text": "I"
+    },
+    {
+      "start": 2167.259994506836,
+      "end": 2172.740005493164,
+      "text": "It's something you know, like you certainly say you have potential. Yeah, but you you know"
+    },
+    {
+      "start": 2173.6600036621094,
+      "end": 2180.9400024414062,
+      "text": "What is potential and then you might say? Well, it's future striding and then well, why not just say that, you know, so I think I"
+    },
+    {
+      "start": 2181.9400024414062,
+      "end": 2185.3399963378906,
+      "text": "Think like linguistically we don't actually know"
+    },
+    {
+      "start": 2188.1399993896484,
+      "end": 2190.1399993896484,
+      "text": "Right"
+    },
+    {
+      "start": 2190.779998779297,
+      "end": 2192.4199981689453,
+      "text": "Yeah"
+    },
+    {
+      "start": 2192.4199981689453,
+      "end": 2200.1799926757812,
+      "text": "And we're doing and we're doing that like condensing of information that you're talking because potential feels diff feels different than future"
+    },
+    {
+      "start": 2200.1799926757812,
+      "end": 2202.5,
+      "text": "Striving right like in some way, right?"
+    },
+    {
+      "start": 2203.020004272461,
+      "end": 2205.020004272461,
+      "text": "It has a different feeling"
+    },
+    {
+      "start": 2205.6199951171875,
+      "end": 2211.539993286133,
+      "text": "Exactly. What is that? It's the soul of the word. Oh, yeah, and that's slightly that's why you have misunderstandings"
+    },
+    {
+      "start": 2211.539993286133,
+      "end": 2217.6600036621094,
+      "text": "It's slightly different for each person, right because we interpret it and we combine it. Oh my gosh, we combine it with ourselves, right?"
+    },
+    {
+      "start": 2217.779998779297,
+      "end": 2219.779998779297,
+      "text": "You combine it with your own"
+    },
+    {
+      "start": 2219.8200073242188,
+      "end": 2224.739990234375,
+      "text": "So, oh my god, that's good. And so the way that we weave words together a sentence is"
+    },
+    {
+      "start": 2225.260009765625,
+      "end": 2230.5,
+      "text": "Is exactly that right like it's it's the combination of the words that you find that come to you"
+    },
+    {
+      "start": 2230.8999938964844,
+      "end": 2237.1000061035156,
+      "text": "That that you see that are part of your path and that makes sense for your path and the way that you see the words"
+    },
+    {
+      "start": 2237.1000061035156,
+      "end": 2239.1000061035156,
+      "text": "And they're sold. Yeah, right and"
+    },
+    {
+      "start": 2239.6600036621094,
+      "end": 2245.220001220703,
+      "text": "And that's why nobody has to come up with the combination of words that you speak, right? Right, right, right. That's really good"
+    },
+    {
+      "start": 2245.6600036621094,
+      "end": 2250.3399963378906,
+      "text": "That's amazing right and that and that explains why people talk differently, right?"
+    },
+    {
+      "start": 2250.7000122070312,
+      "end": 2254.4200134277344,
+      "text": "Right because everyone well, we're talking English, but we talk differently. Yeah"
+    },
+    {
+      "start": 2254.980010986328,
+      "end": 2262.260009765625,
+      "text": "Right, we're right. We have our own path because we attribute some words to our souls more than others. I think so, right?"
+    },
+    {
+      "start": 2262.260009765625,
+      "end": 2265.4200134277344,
+      "text": "Yeah, right. Okay. Now, let me add something on there"
+    },
+    {
+      "start": 2265.4200134277344,
+      "end": 2270.5799865722656,
+      "text": "yeah, which is to say I think you can make a case that whatever you're outputting is"
+    },
+    {
+      "start": 2270.5799865722656,
+      "end": 2273.2999877929688,
+      "text": "Obviously reflective of like the things you've been doing"
+    },
+    {
+      "start": 2273.8599853515625,
+      "end": 2279.1799926757812,
+      "text": "So for example, like if you're if you're a very good, um soccer player, you could kind of derive that. Hey, maybe this guy's been"
+    },
+    {
+      "start": 2280.019989013672,
+      "end": 2283.260009765625,
+      "text": "Quite a long time. Yeah, right. We're right"
+    },
+    {
+      "start": 2283.260009765625,
+      "end": 2290.5799865722656,
+      "text": "So so maybe something that's right something that's artful and meaningful and touches your soul that has to be developed"
+    },
+    {
+      "start": 2292.6600036621094,
+      "end": 2295.0599975585938,
+      "text": "For it to be art not for it to be meaningful"
+    },
+    {
+      "start": 2295.0599975585938,
+      "end": 2298.019989013672,
+      "text": "Wait go again, so for something to be art"
+    },
+    {
+      "start": 2299.1400146484375,
+      "end": 2304.980010986328,
+      "text": "So for something to be art, I think you might have to practice at that a bit, right? Yeah"
+    },
+    {
+      "start": 2304.980010986328,
+      "end": 2307.0599975585938,
+      "text": "I mean you definitely because because you can't just find skill"
+    },
+    {
+      "start": 2307.0599975585938,
+      "end": 2311.459991455078,
+      "text": "Pardon because if I if I started painting tomorrow, I wouldn't be making art fair enough, right?"
+    },
+    {
+      "start": 2315.0599975585938,
+      "end": 2317.0599975585938,
+      "text": "Like even to myself"
+    },
+    {
+      "start": 2317.7000122070312,
+      "end": 2321.8200073242188,
+      "text": "I wouldn't I wouldn't feel like it's such a nice. Oh, that's good. That's good. That's good"
+    },
+    {
+      "start": 2322.3399963378906,
+      "end": 2324.4200134277344,
+      "text": "I wouldn't I wouldn't feel like it's such a nice"
+    },
+    {
+      "start": 2324.4200134277344,
+      "end": 2324.6600036621094,
+      "text": "Oh"
+    },
+    {
+      "start": 2324.6600036621094,
+      "end": 2330.0599975585938,
+      "text": "But if I took a painting class and I started learning how everybody else is it and then I put like 150 hours"
+    },
+    {
+      "start": 2330.0599975585938,
+      "end": 2334.260009765625,
+      "text": "You get some more practice. Maybe I am making art. Maybe I'm starting to make maybe great"
+    },
+    {
+      "start": 2334.779998779297,
+      "end": 2340.5,
+      "text": "But you need to have some that's you need to have some practice. I think yeah"
+    },
+    {
+      "start": 2340.5,
+      "end": 2346.4200134277344,
+      "text": "Yeah, absolutely. I think all this I'm thinking now. Yeah, all the things I consider my arts in my life"
+    },
+    {
+      "start": 2346.4200134277344,
+      "end": 2348.8200073242188,
+      "text": "I've put at least a thousand hours into it, right?"
+    },
+    {
+      "start": 2348.8200073242188,
+      "end": 2351.9400024414062,
+      "text": "Wow, and it's just like it's these are things that I"
+    },
+    {
+      "start": 2352.540008544922,
+      "end": 2357.0599975585938,
+      "text": "That I did for fun at the beginning and that I you had to learn the ropes for and that you failed a lot in"
+    },
+    {
+      "start": 2357.0599975585938,
+      "end": 2359.0599975585938,
+      "text": "and whatever, you know, I mean like"
+    },
+    {
+      "start": 2359.3399963378906,
+      "end": 2361.3399963378906,
+      "text": "Yeah"
+    },
+    {
+      "start": 2361.3399963378906,
+      "end": 2363.3399963378906,
+      "text": "Remember my elementary gym teacher"
+    },
+    {
+      "start": 2363.3399963378906,
+      "end": 2368.019989013672,
+      "text": "He would because we had to know the rules of sports and you pick on people and if they didn't know"
+    },
+    {
+      "start": 2368.220001220703,
+      "end": 2374.040008544922,
+      "text": "They'd be so embarrassed and my gym teacher always said don't be embarrassed failure is the path to"
+    },
+    {
+      "start": 2374.540008544922,
+      "end": 2378.3399963378906,
+      "text": "Actually learning because you know, you don't know something and then you could learn it"
+    },
+    {
+      "start": 2378.779998779297,
+      "end": 2380.9400024414062,
+      "text": "So failure is key. I really think so"
+    },
+    {
+      "start": 2381.459991455078,
+      "end": 2383.2999877929688,
+      "text": "like I can't think of"
+    },
+    {
+      "start": 2383.2999877929688,
+      "end": 2387.8999938964844,
+      "text": "Like who's made it big just because they and well, I mean unless your parents are wealthy"
+    },
+    {
+      "start": 2387.8999938964844,
+      "end": 2394.540008544922,
+      "text": "But like forget them if you don't have wealthy parents and when I say wealthy, I mean like really wealthy"
+    },
+    {
+      "start": 2394.540008544922,
+      "end": 2398.540008544922,
+      "text": "Yeah, like you it goes back to what you've been talking about"
+    },
+    {
+      "start": 2399.7000122070312,
+      "end": 2405.540008544922,
+      "text": "During some of our conversations where it's you really need to be you need to have something really to pry"
+    },
+    {
+      "start": 2405.739990234375,
+      "end": 2409.8599853515625,
+      "text": "Your life or yeah fail so much time so that you can make it big"
+    },
+    {
+      "start": 2409.8599853515625,
+      "end": 2412.7000122070312,
+      "text": "Yeah, I don't think you could just get in there and you're successful"
+    },
+    {
+      "start": 2412.739990234375,
+      "end": 2413.260009765625,
+      "text": "Yeah"
+    },
+    {
+      "start": 2413.260009765625,
+      "end": 2419.540008544922,
+      "text": "and if it is it might and if you are you might be in the wrong place and that's exactly why it goes exactly back to"
+    },
+    {
+      "start": 2419.540008544922,
+      "end": 2426.2999877929688,
+      "text": "that conversation about about how the people that fail the most are the ones that end up being the most successful and it's just about like"
+    },
+    {
+      "start": 2427.8200073242188,
+      "end": 2433.8599853515625,
+      "text": "Mm-hmm. It's about the motivation right? It's because you have more motivation to keep going and it's just like if I"
+    },
+    {
+      "start": 2434.5,
+      "end": 2440.0599975585938,
+      "text": "If I do bad on my German test, I'm gonna work hard, but if I do really bad, I'm gonna work even harder"
+    },
+    {
+      "start": 2440.0599975585938,
+      "end": 2444.6199951171875,
+      "text": "Yeah, guess who's gonna come out better the dude who does even worse, right?"
+    },
+    {
+      "start": 2444.6199951171875,
+      "end": 2449.1799926757812,
+      "text": "All right, right, right because he works harder and not only this time next time to yeah"
+    },
+    {
+      "start": 2449.1799926757812,
+      "end": 2455.3800048828125,
+      "text": "Yeah, and next time to that's probably that wears off kind of but the other guys wearing off even faster. That's right"
+    },
+    {
+      "start": 2455.3800048828125,
+      "end": 2461.8999938964844,
+      "text": "And so it's just like mm-hmm. You have to constantly remind yourself why you're doing a thing and that's the point of my short film"
+    },
+    {
+      "start": 2462.260009765625,
+      "end": 2466.6600036621094,
+      "text": "That's exactly right and then that's already that's me, right it's motivation"
+    },
+    {
+      "start": 2467.540008544922,
+      "end": 2472.540008544922,
+      "text": "For myself as a positive thing not as a negative thing not to say obviously there's nothing like failing, right?"
+    },
+    {
+      "start": 2472.8599853515625,
+      "end": 2479.6199951171875,
+      "text": "But if I'm able to not fail, yeah, and to still give myself that burst of energy through my own past work, right?"
+    },
+    {
+      "start": 2479.6199951171875,
+      "end": 2485.3400268554688,
+      "text": "I think that's really good to say. This is why you're doing this and to give myself something rather than take that's right"
+    },
+    {
+      "start": 2485.3400268554688,
+      "end": 2487.3400268554688,
+      "text": "That's right. I think that would be really"
+    },
+    {
+      "start": 2487.9000244140625,
+      "end": 2489.9000244140625,
+      "text": "Right. Let me add on. Yeah"
+    },
+    {
+      "start": 2490.1799926757812,
+      "end": 2496.219970703125,
+      "text": "While you're doing that because you're because you're seeing the things you want to see yeah, right well by inference"
+    },
+    {
+      "start": 2496.739990234375,
+      "end": 2502.260009765625,
+      "text": "That means, you know, there's some things you don't want to see and then you could think of that as the dragon behind you"
+    },
+    {
+      "start": 2502.6199951171875,
+      "end": 2505.0599975585938,
+      "text": "So you're motivated towards your goals"
+    },
+    {
+      "start": 2505.7000122070312,
+      "end": 2510.6199951171875,
+      "text": "But the but what you don't see some of what you don't see is really bad news"
+    },
+    {
+      "start": 2510.6199951171875,
+      "end": 2515.3400268554688,
+      "text": "And so that's also driving you forward to it's like the dragon behind you exactly, right?"
+    },
+    {
+      "start": 2515.5399780273438,
+      "end": 2521.3400268554688,
+      "text": "And the and we did this with now we did this with mice, right so so mice cheese"
+    },
+    {
+      "start": 2521.3400268554688,
+      "end": 2524.780029296875,
+      "text": "But they're all they have like a little weight. So they have to kind of like cheese"
+    },
+    {
+      "start": 2524.780029296875,
+      "end": 2529.4600219726562,
+      "text": "We're right, but then you have but then you have like a cat smell"
+    },
+    {
+      "start": 2529.4600219726562,
+      "end": 2532.739990234375,
+      "text": "Yeah, and then and then the mice don't go because you have cats there"
+    },
+    {
+      "start": 2532.739990234375,
+      "end": 2536.7000122070312,
+      "text": "Yeah, but now put the cat behind the night mice and then they really go right"
+    },
+    {
+      "start": 2536.7000122070312,
+      "end": 2542.1400146484375,
+      "text": "So what you're doing is that you're putting the cat smell behind behind you and you're really driving forward"
+    },
+    {
+      "start": 2542.6199951171875,
+      "end": 2546.9400024414062,
+      "text": "Right, right. This was a great call. Yeah. Yeah"
+    },
+    {
+      "start": 2549.6199951171875,
+      "end": 2555.260009765625,
+      "text": "Yeah, we covered so much ground last semester and I feel like we're just getting started now"
+    },
+    {
+      "start": 2558.9400024414062,
+      "end": 2563.3400268554688,
+      "text": "We have another month right but I don't know like I feel like this I"
+    },
+    {
+      "start": 2564.260009765625,
+      "end": 2567.780029296875,
+      "text": "Definitely did cover some ground. Yeah, but I feel like Boston"
+    }
+  ]
+}
