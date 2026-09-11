@@ -25,7 +25,9 @@
   <div class="empty-state">Loading…</div>
 </main>
 
-<script src="js/config.js"></script>
+<!-- Cache-busted: config.js can change at runtime (e.g. Admin's passphrase
+     setup commits to it), and GitHub Pages' CDN caches files for ~10min. -->
+<script>document.write('<script src="js/config.js?v=' + Date.now() + '"><\/script>');</script>
 <script src="js/util.js"></script>
 <script src="js/store.js"></script>
 <script src="js/conversation.js"></script>
