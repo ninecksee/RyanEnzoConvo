@@ -9,84 +9,73 @@
     "audio/2026-02-02-marxism-7543b6.part2.mp3"
   ],
   "audioFilename": "marxism-2026-02-02.mp3",
-  "summary": "The friends discuss the relevance and application of Marxism in literary criticism, questioning its utility compared to other critical schools. They explore the implications of using Marxist perspectives and the importance of context in literary analysis, while also touching on broader themes of free will and the nature of ideas.",
+  "summary": "The friends explore their differing views on Marxism as a school of literary criticism. They discuss the motivations behind various literary theories, particularly focusing on Marxism and its relevance today. One friend expresses skepticism about the utility of Marxist criticism, arguing that it often oversimplifies complex narratives by focusing solely on power imbalances. The other friend defends Marxism, suggesting it offers valuable insights into social injustices within literature. They delve into the implications of applying a singular lens to literary works and the potential drawbacks of such an approach. Ultimately, they agree on the importance of diverse perspectives in literary analysis.",
+  "majorPoints": [
+    "The conversation begins with one friend questioning the motivations behind Marxist literary criticism, suggesting that it lacks the same depth as other schools.",
+    "They discuss the value of having multiple opinions in literary criticism, acknowledging that each school has its own time and place.",
+    "One friend argues that while Marxism can be relevant, it often oversimplifies literature by focusing too heavily on power dynamics.",
+    "The friends explore the idea that literary critics may choose to focus on certain schools based on the relevance of the texts they engage with.",
+    "They debate whether a Marxist lens can be applied universally to all literature, with one friend arguing that it can lead to reductive interpretations.",
+    "The discussion shifts to the importance of context in literary criticism, emphasizing that not all works are suited for Marxist analysis.",
+    "They touch on the idea of predictions in literature and how they relate to broader societal issues, questioning the role of predictions in shaping literary criticism.",
+    "The friends explore the concept of free will in relation to ideas and creativity, discussing how personal experiences shape one's thoughts.",
+    "They conclude by agreeing that while Marxism has its place, it should not dominate literary criticism, and diverse perspectives are essential for a fuller understanding of literature."
+  ],
   "topics": [
     {
-      "name": "utility of literary criticism schools",
-      "timestamps": [
-        7,
-        11,
-        18
-      ]
-    },
-    {
-      "name": "Marxism's relevance today",
-      "timestamps": [
-        30,
-        38
-      ]
-    },
-    {
-      "name": "Freudian literary criticism",
-      "timestamps": [
-        24,
-        31
-      ]
-    },
-    {
-      "name": "power imbalances in literature",
-      "timestamps": [
-        18,
-        30
-      ]
-    },
-    {
-      "name": "criticizing Marxist perspectives",
-      "timestamps": [
-        38,
-        43
-      ]
-    },
-    {
-      "name": "historical criticism explained",
+      "name": "utility of Marxism in criticism",
       "timestamps": [
         11,
-        11
+        210
       ]
     },
     {
-      "name": "predictions and planning",
+      "name": "value of diverse opinions",
       "timestamps": [
-        24,
-        30
+        31,
+        161
       ]
     },
     {
-      "name": "free will discussion",
+      "name": "oversimplification in Marxist analysis",
       "timestamps": [
-        54,
-        54
+        183,
+        324
       ]
     },
     {
-      "name": "ownership of ideas",
+      "name": "context in literary criticism",
       "timestamps": [
-        41,
-        47
+        355,
+        585
       ]
     },
     {
-      "name": "social justice in literature",
+      "name": "predictions and literature",
       "timestamps": [
-        7,
-        11
+        901,
+        1090
       ]
     },
     {
-      "name": "importance of context",
+      "name": "free will and creativity",
       "timestamps": [
-        41,
-        43
+        1145,
+        1561
+      ]
+    },
+    {
+      "name": "importance of perspective",
+      "timestamps": [
+        1625,
+        1898
+      ]
+    },
+    {
+      "name": "conclusion on Marxism's relevance",
+      "timestamps": [
+        224,
+        2225
       ]
     }
   ],
