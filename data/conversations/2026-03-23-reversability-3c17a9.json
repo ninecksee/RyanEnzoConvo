@@ -8,88 +8,88 @@
     "audio/2026-03-23-reversability-3c17a9.part1.mp3"
   ],
   "audioFilename": "reversability-2026-03-23.mp3",
-  "summary": "The friends discuss the concept of irreversible versus reversible decisions, exploring how actions can lead to significant outcomes. They delve into the implications of free will, the predictability of actions, and how perceptions of decisions affect happiness and satisfaction.",
+  "summary": "The friends explore the concept of irreversible versus reversible decisions, discussing how actions can lead to outcomes that feel permanent. They delve into the idea that while some choices, like killing someone, are absolute, others, like attending college, may feel less significant. The conversation highlights how the perception of decisions can influence happiness and satisfaction. They also touch on the psychological implications of feeling trapped by irreversible choices and how this affects one's mindset. Ultimately, they conclude that while some decisions seem monumental, they can be viewed differently based on individual perspectives and experiences.",
+  "majorPoints": [
+    "The friends begin by discussing the difference between free will and predictability in human actions, suggesting that while actions can be predicted, they are not predetermined.",
+    "They introduce the idea of irreversible and reversible decisions, questioning how certain actions can lead to irreversible outcomes over time.",
+    "An example is given about a person who might become a killer due to a series of predictable actions influenced by their environment.",
+    "The friends debate the nature of irreversible decisions, using the example of killing someone as an absolute irreversible act, while also considering less severe decisions like dropping out of school.",
+    "They discuss how every action, even if reversible, can lead to a change in the state of the world, making it feel irreversible in a broader sense.",
+    "The conversation shifts to a study comparing satisfaction levels between those who can change their decisions versus those who cannot, revealing that the latter group tends to be happier.",
+    "They reflect on their own life choices, such as attending different schools, and how these decisions shape their goals and perceptions of happiness.",
+    "The friends conclude that while some decisions feel irreversible, they can still be approached with a mindset that allows for flexibility and adaptability.",
+    "They emphasize the importance of treating decisions as significant, even if they are reversible, to enhance satisfaction and reduce anxiety about making the 'wrong' choice.",
+    "Ultimately, they agree that personal perception plays a crucial role in determining the irreversibility of decisions, suggesting that individuals should assess the importance of their choices based on their own values."
+  ],
   "topics": [
     {
-      "name": "concept of free will",
+      "name": "free will versus predictability",
       "timestamps": [
         0,
-        4,
-        6,
-        20
+        23
+      ]
+    },
+    {
+      "name": "irreversible versus reversible decisions",
+      "timestamps": [
+        43,
+        62
       ]
     },
     {
       "name": "predictability of actions",
       "timestamps": [
-        6,
-        23,
-        37
+        128,
+        160
       ]
     },
     {
-      "name": "irreversible vs reversible decisions",
+      "name": "psychological implications of decisions",
       "timestamps": [
-        43,
-        52,
-        57,
-        57
+        578,
+        603
       ]
     },
     {
-      "name": "examples of irreversible actions",
+      "name": "personal reflections on choices",
       "timestamps": [
-        0,
-        11,
-        37
+        612,
+        662
       ]
     },
     {
-      "name": "impact of socioeconomic factors",
+      "name": "study on decision satisfaction",
       "timestamps": [
-        0,
-        6,
-        23
+        580,
+        634
       ]
     },
     {
-      "name": "satisfaction with decisions",
+      "name": "perception of happiness",
       "timestamps": [
-        37,
-        37,
-        57
+        1024,
+        1084
       ]
     },
     {
-      "name": "psychological effects of choices",
+      "name": "importance of treating decisions seriously",
       "timestamps": [
-        37,
-        52,
-        52
+        1501,
+        1564
       ]
     },
     {
-      "name": "perception of life choices",
+      "name": "individual assessment of decisions",
       "timestamps": [
-        11,
-        14,
-        14
+        1680,
+        1717
       ]
     },
     {
-      "name": "decision-making processes",
+      "name": "flexibility in decision-making",
       "timestamps": [
-        20,
-        20,
-        29
-      ]
-    },
-    {
-      "name": "importance of minor decisions",
-      "timestamps": [
-        20,
-        23,
-        23
+        1742,
+        1771
       ]
     }
   ],
