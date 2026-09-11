@@ -1,0 +1,4277 @@
+{
+  "id": "2026-03-27-performanceunderstress-bcdbc5",
+  "title": "PerformanceUnderStress",
+  "date": "2026-03-27",
+  "duration": 2071.116,
+  "audio": [
+    "audio/2026-03-27-performanceunderstress-bcdbc5.part0.mp3",
+    "audio/2026-03-27-performanceunderstress-bcdbc5.part1.mp3",
+    "audio/2026-03-27-performanceunderstress-bcdbc5.part2.mp3"
+  ],
+  "audioFilename": "performanceunderstress-2026-03-27.mp3",
+  "summary": "The friends discuss the impact of stress on performance, particularly in academic and athletic contexts. They explore the idea that while some people claim to perform better under stress, true performance may come from a place of relaxation and authenticity, allowing for genuine expression and learning.",
+  "topics": [
+    {
+      "name": "IV vs Regular Kids",
+      "timestamps": [
+        0,
+        6,
+        11,
+        17,
+        24
+      ]
+    },
+    {
+      "name": "Procrastination and Stress",
+      "timestamps": [
+        32,
+        38,
+        44,
+        49,
+        54
+      ]
+    },
+    {
+      "name": "The Importance of Early Preparation",
+      "timestamps": [
+        0,
+        6,
+        11,
+        17,
+        24
+      ]
+    },
+    {
+      "name": "Physics and Inertia",
+      "timestamps": [
+        0,
+        28,
+        32,
+        38
+      ]
+    },
+    {
+      "name": "Stress and Performance",
+      "timestamps": [
+        6,
+        44,
+        44,
+        49,
+        54
+      ]
+    },
+    {
+      "name": "Soccer Performance Under Pressure",
+      "timestamps": [
+        11,
+        17,
+        24,
+        28,
+        32
+      ]
+    },
+    {
+      "name": "Learning vs Grades",
+      "timestamps": [
+        17,
+        17,
+        24,
+        32
+      ]
+    },
+    {
+      "name": "Self-Improvement Mindset",
+      "timestamps": [
+        38,
+        44,
+        49,
+        54
+      ]
+    },
+    {
+      "name": "Authenticity in Conversations",
+      "timestamps": [
+        32,
+        38,
+        44,
+        44
+      ]
+    },
+    {
+      "name": "Passion vs Performative Learning",
+      "timestamps": [
+        17,
+        24,
+        28,
+        32
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 5.559999942779541,
+      "text": "IV kids were, most of them were better than the regular kids, and so the regular kids"
+    },
+    {
+      "start": 5.559999942779541,
+      "end": 10.800000190734863,
+      "text": "had this brilliant idea, this is not me, he was just talking about his experiences as"
+    },
+    {
+      "start": 10.800000190734863,
+      "end": 17.079999923706055,
+      "text": "a teacher, and he said the regular boys, they had a brilliant idea to go up to the IV girls"
+    },
+    {
+      "start": 17.079999923706055,
+      "end": 23.520000457763672,
+      "text": "and ask them, hey, what do you think about this short story, and the IV girls actually"
+    },
+    {
+      "start": 23.520000457763672,
+      "end": 27.600000381469727,
+      "text": "fucked them over by saying, oh this story is about this and you should write on this"
+    },
+    {
+      "start": 27.600000381469727,
+      "end": 32.15999984741211,
+      "text": "and you should do this and you should do that, and the regular boys, they were like, yes,"
+    },
+    {
+      "start": 32.15999984741211,
+      "end": 38.36000061035156,
+      "text": "yes, I want to pass, hey, thank you, and he was like, my English teacher was like, don't"
+    },
+    {
+      "start": 38.36000061035156,
+      "end": 43.599998474121094,
+      "text": "listen to IV, don't listen, like you got to do it yourself sometimes too, right, so you"
+    },
+    {
+      "start": 43.599998474121094,
+      "end": 49.119998931884766,
+      "text": "can fuck people over, and that's kind of what I did, right, because, yeah, well, there was"
+    },
+    {
+      "start": 49.119998931884766,
+      "end": 53.599998474121094,
+      "text": "these two, there was these three people, right, they were really good, like I was in their"
+    },
+    {
+      "start": 53.599998474121094,
+      "end": 58.880001068115234,
+      "text": "gym class, and they were all fine, but I wasn't fucking them over, but I wasn't saying"
+    },
+    {
+      "start": 58.880001068115234,
+      "end": 63.68000030517578,
+      "text": "anything like brilliant either, I was like, I was just saying like normal stuff, like"
+    },
+    {
+      "start": 63.68000030517578,
+      "end": 67.36000061035156,
+      "text": "you read a story, like what you get from it is probably what I get from it, and I was"
+    },
+    {
+      "start": 67.36000061035156,
+      "end": 72.36000061035156,
+      "text": "just talking about that, and they were like, that's so brilliant, that's so brilliant,"
+    },
+    {
+      "start": 72.36000061035156,
+      "end": 76.5199966430664,
+      "text": "y'all want to write that, you are like so brilliant, yeah, thank you, I'm going to get"
+    },
+    {
+      "start": 76.5199966430664,
+      "end": 81.4000015258789,
+      "text": "an easy 90, I'm like, no, this is like, I'm literally saying like what I think the title"
+    },
+    {
+      "start": 81.4000015258789,
+      "end": 88.12000274658203,
+      "text": "is, like it's not that deep, anyways, yeah, so you, yeah, yeah, no, it's true though,"
+    },
+    {
+      "start": 88.12000274658203,
+      "end": 93.31999969482422,
+      "text": "it's true, yeah, that's the downfall, but honestly, I think, I think I'd rather that"
+    },
+    {
+      "start": 93.31999969482422,
+      "end": 99.5999984741211,
+      "text": "like in my current situation now, I think I would prefer that than the other one, just"
+    },
+    {
+      "start": 99.5999984741211,
+      "end": 105.76000213623047,
+      "text": "because I've been, like all throughout Dawson, oh my god, I was last minute everything, I"
+    },
+    {
+      "start": 105.76000213623047,
+      "end": 111.08000183105469,
+      "text": "was last minute everything, every, most people are, I think so too, the other thing that"
+    },
+    {
+      "start": 111.08000183105469,
+      "end": 119.72000122070312,
+      "text": "I think about is, like doing it more in advance, you have way more time to think it over, and"
+    },
+    {
+      "start": 119.72000122070312,
+      "end": 123.55999755859375,
+      "text": "that's something, I hate, I'm sorry, that's something, but it's always that way, like,"
+    },
+    {
+      "start": 123.55999755859375,
+      "end": 129,
+      "text": "is it though, like, no, no, it's always the payoff of, you do it early, but it's so hard"
+    },
+    {
+      "start": 129,
+      "end": 134.16000366210938,
+      "text": "to do it early, doing it early is better in almost every way, but it's so hard to do it"
+    },
+    {
+      "start": 134.16000366210938,
+      "end": 137.9600067138672,
+      "text": "early, right, because there's no motivation, because you have no reason to, right, right,"
+    },
+    {
+      "start": 137.9600067138672,
+      "end": 141.8800048828125,
+      "text": "right, because you could be doing anything else, yeah, but obviously once you get it"
+    },
+    {
+      "start": 141.8800048828125,
+      "end": 145.39999389648438,
+      "text": "done, it feels so much better, right, to have it gotten done, and also then you get all"
+    },
+    {
+      "start": 145.39999389648438,
+      "end": 149.16000366210938,
+      "text": "the free time saying, I did it already, that's right, that's right, that's right, right, right,"
+    },
+    {
+      "start": 149.16000366210938,
+      "end": 154.39999389648438,
+      "text": "right, I guess, yeah, right, right, I guess, you know what, I've read, I'm reading Faulkner"
+    },
+    {
+      "start": 154.39999389648438,
+      "end": 159.52000427246094,
+      "text": "now as they lay dying, and there's this, and there's this like one character who said,"
+    },
+    {
+      "start": 159.52000427246094,
+      "end": 163.27999877929688,
+      "text": "what's hard is the start and the end, like I never really thought about that, but it's"
+    },
+    {
+      "start": 163.27999877929688,
+      "end": 168.60000610351562,
+      "text": "the start and the end that's really hard, the middle, the middle, like everyone succeeds"
+    },
+    {
+      "start": 168.60000610351562,
+      "end": 174.8000030517578,
+      "text": "in the middle, and I'm like, oh my god, you have the inertia, right, that's in physics"
+    },
+    {
+      "start": 174.8000030517578,
+      "end": 180.63999938964844,
+      "text": "too, right, you ever realize that to start moving something literally takes more energy"
+    },
+    {
+      "start": 180.63999938964844,
+      "end": 186.44000244140625,
+      "text": "than to keep it moving, like this is like literally true, and to stop it, you need decelerative"
+    },
+    {
+      "start": 186.52000427246094,
+      "end": 194.44000244140625,
+      "text": "right, right, you're gonna, in an elevator, you're like heaviest when you're, when you're"
+    },
+    {
+      "start": 194.44000244140625,
+      "end": 199.47999572753906,
+      "text": "speeding up, right, you're pushing down the most when you're speeding up, and then you"
+    },
+    {
+      "start": 199.47999572753906,
+      "end": 203.55999755859375,
+      "text": "weigh your normal weight when you're moving at the same speed, and then when you're slowing"
+    },
+    {
+      "start": 203.55999755859375,
+      "end": 207.44000244140625,
+      "text": "down, you're lighter, right, right, right, but it's only at those two states when you're"
+    },
+    {
+      "start": 207.44000244140625,
+      "end": 212.27999877929688,
+      "text": "accelerating or decelerating that something's actually changing, right, no matter, you could"
+    },
+    {
+      "start": 212.27999877929688,
+      "end": 218.0800018310547,
+      "text": "be going at 20,000 miles an hour, but if you're not changing speed, you're all the"
+    },
+    {
+      "start": 218.0800018310547,
+      "end": 222.32000732421875,
+      "text": "same, everything's the same, there's no acceleration, I didn't even know that, wow, right, you could"
+    },
+    {
+      "start": 222.32000732421875,
+      "end": 228.36000061035156,
+      "text": "do nothing and everything would keep happening, right, right, that's so, it's so true, it's"
+    },
+    {
+      "start": 228.36000061035156,
+      "end": 233.9600067138672,
+      "text": "so true to like life and like everything, right, right, I mean, I did feel like when"
+    },
+    {
+      "start": 233.9600067138672,
+      "end": 238.67999267578125,
+      "text": "I did finish that essay, I was like, I'm good, you know, like I could focus on other stuff,"
+    },
+    {
+      "start": 238.67999267578125,
+      "end": 244.47999572753906,
+      "text": "but I guess what I mean is, because if people, let's say you put it off to the last day,"
+    },
+    {
+      "start": 244.47999572753906,
+      "end": 249.0800018310547,
+      "text": "well, you're not thinking about it the third, you're not thinking about it two days before"
+    },
+    {
+      "start": 249.0800018310547,
+      "end": 253.1999969482422,
+      "text": "or one day before, because what you're thinking is, oh, I'll do it the last day, and so you"
+    },
+    {
+      "start": 253.1999969482422,
+      "end": 257.8800048828125,
+      "text": "kind of save all your stress for that last day, then it sucks, right, then you're stressed,"
+    },
+    {
+      "start": 257.8800048828125,
+      "end": 263.239990234375,
+      "text": "yeah, well, I mean, I get, but you're stressed when you write beforehand too, no, no, maybe"
+    },
+    {
+      "start": 263.239990234375,
+      "end": 272.8800048828125,
+      "text": "you're less stressed, I don't think, I don't, that's a, actually, that's a good point, no,"
+    },
+    {
+      "start": 272.8800048828125,
+      "end": 285.67999267578125,
+      "text": "I'm not really, yeah, I thought about it, I'm not as stressed, honestly, honestly, listen,"
+    },
+    {
+      "start": 285.67999267578125,
+      "end": 290.1199951171875,
+      "text": "I know, I know a little bit of stress is good for you, but honestly, I would rather have"
+    },
+    {
+      "start": 290.1600036621094,
+      "end": 296.44000244140625,
+      "text": "no stress, I would rather have no stress, because here's the thing, like, no stress,"
+    },
+    {
+      "start": 296.44000244140625,
+      "end": 303.55999755859375,
+      "text": "oh my God, I think is, because it shows what you know, it shows what you, I really believe that,"
+    },
+    {
+      "start": 303.55999755859375,
+      "end": 308.5199890136719,
+      "text": "so for example, I went to Maya's class one time, because it was a book I read, Demons,"
+    },
+    {
+      "start": 308.5199890136719,
+      "end": 314.32000732421875,
+      "text": "and she was teaching on it, and then she said, well, I'd like to introduce, I'd like to introduce"
+    },
+    {
+      "start": 314.32000732421875,
+      "end": 318.8399963378906,
+      "text": "this, she actually said it, I'd like to, as you'll realize, we have an unfamiliar face here,"
+    },
+    {
+      "start": 318.8399963378906,
+      "end": 326.7200012207031,
+      "text": "I'd like to introduce Mr. Duguay, I'm dead serious, a scholar in literature at McGill,"
+    },
+    {
+      "start": 326.7200012207031,
+      "end": 330.3599853515625,
+      "text": "to now come over and take over the class, I did not know she was going to do that,"
+    },
+    {
+      "start": 330.3599853515625,
+      "end": 335.239990234375,
+      "text": "and I took over the class, but here's the thing, I wasn't stressed, because I had no clue,"
+    },
+    {
+      "start": 335.239990234375,
+      "end": 339.8800048828125,
+      "text": "I had no clue that I was going to do it, and no pressure, pardon, and no pressure, and no,"
+    },
+    {
+      "start": 339.8800048828125,
+      "end": 346.1600036621094,
+      "text": "right, because what happens if you fail, nothing, nothing, right, and what's so cool,"
+    },
+    {
+      "start": 346.1600036621094,
+      "end": 350.9599914550781,
+      "text": "I think, is when you're in that state, no pressure, no stress, well, what you,"
+    },
+    {
+      "start": 350.9599914550781,
+      "end": 355.239990234375,
+      "text": "what you bring out is really you, it's really you, and it's really what you know,"
+    },
+    {
+      "start": 355.239990234375,
+      "end": 362.3999938964844,
+      "text": "pardon, right, right, and so here's the other thing to think about, you're stressed, okay,"
+    },
+    {
+      "start": 362.3999938964844,
+      "end": 368.8800048828125,
+      "text": "you're, you're stressed for the exam, the exam comes, you do well, okay, do you, most people"
+    },
+    {
+      "start": 368.8800048828125,
+      "end": 374.7200012207031,
+      "text": "actually don't remember everything about the exam, like a day later, yeah, you know,"
+    },
+    {
+      "start": 374.7200012207031,
+      "end": 380.7200012207031,
+      "text": "so that's why I think, so that's not really you, that's, that's a performative act, because of"
+    },
+    {
+      "start": 380.7200012207031,
+      "end": 385.1199951171875,
+      "text": "stress, and I understand the stress, because, well, you need the grade, and you know, you need"
+    },
+    {
+      "start": 385.1199951171875,
+      "end": 390.6000061035156,
+      "text": "to move along life, and university, but, but imagine if you didn't feel stressed, you know,"
+    },
+    {
+      "start": 390.6000061035156,
+      "end": 397.1199951171875,
+      "text": "I really think, like, people can shine, right, that's why conversations are so much more, like,"
+    },
+    {
+      "start": 397.1199951171875,
+      "end": 401.3999938964844,
+      "text": "you know what I mean, I, because there's less stress, there's less stress, but a lot of people"
+    },
+    {
+      "start": 401.3999938964844,
+      "end": 410.0400085449219,
+      "text": "say they work better under stress, and I, I have trouble understanding, because I'm like you, but most people that I talk to say they work better with stress,"
+    },
+    {
+      "start": 410.0400085449219,
+      "end": 420.20001220703125,
+      "text": "I think they like to, I think they like to, to be honest, I think they, I think they like to do"
+    },
+    {
+      "start": 420.20001220703125,
+      "end": 426.0400085449219,
+      "text": "better with stress, because, because usually what I think I, like, when people tell me that, like, I"
+    },
+    {
+      "start": 426.0400085449219,
+      "end": 430.9200134277344,
+      "text": "do better, like, I know some people that do that, but, but the thing is, is that how disciplined are"
+    },
+    {
+      "start": 430.9200134277344,
+      "end": 438.760009765625,
+      "text": "they, because they like to say better under stress, and then, here's the thing, that turns, see, I can't,"
+    },
+    {
+      "start": 438.760009765625,
+      "end": 444.5199890136719,
+      "text": "okay, two things here, I can't separate, I can't separate, because you're going to be more stressed"
+    },
+    {
+      "start": 444.5199890136719,
+      "end": 448.6000061035156,
+      "text": "the closer the exam date comes, let's say, and you're definitely going to be stressed if you"
+    },
+    {
+      "start": 448.6000061035156,
+      "end": 455.6000061035156,
+      "text": "haven't studied yet, right, but I can't separate that stress from actual, just, like, short-term"
+    },
+    {
+      "start": 455.6000061035156,
+      "end": 462.239990234375,
+      "text": "memory, right, like, we had that conversation before, right, because, like, studying three"
+    },
+    {
+      "start": 462.239990234375,
+      "end": 467.0400085449219,
+      "text": "weeks, and, like, you have to do that curve thing, right, so studying a day before is actually better"
+    },
+    {
+      "start": 467.0400085449219,
+      "end": 475.3599853515625,
+      "text": "than studying a week before, if it's, if it's, well, you should study both, right, but, right, right, but let's"
+    },
+    {
+      "start": 475.3599853515625,
+      "end": 480.6400146484375,
+      "text": "say you had to take one, and you're studying the day before, or you're kind of, like, scattered,"
+    },
+    {
+      "start": 480.7200012207031,
+      "end": 485.3599853515625,
+      "text": "no, then you should do a day before, that's it, that's right, but that's only for a grade on"
+    },
+    {
+      "start": 485.3599853515625,
+      "end": 491.9200134277344,
+      "text": "test, right, exactly, if you scatter it along the week, and you do 20 minutes a day for three days"
+    },
+    {
+      "start": 491.9200134277344,
+      "end": 498.1600036621094,
+      "text": "instead of 60 minutes in one day, you'll remember more, very true, after that, but if you just want"
+    },
+    {
+      "start": 498.1600036621094,
+      "end": 502.6400146484375,
+      "text": "to get a grade on test, then you should just do the 60 minutes on the day before, right, right, right, right,"
+    },
+    {
+      "start": 502.6400146484375,
+      "end": 508.32000732421875,
+      "text": "right, it's so funny, because you described my Russian, and you described my English, I'm serious,"
+    },
+    {
+      "start": 508.32000732421875,
+      "end": 515.3599853515625,
+      "text": "that's why, that's why five, no, right, but I, so, so increased, so it, I work better under stress, well,"
+    },
+    {
+      "start": 515.3599853515625,
+      "end": 521.280029296875,
+      "text": "it could just be, no, it's, it's that thing, you perform better, you perform, well, like, you, you"
+    },
+    {
+      "start": 521.280029296875,
+      "end": 528.0800170898438,
+      "text": "perform in a very strict sense, like, in the performance way, right, right, right, right, right, right, right,"
+    },
+    {
+      "start": 528.0800170898438,
+      "end": 534,
+      "text": "and also because, well, it's better than if you, you know, if you're, if it's just a day before, and"
+    },
+    {
+      "start": 534,
+      "end": 538.7999877929688,
+      "text": "just, right, the perform, right, right, right, right, you're like, you do that performance better, but like,"
+    },
+    {
+      "start": 538.7999877929688,
+      "end": 543.8400268554688,
+      "text": "you're not actually learning more, that's right, that's right, so I, because that's what they mean, right,"
+    },
+    {
+      "start": 543.8400268554688,
+      "end": 548.719970703125,
+      "text": "I do better under, I do better under, I do, I do better under stress, well, that means they do good"
+    },
+    {
+      "start": 548.719970703125,
+      "end": 553.280029296875,
+      "text": "on, that means they do good on the test, it doesn't mean they've retained what they studied for all the"
+    },
+    {
+      "start": 553.280029296875,
+      "end": 558.1599731445312,
+      "text": "tests, so same thing for a paper, how would you apply it to like a written paper, but that, that they got a"
+    },
+    {
+      "start": 558.1599731445312,
+      "end": 561.9199829101562,
+      "text": "third grade on the paper, but they don't really understand all of what they wrote, they never, like,"
+    },
+    {
+      "start": 561.9199829101562,
+      "end": 570,
+      "text": "thought about their whole argument, you know what I'm saying, right, don't you think it works a bit"
+    },
+    {
+      "start": 570,
+      "end": 575.5999755859375,
+      "text": "differently for papers, though, maybe, but the people that say that are typically, like, they're talking about papers,"
+    },
+    {
+      "start": 575.5999755859375,
+      "end": 581.0399780273438,
+      "text": "what, they're talking about papers, usually, like, if you wrote your paper last second, right, yeah, like, you're,"
+    },
+    {
+      "start": 581.0399780273438,
+      "end": 587.0399780273438,
+      "text": "like, rushing to get it done, whatever, and then you end up doing really well, right, like, I would say my, even if"
+    },
+    {
+      "start": 587.0399780273438,
+      "end": 595.0399780273438,
+      "text": "you got a better grade than me, my paper, I understand more, right, right, right, so that goes back to what we're"
+    },
+    {
+      "start": 595.0399780273438,
+      "end": 602.5599975585938,
+      "text": "saying, right, right, I think it's kind of the same thing, exactly, the performative act, and again, I'm not, I'm not"
+    },
+    {
+      "start": 602.5599975585938,
+      "end": 606.5599975585938,
+      "text": "dismissing that, right, like, I'm not saying it's bad, I'm just saying it is, I think it's really about"
+    },
+    {
+      "start": 606.5599975585938,
+      "end": 613.52001953125,
+      "text": "the pressure, because, like, something I think about a lot is, is, is in soccer, right, yeah, I was, like, I used to,"
+    },
+    {
+      "start": 613.52001953125,
+      "end": 621.2000122070312,
+      "text": "I, I told you, like, my last season was really good, whatever, but before that, I was kind of, like, eh, like, whatever,"
+    },
+    {
+      "start": 621.2000122070312,
+      "end": 626.5599975585938,
+      "text": "like, and I hadn't scored in a really, really long time, and I was, like, damn, like, I want to score, right, and I just"
+    },
+    {
+      "start": 626.5599975585938,
+      "end": 631.9199829101562,
+      "text": "couldn't, I just, like, I kept getting into these great opportunities, and, like, bucking them up somehow, right, and it's"
+    },
+    {
+      "start": 631.9199829101562,
+      "end": 638.4000244140625,
+      "text": "just, but it just kept happening, so it's, it's not even, like, it's, it's not even, like, I'm too bad to do this, like, of"
+    },
+    {
+      "start": 638.4000244140625,
+      "end": 644,
+      "text": "course I can do it, it's just, like, something psychologically doesn't want me to score, and so I watched this"
+    },
+    {
+      "start": 644,
+      "end": 650.0800170898438,
+      "text": "video of this guy, like, a YouTube short, whatever, and this guy was, like, I'm a soccer coach, like, every time I do this to my"
+    },
+    {
+      "start": 650.0800170898438,
+      "end": 654.8800048828125,
+      "text": "students, the next game, they end up scoring, and he was, like, go to a soccer field, kick a ball into a goal,"
+    },
+    {
+      "start": 655,
+      "end": 660,
+      "text": "and feel like you scored. Genuinely convince yourself that you scored a goal in an important game."
+    },
+    {
+      "start": 660,
+      "end": 668,
+      "text": "And then take that feeling, think about it, process it, do it again, and now play the next game."
+    },
+    {
+      "start": 668,
+      "end": 671,
+      "text": "That was the whole exercise. And I didn't score the next game, right?"
+    },
+    {
+      "start": 671,
+      "end": 678,
+      "text": "But from there, I realized that the reason I wasn't scoring was because I kept having to prove myself that I could score."
+    },
+    {
+      "start": 678,
+      "end": 683,
+      "text": "Because there was so much pressure on me, from me, only from me, that I had to score."
+    },
+    {
+      "start": 683,
+      "end": 687,
+      "text": "That I kept telling myself that I had to score, that you just fuck it up somehow, right?"
+    },
+    {
+      "start": 687,
+      "end": 691,
+      "text": "You end up fucking it up because, oh my god, this is the moment, this is the moment, this is the moment, this is the moment, this is the moment, right?"
+    },
+    {
+      "start": 691,
+      "end": 696,
+      "text": "And so what ended up happening is when I started scoring, I kept on fucking scoring."
+    },
+    {
+      "start": 696,
+      "end": 701,
+      "text": "I couldn't stop scoring, right? It was just like, I was surprised at how much I was scoring."
+    },
+    {
+      "start": 701,
+      "end": 707,
+      "text": "Because it wasn't even like, oh, it wasn't even, I deserve this now, it was, holy shit, how does everything go in that?"
+    },
+    {
+      "start": 707,
+      "end": 708,
+      "text": "Right, right, right, right."
+    },
+    {
+      "start": 708,
+      "end": 714,
+      "text": "It was now I'm the penalty taker, and I haven't lost a single penalty the whole season, right?"
+    },
+    {
+      "start": 714,
+      "end": 719,
+      "text": "Now I'm scoring all the things. Now it's my penalty so much better than I thought it was."
+    },
+    {
+      "start": 719,
+      "end": 723,
+      "text": "Now it's, I curled it around the dude, and I didn't even think I could do that, right?"
+    },
+    {
+      "start": 723,
+      "end": 727,
+      "text": "Now it's, let me try things I've never even thought of before, right?"
+    },
+    {
+      "start": 727,
+      "end": 729,
+      "text": "It's not even about, let me try things I've practiced now."
+    },
+    {
+      "start": 729,
+      "end": 732,
+      "text": "Now, let me practice things I've never even imagined, right?"
+    },
+    {
+      "start": 732,
+      "end": 736,
+      "text": "And that ended up working out for me a couple times."
+    },
+    {
+      "start": 736,
+      "end": 738,
+      "text": "Yeah, well, no stress."
+    },
+    {
+      "start": 738,
+      "end": 739,
+      "text": "Right, no stress."
+    },
+    {
+      "start": 739,
+      "end": 743,
+      "text": "And the last part of that is, when we're losing 3-0, right?"
+    },
+    {
+      "start": 743,
+      "end": 746,
+      "text": "And so now, at this point, I'm like the captain, whatever."
+    },
+    {
+      "start": 746,
+      "end": 749,
+      "text": "And I'm like, guys, it's 3-0."
+    },
+    {
+      "start": 749,
+      "end": 752,
+      "text": "There's no pressure on us anymore, right?"
+    },
+    {
+      "start": 752,
+      "end": 755,
+      "text": "This is, I found the best thing to tell your team."
+    },
+    {
+      "start": 755,
+      "end": 756,
+      "text": "There's no pressure on us anymore."
+    },
+    {
+      "start": 756,
+      "end": 757,
+      "text": "We've already lost."
+    },
+    {
+      "start": 757,
+      "end": 758,
+      "text": "I literally say that word."
+    },
+    {
+      "start": 758,
+      "end": 759,
+      "text": "We've already lost."
+    },
+    {
+      "start": 759,
+      "end": 760,
+      "text": "Right, right."
+    },
+    {
+      "start": 760,
+      "end": 762,
+      "text": "Do everything that you've dreamed of."
+    },
+    {
+      "start": 763,
+      "end": 766,
+      "text": "Play everything the way you want to play."
+    },
+    {
+      "start": 766,
+      "end": 767,
+      "text": "Because you already lost."
+    },
+    {
+      "start": 767,
+      "end": 768,
+      "text": "Because you already lost."
+    },
+    {
+      "start": 768,
+      "end": 772,
+      "text": "And then more often than not, you end up scoring 2 or 3 goals back."
+    },
+    {
+      "start": 772,
+      "end": 773,
+      "text": "Right, that's so good."
+    },
+    {
+      "start": 773,
+      "end": 777,
+      "text": "Because you're putting the passes together that you were way too scared to try before."
+    },
+    {
+      "start": 777,
+      "end": 778,
+      "text": "Right."
+    },
+    {
+      "start": 778,
+      "end": 779,
+      "text": "Because there's no pressure on you."
+    },
+    {
+      "start": 779,
+      "end": 780,
+      "text": "You've already lost."
+    },
+    {
+      "start": 780,
+      "end": 781,
+      "text": "Right."
+    },
+    {
+      "start": 781,
+      "end": 782,
+      "text": "It's fine if it ends 6-0."
+    },
+    {
+      "start": 782,
+      "end": 783,
+      "text": "That's amazing."
+    },
+    {
+      "start": 783,
+      "end": 788,
+      "text": "But if it ends 3-3 because you guys learned that you're actually capable of doing these things, perfect."
+    },
+    {
+      "start": 788,
+      "end": 789,
+      "text": "Right."
+    },
+    {
+      "start": 789,
+      "end": 790,
+      "text": "Amazing."
+    },
+    {
+      "start": 790,
+      "end": 791,
+      "text": "Awesome."
+    },
+    {
+      "start": 791,
+      "end": 799,
+      "text": "You found that situation where all is lost and the best thing you can do for yourself is lose the pressure instead of the anger."
+    },
+    {
+      "start": 799,
+      "end": 800,
+      "text": "Just lose the pressure."
+    },
+    {
+      "start": 800,
+      "end": 801,
+      "text": "Yeah."
+    },
+    {
+      "start": 801,
+      "end": 802,
+      "text": "It's the best thing you can do for yourself."
+    },
+    {
+      "start": 802,
+      "end": 803,
+      "text": "Right."
+    },
+    {
+      "start": 803,
+      "end": 804,
+      "text": "You learned so much."
+    },
+    {
+      "start": 804,
+      "end": 805,
+      "text": "You're able to put your art into it."
+    },
+    {
+      "start": 805,
+      "end": 806,
+      "text": "That's right."
+    },
+    {
+      "start": 806,
+      "end": 807,
+      "text": "That's right."
+    },
+    {
+      "start": 807,
+      "end": 808,
+      "text": "That's right."
+    },
+    {
+      "start": 808,
+      "end": 809,
+      "text": "I like how we rocked for Taekwondo."
+    },
+    {
+      "start": 809,
+      "end": 810,
+      "text": "Right, right."
+    },
+    {
+      "start": 810,
+      "end": 811,
+      "text": "That's my whole point."
+    },
+    {
+      "start": 811,
+      "end": 812,
+      "text": "Right."
+    },
+    {
+      "start": 812,
+      "end": 813,
+      "text": "No, but that's so true."
+    },
+    {
+      "start": 813,
+      "end": 814,
+      "text": "Right."
+    },
+    {
+      "start": 814,
+      "end": 815,
+      "text": "No, it's not."
+    },
+    {
+      "start": 815,
+      "end": 818,
+      "text": "That's not performative anymore."
+    },
+    {
+      "start": 818,
+      "end": 819,
+      "text": "That's art."
+    },
+    {
+      "start": 819,
+      "end": 820,
+      "text": "Right."
+    },
+    {
+      "start": 820,
+      "end": 823,
+      "text": "Because the performative thing would be, oh, well, we're trying to win."
+    },
+    {
+      "start": 823,
+      "end": 824,
+      "text": "Right?"
+    },
+    {
+      "start": 824,
+      "end": 825,
+      "text": "Yeah."
+    },
+    {
+      "start": 825,
+      "end": 826,
+      "text": "But now it's no."
+    },
+    {
+      "start": 826,
+      "end": 827,
+      "text": "We already lost."
+    },
+    {
+      "start": 827,
+      "end": 828,
+      "text": "Wait, wait."
+    },
+    {
+      "start": 828,
+      "end": 830,
+      "text": "Performative, I think, is like we're trying to play well."
+    },
+    {
+      "start": 830,
+      "end": 831,
+      "text": "Textbook well."
+    },
+    {
+      "start": 831,
+      "end": 834,
+      "text": "But art is like we're trying to play beautifully."
+    },
+    {
+      "start": 834,
+      "end": 835,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 835,
+      "end": 838,
+      "text": "Like with my paper, I'm trying to write it beautifully in my way."
+    },
+    {
+      "start": 838,
+      "end": 840,
+      "text": "Right, right."
+    },
+    {
+      "start": 840,
+      "end": 843,
+      "text": "Whereas I'm performing what I'm getting into."
+    },
+    {
+      "start": 843,
+      "end": 844,
+      "text": "Right, right."
+    },
+    {
+      "start": 844,
+      "end": 845,
+      "text": "I agree."
+    },
+    {
+      "start": 845,
+      "end": 846,
+      "text": "I agree."
+    },
+    {
+      "start": 846,
+      "end": 848,
+      "text": "Now, that doesn't mean you can't."
+    },
+    {
+      "start": 848,
+      "end": 849,
+      "text": "You'd win in both scenarios."
+    },
+    {
+      "start": 849,
+      "end": 850,
+      "text": "That's right."
+    },
+    {
+      "start": 850,
+      "end": 851,
+      "text": "That's right."
+    },
+    {
+      "start": 851,
+      "end": 852,
+      "text": "Exactly."
+    },
+    {
+      "start": 852,
+      "end": 853,
+      "text": "You'd win and learn something."
+    },
+    {
+      "start": 853,
+      "end": 854,
+      "text": "Take away something."
+    },
+    {
+      "start": 854,
+      "end": 855,
+      "text": "That's right."
+    },
+    {
+      "start": 855,
+      "end": 856,
+      "text": "Express yourself in some way."
+    },
+    {
+      "start": 856,
+      "end": 857,
+      "text": "That's so good."
+    },
+    {
+      "start": 857,
+      "end": 858,
+      "text": "Get something out of it."
+    },
+    {
+      "start": 858,
+      "end": 859,
+      "text": "Right, right."
+    },
+    {
+      "start": 859,
+      "end": 860,
+      "text": "And that applies to exams, you know?"
+    },
+    {
+      "start": 860,
+      "end": 861,
+      "text": "That applies to school in general."
+    },
+    {
+      "start": 861,
+      "end": 862,
+      "text": "I thought about it."
+    },
+    {
+      "start": 862,
+      "end": 868,
+      "text": "I thought, what do people actually, like, we know."
+    },
+    {
+      "start": 868,
+      "end": 870,
+      "text": "I like to think we know a lot."
+    },
+    {
+      "start": 870,
+      "end": 875,
+      "text": "Of course you know this infinite amount of knowledge that you can't know."
+    },
+    {
+      "start": 875,
+      "end": 878,
+      "text": "But, like, I think we're really knowledgeable."
+    },
+    {
+      "start": 878,
+      "end": 880,
+      "text": "I think you're really knowledgeable."
+    },
+    {
+      "start": 880,
+      "end": 886,
+      "text": "But the thing is, you know, right, the thing is, how much of it is actually from school?"
+    },
+    {
+      "start": 886,
+      "end": 890,
+      "text": "You know, like, listen, a good chunk of it might be."
+    },
+    {
+      "start": 890,
+      "end": 896,
+      "text": "But I like to garter, like, another, like, 50-50 that, like, no, this came from somewhere else, you know?"
+    },
+    {
+      "start": 896,
+      "end": 900,
+      "text": "Do you think school is about learning stuff or learning about yourself?"
+    },
+    {
+      "start": 901,
+      "end": 905,
+      "text": "Oh, it might be learning."
+    },
+    {
+      "start": 905,
+      "end": 908,
+      "text": "Oh, that actually might be like this, right?"
+    },
+    {
+      "start": 908,
+      "end": 909,
+      "text": "Like this."
+    },
+    {
+      "start": 909,
+      "end": 912,
+      "text": "So they want you to learn stuff."
+    },
+    {
+      "start": 912,
+      "end": 915,
+      "text": "But what you're actually doing is learning about yourself."
+    },
+    {
+      "start": 915,
+      "end": 917,
+      "text": "I think, yeah."
+    },
+    {
+      "start": 917,
+      "end": 919,
+      "text": "They like to say you learn stuff."
+    },
+    {
+      "start": 919,
+      "end": 920,
+      "text": "But, like."
+    },
+    {
+      "start": 920,
+      "end": 921,
+      "text": "You learn some stuff."
+    },
+    {
+      "start": 921,
+      "end": 922,
+      "text": "You do learn some stuff."
+    },
+    {
+      "start": 922,
+      "end": 923,
+      "text": "No, right."
+    },
+    {
+      "start": 923,
+      "end": 924,
+      "text": "You do learn some stuff."
+    },
+    {
+      "start": 924,
+      "end": 925,
+      "text": "Right."
+    },
+    {
+      "start": 925,
+      "end": 927,
+      "text": "So I'm not saying it's, like, 0 to 100."
+    },
+    {
+      "start": 927,
+      "end": 928,
+      "text": "You know how to identify those poems."
+    },
+    {
+      "start": 928,
+      "end": 929,
+      "text": "Pardon?"
+    },
+    {
+      "start": 929,
+      "end": 931,
+      "text": "You know how to identify those poems."
+    },
+    {
+      "start": 931,
+      "end": 932,
+      "text": "Yeah."
+    },
+    {
+      "start": 932,
+      "end": 933,
+      "text": "I heard that."
+    },
+    {
+      "start": 933,
+      "end": 935,
+      "text": "Although I think I'm getting better."
+    },
+    {
+      "start": 935,
+      "end": 936,
+      "text": "You're getting better?"
+    },
+    {
+      "start": 936,
+      "end": 937,
+      "text": "I am getting better."
+    },
+    {
+      "start": 937,
+      "end": 938,
+      "text": "Like, I really, yeah."
+    },
+    {
+      "start": 938,
+      "end": 939,
+      "text": "Practice."
+    },
+    {
+      "start": 939,
+      "end": 940,
+      "text": "You know, that's the thing."
+    },
+    {
+      "start": 940,
+      "end": 942,
+      "text": "Like, I want to improve every time."
+    },
+    {
+      "start": 942,
+      "end": 945,
+      "text": "It's not about, oh, I failed."
+    },
+    {
+      "start": 945,
+      "end": 948,
+      "text": "Like, if I get a 30."
+    },
+    {
+      "start": 948,
+      "end": 950,
+      "text": "Well, next time I want a 40."
+    },
+    {
+      "start": 950,
+      "end": 951,
+      "text": "Next time I want a 50."
+    },
+    {
+      "start": 951,
+      "end": 952,
+      "text": "I just want to get better."
+    },
+    {
+      "start": 952,
+      "end": 953,
+      "text": "Yeah."
+    },
+    {
+      "start": 953,
+      "end": 955,
+      "text": "Not comparatively speaking, but to myself."
+    },
+    {
+      "start": 955,
+      "end": 956,
+      "text": "Yeah, of course."
+    },
+    {
+      "start": 956,
+      "end": 957,
+      "text": "To myself."
+    },
+    {
+      "start": 957,
+      "end": 958,
+      "text": "Because, like, oh, my God."
+    },
+    {
+      "start": 958,
+      "end": 959,
+      "text": "That's the only thing you need."
+    },
+    {
+      "start": 959,
+      "end": 960,
+      "text": "That's the only thing you need."
+    },
+    {
+      "start": 960,
+      "end": 961,
+      "text": "It's so true."
+    },
+    {
+      "start": 961,
+      "end": 965,
+      "text": "And once I figured that out, I was like, nice."
+    },
+    {
+      "start": 965,
+      "end": 967,
+      "text": "We're so hopeful."
+    },
+    {
+      "start": 967,
+      "end": 968,
+      "text": "You're so hopeful."
+    },
+    {
+      "start": 968,
+      "end": 969,
+      "text": "We're so hopeful today."
+    },
+    {
+      "start": 969,
+      "end": 971,
+      "text": "I mean, like, we keep saying, like."
+    },
+    {
+      "start": 971,
+      "end": 972,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 972,
+      "end": 975,
+      "text": "But, like, no, but it's true, you know?"
+    },
+    {
+      "start": 975,
+      "end": 976,
+      "text": "Yeah."
+    },
+    {
+      "start": 976,
+      "end": 978,
+      "text": "Because you look around and you think, oh, my God."
+    },
+    {
+      "start": 978,
+      "end": 980,
+      "text": "This guy is so much better than me at this."
+    },
+    {
+      "start": 980,
+      "end": 984,
+      "text": "And you don't even think, oh, maybe he's put more time into it than me."
+    },
+    {
+      "start": 984,
+      "end": 985,
+      "text": "Yeah."
+    },
+    {
+      "start": 985,
+      "end": 987,
+      "text": "And by more time, I mean, maybe it's, like,"
+    },
+    {
+      "start": 987,
+      "end": 989,
+      "text": "five years more than you."
+    },
+    {
+      "start": 989,
+      "end": 990,
+      "text": "Yeah."
+    },
+    {
+      "start": 990,
+      "end": 993,
+      "text": "And if you say no, it's like, no, people are crazy like that."
+    },
+    {
+      "start": 993,
+      "end": 994,
+      "text": "Yeah."
+    },
+    {
+      "start": 994,
+      "end": 995,
+      "text": "Right."
+    },
+    {
+      "start": 995,
+      "end": 996,
+      "text": "But no stress."
+    },
+    {
+      "start": 996,
+      "end": 997,
+      "text": "You know, that's also."
+    },
+    {
+      "start": 997,
+      "end": 998,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 998,
+      "end": 1001,
+      "text": "That's also the no stress thing."
+    },
+    {
+      "start": 1001,
+      "end": 1005,
+      "text": "But, again, for school, like, what you learn."
+    },
+    {
+      "start": 1005,
+      "end": 1010,
+      "text": "Suffice it to say that there's some things a lot of people are really interested in that are not from school."
+    },
+    {
+      "start": 1010,
+      "end": 1013,
+      "text": "And it kind of shows more, right?"
+    },
+    {
+      "start": 1013,
+      "end": 1014,
+      "text": "Right, right."
+    },
+    {
+      "start": 1014,
+      "end": 1017,
+      "text": "Because let's say you tell me everything you learned in school."
+    },
+    {
+      "start": 1017,
+      "end": 1018,
+      "text": "Yeah."
+    },
+    {
+      "start": 1018,
+      "end": 1020,
+      "text": "Well, that's not really you."
+    },
+    {
+      "start": 1020,
+      "end": 1027,
+      "text": "That's kind of like, oh, that's kind of more like, oh, this is what you."
+    },
+    {
+      "start": 1027,
+      "end": 1030,
+      "text": "Like, you're a very knowledgeable academic."
+    },
+    {
+      "start": 1030,
+      "end": 1033,
+      "text": "But let's say you talk about something that isn't from school."
+    },
+    {
+      "start": 1033,
+      "end": 1035,
+      "text": "That would really pass you on."
+    },
+    {
+      "start": 1035,
+      "end": 1036,
+      "text": "250."
+    },
+    {
+      "start": 1036,
+      "end": 1037,
+      "text": "What?"
+    },
+    {
+      "start": 1037,
+      "end": 1038,
+      "text": "250."
+    },
+    {
+      "start": 1038,
+      "end": 1039,
+      "text": "Yeah."
+    },
+    {
+      "start": 1040,
+      "end": 1042,
+      "text": "So let's see."
+    },
+    {
+      "start": 1042,
+      "end": 1043,
+      "text": "Right, right."
+    },
+    {
+      "start": 1043,
+      "end": 1046,
+      "text": "So you're talking about, like, all you learned from school."
+    },
+    {
+      "start": 1046,
+      "end": 1052,
+      "text": "Well, see, that's, you know, people would think, oh, he's a very knowledgeable and smart guy."
+    },
+    {
+      "start": 1052,
+      "end": 1054,
+      "text": "But people don't think, oh, that's him."
+    },
+    {
+      "start": 1054,
+      "end": 1055,
+      "text": "No, no, no, no, no."
+    },
+    {
+      "start": 1055,
+      "end": 1060,
+      "text": "But when you talk about something else, soccer, for example, you might be very knowledgeable about."
+    },
+    {
+      "start": 1060,
+      "end": 1064,
+      "text": "People think, oh, it's not he's knowledgeable about soccer."
+    },
+    {
+      "start": 1064,
+      "end": 1067,
+      "text": "It's he likes soccer and, you know, he's really passionate about it."
+    },
+    {
+      "start": 1067,
+      "end": 1068,
+      "text": "It's the same thing."
+    },
+    {
+      "start": 1068,
+      "end": 1069,
+      "text": "That's actually me."
+    },
+    {
+      "start": 1069,
+      "end": 1070,
+      "text": "Pardon?"
+    },
+    {
+      "start": 1070,
+      "end": 1071,
+      "text": "That's actually me."
+    },
+    {
+      "start": 1071,
+      "end": 1072,
+      "text": "It's actually you."
+    },
+    {
+      "start": 1072,
+      "end": 1073,
+      "text": "Right."
+    },
+    {
+      "start": 1073,
+      "end": 1074,
+      "text": "Right."
+    },
+    {
+      "start": 1074,
+      "end": 1075,
+      "text": "Right."
+    },
+    {
+      "start": 1075,
+      "end": 1077,
+      "text": "And it's not performative there."
+    },
+    {
+      "start": 1077,
+      "end": 1080,
+      "text": "You're not doing, like, you just like soccer."
+    },
+    {
+      "start": 1080,
+      "end": 1085,
+      "text": "Well, hopefully you like, you talk about, when people ask you what you're learning about in school,"
+    },
+    {
+      "start": 1085,
+      "end": 1088,
+      "text": "shouldn't you be talking about the parts that you like?"
+    },
+    {
+      "start": 1088,
+      "end": 1090,
+      "text": "Like, if you really like your Russian class."
+    },
+    {
+      "start": 1090,
+      "end": 1091,
+      "text": "They can overlap."
+    },
+    {
+      "start": 1091,
+      "end": 1092,
+      "text": "They can overlap."
+    },
+    {
+      "start": 1092,
+      "end": 1093,
+      "text": "What?"
+    },
+    {
+      "start": 1093,
+      "end": 1094,
+      "text": "That's what I'm saying."
+    },
+    {
+      "start": 1094,
+      "end": 1095,
+      "text": "Like, ideally, right?"
+    },
+    {
+      "start": 1095,
+      "end": 1096,
+      "text": "Oh."
+    },
+    {
+      "start": 1096,
+      "end": 1099,
+      "text": "You're doing what you love at school most of the time, right?"
+    },
+    {
+      "start": 1099,
+      "end": 1100,
+      "text": "Fair enough."
+    },
+    {
+      "start": 1100,
+      "end": 1102,
+      "text": "Maybe you're not at that level of specialization."
+    },
+    {
+      "start": 1102,
+      "end": 1103,
+      "text": "Maybe third year."
+    },
+    {
+      "start": 1103,
+      "end": 1104,
+      "text": "Maybe fourth year."
+    },
+    {
+      "start": 1104,
+      "end": 1105,
+      "text": "Hopefully."
+    },
+    {
+      "start": 1105,
+      "end": 1106,
+      "text": "You're, like, taking, like, those seminars."
+    },
+    {
+      "start": 1106,
+      "end": 1107,
+      "text": "That's right."
+    },
+    {
+      "start": 1107,
+      "end": 1108,
+      "text": "You're doing independent projects."
+    },
+    {
+      "start": 1108,
+      "end": 1109,
+      "text": "You choose what you're doing."
+    },
+    {
+      "start": 1109,
+      "end": 1110,
+      "text": "Yeah."
+    },
+    {
+      "start": 1110,
+      "end": 1111,
+      "text": "People ask you what you learn at school."
+    },
+    {
+      "start": 1111,
+      "end": 1112,
+      "text": "Yeah."
+    },
+    {
+      "start": 1112,
+      "end": 1116,
+      "text": "And actually what you're paying for at school is just to learn about what you want to learn."
+    },
+    {
+      "start": 1116,
+      "end": 1117,
+      "text": "Right."
+    },
+    {
+      "start": 1117,
+      "end": 1118,
+      "text": "Right."
+    },
+    {
+      "start": 1118,
+      "end": 1119,
+      "text": "That's awesome, right?"
+    },
+    {
+      "start": 1119,
+      "end": 1120,
+      "text": "Right."
+    },
+    {
+      "start": 1120,
+      "end": 1123,
+      "text": "That sounds to me when those, oh, right, when those things fully collide, this is the,"
+    },
+    {
+      "start": 1124,
+      "end": 1125,
+      "text": "I like this one."
+    },
+    {
+      "start": 1125,
+      "end": 1126,
+      "text": "This is going."
+    },
+    {
+      "start": 1126,
+      "end": 1128,
+      "text": "When they fully collide, this is, like, peak schooling."
+    },
+    {
+      "start": 1128,
+      "end": 1129,
+      "text": "Right."
+    },
+    {
+      "start": 1129,
+      "end": 1130,
+      "text": "Right."
+    },
+    {
+      "start": 1130,
+      "end": 1131,
+      "text": "Right."
+    },
+    {
+      "start": 1131,
+      "end": 1132,
+      "text": "Right."
+    },
+    {
+      "start": 1132,
+      "end": 1133,
+      "text": "Right."
+    },
+    {
+      "start": 1133,
+      "end": 1134,
+      "text": "Like, you love Russian."
+    },
+    {
+      "start": 1134,
+      "end": 1135,
+      "text": "That's right."
+    },
+    {
+      "start": 1135,
+      "end": 1136,
+      "text": "That's right."
+    },
+    {
+      "start": 1136,
+      "end": 1137,
+      "text": "Right."
+    },
+    {
+      "start": 1137,
+      "end": 1139,
+      "text": "And you kind of see that in high school because some people really like certain subjects."
+    },
+    {
+      "start": 1139,
+      "end": 1140,
+      "text": "Right."
+    },
+    {
+      "start": 1140,
+      "end": 1146,
+      "text": "Like, it's not even, oh, it's not even, like, he's really knowledgeable about math."
+    },
+    {
+      "start": 1146,
+      "end": 1152,
+      "text": "It's, it's, it's, um, it's, um."
+    },
+    {
+      "start": 1152,
+      "end": 1156,
+      "text": "He really, he's really, he really loves math."
+    },
+    {
+      "start": 1156,
+      "end": 1161,
+      "text": "Like, math is, as opposed to math, as opposed to math."
+    },
+    {
+      "start": 1161,
+      "end": 1162,
+      "text": "No."
+    },
+    {
+      "start": 1162,
+      "end": 1163,
+      "text": "As opposed to math."
+    },
+    {
+      "start": 1163,
+      "end": 1165,
+      "text": "This is, this is good for memory."
+    },
+    {
+      "start": 1165,
+      "end": 1166,
+      "text": "Yes."
+    },
+    {
+      "start": 1166,
+      "end": 1171,
+      "text": "As opposed to math being, like, as opposed to math being, like, forced upon you, right?"
+    },
+    {
+      "start": 1171,
+      "end": 1172,
+      "text": "Right."
+    },
+    {
+      "start": 1172,
+      "end": 1174,
+      "text": "Because, like, like, I hated math."
+    },
+    {
+      "start": 1174,
+      "end": 1175,
+      "text": "I dreaded math."
+    },
+    {
+      "start": 1175,
+      "end": 1176,
+      "text": "Oh, I have to go to math."
+    },
+    {
+      "start": 1176,
+      "end": 1178,
+      "text": "But with someone else, it's, no."
+    },
+    {
+      "start": 1178,
+      "end": 1179,
+      "text": "Like, how."
+    },
+    {
+      "start": 1179,
+      "end": 1180,
+      "text": "They like math."
+    },
+    {
+      "start": 1180,
+      "end": 1181,
+      "text": "Yeah."
+    },
+    {
+      "start": 1181,
+      "end": 1182,
+      "text": "Are you upset about going to math?"
+    },
+    {
+      "start": 1182,
+      "end": 1183,
+      "text": "It's math."
+    },
+    {
+      "start": 1183,
+      "end": 1184,
+      "text": "It's math."
+    },
+    {
+      "start": 1184,
+      "end": 1185,
+      "text": "Well, that's not math anymore."
+    },
+    {
+      "start": 1185,
+      "end": 1186,
+      "text": "That, that's them."
+    },
+    {
+      "start": 1186,
+      "end": 1187,
+      "text": "Oh."
+    },
+    {
+      "start": 1187,
+      "end": 1188,
+      "text": "Actually, that isn't them."
+    },
+    {
+      "start": 1188,
+      "end": 1191,
+      "text": "That's when, that's when both of them collide, like what you said."
+    },
+    {
+      "start": 1191,
+      "end": 1192,
+      "text": "Right, right."
+    },
+    {
+      "start": 1192,
+      "end": 1193,
+      "text": "That's what you see in them."
+    },
+    {
+      "start": 1193,
+      "end": 1194,
+      "text": "Right."
+    },
+    {
+      "start": 1194,
+      "end": 1195,
+      "text": "Right."
+    },
+    {
+      "start": 1195,
+      "end": 1196,
+      "text": "You see the, oh my God."
+    },
+    {
+      "start": 1196,
+      "end": 1197,
+      "text": "That's the passion, right?"
+    },
+    {
+      "start": 1197,
+      "end": 1198,
+      "text": "That's the passion, right."
+    },
+    {
+      "start": 1198,
+      "end": 1201,
+      "text": "And, wait, wait, wait, wait."
+    },
+    {
+      "start": 1201,
+      "end": 1206,
+      "text": "The, and the passion would supersede the, the performative act, right?"
+    },
+    {
+      "start": 1206,
+      "end": 1209,
+      "text": "Because when they're in math class, they're not doing the great."
+    },
+    {
+      "start": 1209,
+      "end": 1210,
+      "text": "Right."
+    },
+    {
+      "start": 1211,
+      "end": 1212,
+      "text": "They're doing their art with the math."
+    },
+    {
+      "start": 1212,
+      "end": 1213,
+      "text": "Right, right."
+    },
+    {
+      "start": 1213,
+      "end": 1214,
+      "text": "Okay."
+    },
+    {
+      "start": 1214,
+      "end": 1220,
+      "text": "So, when the performative and the non-performative collide, the non-performative takes over."
+    },
+    {
+      "start": 1220,
+      "end": 1221,
+      "text": "It's superordinated."
+    },
+    {
+      "start": 1221,
+      "end": 1222,
+      "text": "Yeah."
+    },
+    {
+      "start": 1222,
+      "end": 1223,
+      "text": "Right."
+    },
+    {
+      "start": 1223,
+      "end": 1224,
+      "text": "And you see that by the way people talk about things."
+    },
+    {
+      "start": 1224,
+      "end": 1225,
+      "text": "Yeah, absolutely."
+    },
+    {
+      "start": 1225,
+      "end": 1226,
+      "text": "Right, right."
+    },
+    {
+      "start": 1226,
+      "end": 1227,
+      "text": "Oh, that's good."
+    },
+    {
+      "start": 1227,
+      "end": 1228,
+      "text": "That is good."
+    },
+    {
+      "start": 1228,
+      "end": 1229,
+      "text": "That is good."
+    },
+    {
+      "start": 1229,
+      "end": 1230,
+      "text": "Right."
+    },
+    {
+      "start": 1230,
+      "end": 1231,
+      "text": "And so, no stress."
+    },
+    {
+      "start": 1231,
+      "end": 1235,
+      "text": "You know, so when people say, oh, well, I, I perform better under stress."
+    },
+    {
+      "start": 1235,
+      "end": 1236,
+      "text": "It's like."
+    },
+    {
+      "start": 1236,
+      "end": 1237,
+      "text": "Honestly."
+    },
+    {
+      "start": 1237,
+      "end": 1238,
+      "text": "Yeah, no, I think you do."
+    },
+    {
+      "start": 1238,
+      "end": 1239,
+      "text": "You perform better under stress."
+    },
+    {
+      "start": 1239,
+      "end": 1240,
+      "text": "Yeah."
+    },
+    {
+      "start": 1240,
+      "end": 1241,
+      "text": "Like, I, like I bet you do."
+    },
+    {
+      "start": 1241,
+      "end": 1243,
+      "text": "But like, what does that mean?"
+    },
+    {
+      "start": 1243,
+      "end": 1244,
+      "text": "Right."
+    },
+    {
+      "start": 1244,
+      "end": 1245,
+      "text": "You know, it means."
+    },
+    {
+      "start": 1245,
+      "end": 1246,
+      "text": "You have the wrong goals."
+    },
+    {
+      "start": 1246,
+      "end": 1247,
+      "text": "You have the wrong goals."
+    },
+    {
+      "start": 1247,
+      "end": 1248,
+      "text": "You have the wrong goals and you're doing, right."
+    },
+    {
+      "start": 1248,
+      "end": 1250,
+      "text": "Oh, that's actually really good."
+    },
+    {
+      "start": 1250,
+      "end": 1251,
+      "text": "That's actually really good."
+    },
+    {
+      "start": 1251,
+      "end": 1255,
+      "text": "Because, listen, people who are so focused on grades."
+    },
+    {
+      "start": 1255,
+      "end": 1256,
+      "text": "Like, like I believe this."
+    },
+    {
+      "start": 1258,
+      "end": 1259,
+      "text": "I really hate people."
+    },
+    {
+      "start": 1259,
+      "end": 1263,
+      "text": "Well, I'm still friends with them, but like, I just don't like the idea."
+    },
+    {
+      "start": 1263,
+      "end": 1267,
+      "text": "I don't like the idea of just get it in for the grade and then leave."
+    },
+    {
+      "start": 1268,
+      "end": 1272,
+      "text": "No, no, there's no, I think that's the wrong approach."
+    },
+    {
+      "start": 1272,
+      "end": 1276,
+      "text": "Like, I know some people who catered their entire McGill schedule."
+    },
+    {
+      "start": 1276,
+      "end": 1280,
+      "text": "According to the most easiest classes."
+    },
+    {
+      "start": 1280,
+      "end": 1281,
+      "text": "Right."
+    },
+    {
+      "start": 1281,
+      "end": 1282,
+      "text": "It's like, well, fair enough."
+    },
+    {
+      "start": 1282,
+      "end": 1285,
+      "text": "You know, you, you gotta, you gotta succeed."
+    },
+    {
+      "start": 1285,
+      "end": 1287,
+      "text": "But like, here's the thing."
+    },
+    {
+      "start": 1287,
+      "end": 1290,
+      "text": "If you're not going to fail at school, you're definitely going to fail at life."
+    },
+    {
+      "start": 1290,
+      "end": 1292,
+      "text": "And if you don't think so."
+    },
+    {
+      "start": 1292,
+      "end": 1293,
+      "text": "Well."
+    },
+    {
+      "start": 1293,
+      "end": 1294,
+      "text": "Or you might not."
+    },
+    {
+      "start": 1294,
+      "end": 1296,
+      "text": "But you just won't be happy."
+    },
+    {
+      "start": 1297,
+      "end": 1298,
+      "text": "I like that."
+    },
+    {
+      "start": 1298,
+      "end": 1299,
+      "text": "That's deeper."
+    },
+    {
+      "start": 1299,
+      "end": 1300,
+      "text": "So, yeah."
+    },
+    {
+      "start": 1300,
+      "end": 1303,
+      "text": "Like, I genuinely think you can get through it for your whole life."
+    },
+    {
+      "start": 1303,
+      "end": 1304,
+      "text": "Doing shallow things."
+    },
+    {
+      "start": 1304,
+      "end": 1305,
+      "text": "That's very true."
+    },
+    {
+      "start": 1305,
+      "end": 1306,
+      "text": "Right."
+    },
+    {
+      "start": 1306,
+      "end": 1307,
+      "text": "That's actually very true."
+    },
+    {
+      "start": 1307,
+      "end": 1308,
+      "text": "But why?"
+    },
+    {
+      "start": 1308,
+      "end": 1309,
+      "text": "That's actually very true."
+    },
+    {
+      "start": 1309,
+      "end": 1310,
+      "text": "You're going to be searching for something else."
+    },
+    {
+      "start": 1310,
+      "end": 1313.079999923706,
+      "text": "avoid, you're going to be filling a void in your life."
+    },
+    {
+      "start": 1313.079999923706,
+      "end": 1315.3600001335144,
+      "text": "And if you're not, then more power to you, honestly."
+    },
+    {
+      "start": 1315.3600001335144,
+      "end": 1316.3600001335144,
+      "text": "For real."
+    },
+    {
+      "start": 1316.3600001335144,
+      "end": 1320.6800003051758,
+      "text": "If you don't care, if you genuinely have, I think all humans care, right?"
+    },
+    {
+      "start": 1320.6800003051758,
+      "end": 1325.3199996948242,
+      "text": "But if somehow you were the one human that didn't care, then more power to you, right?"
+    },
+    {
+      "start": 1325.3199996948242,
+      "end": 1329,
+      "text": "I really believe people should do whatever makes them happy, and if you don't need that"
+    },
+    {
+      "start": 1329,
+      "end": 1331.9599990844727,
+      "text": "part of you to make you happy, honestly, I can't blame you, right?"
+    },
+    {
+      "start": 1331.9599990844727,
+      "end": 1336.7600002288818,
+      "text": "I don't really love it, I think everybody should do things that they love, whatever,"
+    },
+    {
+      "start": 1336.7600002288818,
+      "end": 1339.0400009155273,
+      "text": "but if you don't care, I can't really blame you."
+    },
+    {
+      "start": 1339.0400009155273,
+      "end": 1343.159999847412,
+      "text": "I just think that most people do, and that when they say they don't, they don't realize"
+    },
+    {
+      "start": 1343.159999847412,
+      "end": 1344.159999847412,
+      "text": "that they do yet."
+    },
+    {
+      "start": 1344.159999847412,
+      "end": 1350.2400016784668,
+      "text": "Like, we're still 18, and you're 20, which is crazy, but you're older than my sister,"
+    },
+    {
+      "start": 1350.2400016784668,
+      "end": 1351.2400016784668,
+      "text": "which is like, crazy."
+    },
+    {
+      "start": 1351.2400016784668,
+      "end": 1352.2400016784668,
+      "text": "Am I?"
+    },
+    {
+      "start": 1352.2400016784668,
+      "end": 1353.2400016784668,
+      "text": "How old is your sister?"
+    },
+    {
+      "start": 1353.2400016784668,
+      "end": 1354.2400016784668,
+      "text": "November 5th."
+    },
+    {
+      "start": 1354.2400016784668,
+      "end": 1355.2400016784668,
+      "text": "So she's 19?"
+    },
+    {
+      "start": 1355.2400016784668,
+      "end": 1356.2400016784668,
+      "text": "October 28th."
+    },
+    {
+      "start": 1356.2400016784668,
+      "end": 1357.2400016784668,
+      "text": "Yeah."
+    },
+    {
+      "start": 1357.2400016784668,
+      "end": 1360.2400016784668,
+      "text": "Oh, so I'm older by her than like a week?"
+    },
+    {
+      "start": 1360.2400016784668,
+      "end": 1361.2400016784668,
+      "text": "By a week."
+    },
+    {
+      "start": 1361.2400016784668,
+      "end": 1362.2400016784668,
+      "text": "By a week."
+    },
+    {
+      "start": 1362.2400016784668,
+      "end": 1363.2400016784668,
+      "text": "Oh, that's so funny."
+    },
+    {
+      "start": 1363.2400016784668,
+      "end": 1364.2400016784668,
+      "text": "So she's 20?"
+    },
+    {
+      "start": 1364.2400016784668,
+      "end": 1365.2400016784668,
+      "text": "She's 29."
+    },
+    {
+      "start": 1365.2400016784668,
+      "end": 1366.2400016784668,
+      "text": "Wow."
+    },
+    {
+      "start": 1366.2400016784668,
+      "end": 1367.2400016784668,
+      "text": "You're the same age as my brother, actually."
+    },
+    {
+      "start": 1367.439998626709,
+      "end": 1370.439998626709,
+      "text": "Oh, no, no, no, no, my brother's younger."
+    },
+    {
+      "start": 1370.439998626709,
+      "end": 1371.439998626709,
+      "text": "Oh, you're older."
+    },
+    {
+      "start": 1371.439998626709,
+      "end": 1372.439998626709,
+      "text": "Yeah, you're older."
+    },
+    {
+      "start": 1372.439998626709,
+      "end": 1373.439998626709,
+      "text": "You're older."
+    },
+    {
+      "start": 1373.439998626709,
+      "end": 1374.4400024414062,
+      "text": "Right, right, right, right."
+    },
+    {
+      "start": 1374.4400024414062,
+      "end": 1375.4400024414062,
+      "text": "Right."
+    },
+    {
+      "start": 1375.4400024414062,
+      "end": 1376.4400024414062,
+      "text": "That's weird in some ways."
+    },
+    {
+      "start": 1376.4400024414062,
+      "end": 1377.4400024414062,
+      "text": "Weird."
+    },
+    {
+      "start": 1377.4400024414062,
+      "end": 1378.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1378.4400024414062,
+      "end": 1379.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1379.4400024414062,
+      "end": 1380.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1380.4400024414062,
+      "end": 1381.4400024414062,
+      "text": "But like."
+    },
+    {
+      "start": 1381.4400024414062,
+      "end": 1382.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1382.4400024414062,
+      "end": 1387.4400024414062,
+      "text": "I've realized that, Miguel, actually, just like, a lot of, you see friends like 25 to"
+    },
+    {
+      "start": 1387.4400024414062,
+      "end": 1393.4400024414062,
+      "text": "like 20, it's kind of like, it's not really age here, it's more like, first year, maturity"
+    },
+    {
+      "start": 1393.6399993896484,
+      "end": 1399.6399993896484,
+      "text": "two, first year, second, like, it's more like, Miguel kind of like, combines you all together."
+    },
+    {
+      "start": 1399.6399993896484,
+      "end": 1404.6399993896484,
+      "text": "It's not, oh, oh, he's the, he's the 25 year old I know from Miguel."
+    },
+    {
+      "start": 1404.6399993896484,
+      "end": 1406.6399993896484,
+      "text": "No, it's a, he's at Miguel."
+    },
+    {
+      "start": 1406.6399993896484,
+      "end": 1411.6399993896484,
+      "text": "Like, I have a good friend from Dawson and he's, this guy is 28."
+    },
+    {
+      "start": 1411.6399993896484,
+      "end": 1412.6399993896484,
+      "text": "He's 28?"
+    },
+    {
+      "start": 1412.6399993896484,
+      "end": 1413.6399993896484,
+      "text": "He's 28."
+    },
+    {
+      "start": 1413.6399993896484,
+      "end": 1414.6399993896484,
+      "text": "At Dawson?"
+    },
+    {
+      "start": 1414.6399993896484,
+      "end": 1415.6399993896484,
+      "text": "At Dawson."
+    },
+    {
+      "start": 1415.6399993896484,
+      "end": 1417.6399993896484,
+      "text": "He finished Dawson, so hopefully he's coming to Miguel."
+    },
+    {
+      "start": 1417.6399993896484,
+      "end": 1418.6399993896484,
+      "text": "Okay."
+    },
+    {
+      "start": 1418.6399993896484,
+      "end": 1419.6399993896484,
+      "text": "He forgot to send in his application."
+    },
+    {
+      "start": 1419.6399993896484,
+      "end": 1420.6399993896484,
+      "text": "Forgot?"
+    },
+    {
+      "start": 1420.6399993896484,
+      "end": 1421.6399993896484,
+      "text": "Okay."
+    },
+    {
+      "start": 1421.8399963378906,
+      "end": 1426.8399963378906,
+      "text": "He fought, he fought cause, cause CJ's applications are March 15th."
+    },
+    {
+      "start": 1426.8399963378906,
+      "end": 1428.8399963378906,
+      "text": "Miguel's like, January something."
+    },
+    {
+      "start": 1428.8399963378906,
+      "end": 1430.8399963378906,
+      "text": "He thought it was the same thing."
+    },
+    {
+      "start": 1430.8399963378906,
+      "end": 1431.8399963378906,
+      "text": "So next year, hopefully."
+    },
+    {
+      "start": 1431.8399963378906,
+      "end": 1432.8399963378906,
+      "text": "Okay."
+    },
+    {
+      "start": 1432.8399963378906,
+      "end": 1435.8399963378906,
+      "text": "But anyways, he's like, again, it's like, school just kind of like, culminates everything."
+    },
+    {
+      "start": 1435.8399963378906,
+      "end": 1436.8399963378906,
+      "text": "Yeah."
+    },
+    {
+      "start": 1436.8399963378906,
+      "end": 1437.8399963378906,
+      "text": "Which is so good."
+    },
+    {
+      "start": 1437.8399963378906,
+      "end": 1438.8399963378906,
+      "text": "It's, I think it's needed, actually."
+    },
+    {
+      "start": 1438.8399963378906,
+      "end": 1439.8399963378906,
+      "text": "I think it's needed."
+    },
+    {
+      "start": 1439.8399963378906,
+      "end": 1444.8399963378906,
+      "text": "I think it's good cause you get to put yourself, also it's good for big school, for the ones"
+    },
+    {
+      "start": 1444.8399963378906,
+      "end": 1445.8399963378906,
+      "text": "who want it, right?"
+    },
+    {
+      "start": 1445.8399963378906,
+      "end": 1449.8399963378906,
+      "text": "Because it's like, the ones who want to strive higher, can strive higher."
+    },
+    {
+      "start": 1450.0399932861328,
+      "end": 1453.0399932861328,
+      "text": "They're putting themselves in spaces where they are one of the worst."
+    },
+    {
+      "start": 1453.0399932861328,
+      "end": 1454.0399932861328,
+      "text": "That's right."
+    },
+    {
+      "start": 1454.0399932861328,
+      "end": 1455.0399932861328,
+      "text": "Does that make sense?"
+    },
+    {
+      "start": 1455.0399932861328,
+      "end": 1456.0399932861328,
+      "text": "That does."
+    },
+    {
+      "start": 1456.0399932861328,
+      "end": 1458.0399932861328,
+      "text": "It's like the type of shit that if you're like, the smartest in the room, you're in"
+    },
+    {
+      "start": 1458.0399932861328,
+      "end": 1459.0399932861328,
+      "text": "the wrong room."
+    },
+    {
+      "start": 1459.0399932861328,
+      "end": 1460.0399932861328,
+      "text": "That's right, that's right."
+    },
+    {
+      "start": 1460.0399932861328,
+      "end": 1467.0399932861328,
+      "text": "So like, in the same vein, you can put yourself in spaces where, where you're not the most"
+    },
+    {
+      "start": 1467.0399932861328,
+      "end": 1468.0399932861328,
+      "text": "anything."
+    },
+    {
+      "start": 1468.0399932861328,
+      "end": 1469.0399932861328,
+      "text": "That's right."
+    },
+    {
+      "start": 1469.0399932861328,
+      "end": 1472.0399932861328,
+      "text": "And then people might actually live up to expectations."
+    },
+    {
+      "start": 1472.0399932861328,
+      "end": 1473.0399932861328,
+      "text": "Exactly."
+    },
+    {
+      "start": 1473.0399932861328,
+      "end": 1474.0399932861328,
+      "text": "Yeah."
+    },
+    {
+      "start": 1474.0399932861328,
+      "end": 1475.0399932861328,
+      "text": "People will be better."
+    },
+    {
+      "start": 1475.0399932861328,
+      "end": 1477.0399932861328,
+      "text": "You will be the person not living up to expectations for once."
+    },
+    {
+      "start": 1477.0399932861328,
+      "end": 1478.0399932861328,
+      "text": "That's right, that's right."
+    },
+    {
+      "start": 1478.0399932861328,
+      "end": 1479.0399932861328,
+      "text": "You'll be the..."
+    },
+    {
+      "start": 1479.240005493164,
+      "end": 1480.240005493164,
+      "text": "I felt that."
+    },
+    {
+      "start": 1480.240005493164,
+      "end": 1481.240005493164,
+      "text": "Fuck."
+    },
+    {
+      "start": 1481.240005493164,
+      "end": 1482.240005493164,
+      "text": "Yeah."
+    },
+    {
+      "start": 1482.240005493164,
+      "end": 1483.240005493164,
+      "text": "Yeah."
+    },
+    {
+      "start": 1483.240005493164,
+      "end": 1487.240005493164,
+      "text": "Right, no, but it's cool because, you know, you think, you go, I don't know, you go into"
+    },
+    {
+      "start": 1487.240005493164,
+      "end": 1490.240005493164,
+      "text": "it and you think, oh, you know, I'm going to..."
+    },
+    {
+      "start": 1490.240005493164,
+      "end": 1493.240005493164,
+      "text": "Usually it's family members that tell you, oh, you're very smart, you know, you should..."
+    },
+    {
+      "start": 1493.240005493164,
+      "end": 1494.240005493164,
+      "text": "Right?"
+    },
+    {
+      "start": 1494.240005493164,
+      "end": 1497.240005493164,
+      "text": "Like, I'm not sure if that's your experience, but it's, you know, your aunt says, oh, you're"
+    },
+    {
+      "start": 1497.240005493164,
+      "end": 1500.240005493164,
+      "text": "very smart, you know, like, the world's like, will come to you."
+    },
+    {
+      "start": 1500.240005493164,
+      "end": 1502.240005493164,
+      "text": "And I definitely think that's true."
+    },
+    {
+      "start": 1502.240005493164,
+      "end": 1506.240005493164,
+      "text": "But, but then you go here and then you think, you know..."
+    },
+    {
+      "start": 1506.240005493164,
+      "end": 1507.240005493164,
+      "text": "Yeah, cool."
+    },
+    {
+      "start": 1507.240005493164,
+      "end": 1508.240005493164,
+      "text": "Life is hard."
+    },
+    {
+      "start": 1508.4400024414062,
+      "end": 1509.4400024414062,
+      "text": "Life is hard."
+    },
+    {
+      "start": 1509.4400024414062,
+      "end": 1515.4400024414062,
+      "text": "But then after you think, oh, my God, people, like, no matter how smart you think, how knowledgeable"
+    },
+    {
+      "start": 1515.4400024414062,
+      "end": 1519.4400024414062,
+      "text": "you are, there's so much other people that know so much more than you."
+    },
+    {
+      "start": 1519.4400024414062,
+      "end": 1522.4400024414062,
+      "text": "Like, like, it's all fun and games, right?"
+    },
+    {
+      "start": 1522.4400024414062,
+      "end": 1530.4400024414062,
+      "text": "It's all fun and games when someone's as knowledgeable about you in like a particular field, but"
+    },
+    {
+      "start": 1530.4400024414062,
+      "end": 1533.4400024414062,
+      "text": "then they're just as knowledgeable in like 10 other fields."
+    },
+    {
+      "start": 1533.4400024414062,
+      "end": 1534.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1534.4400024414062,
+      "end": 1535.4400024414062,
+      "text": "That's really something, right?"
+    },
+    {
+      "start": 1535.4400024414062,
+      "end": 1536.4400024414062,
+      "text": "Because, because..."
+    },
+    {
+      "start": 1536.6399993896484,
+      "end": 1539.6399993896484,
+      "text": "That's for sure."
+    },
+    {
+      "start": 1539.6399993896484,
+      "end": 1542.6399993896484,
+      "text": "Like, but that's really, you know what I mean?"
+    },
+    {
+      "start": 1542.6399993896484,
+      "end": 1544.6399993896484,
+      "text": "Like, that's insane to me."
+    },
+    {
+      "start": 1544.6399993896484,
+      "end": 1545.6399993896484,
+      "text": "Yeah."
+    },
+    {
+      "start": 1545.6399993896484,
+      "end": 1546.6399993896484,
+      "text": "And I've met people like that."
+    },
+    {
+      "start": 1546.6399993896484,
+      "end": 1547.6399993896484,
+      "text": "Absolutely."
+    },
+    {
+      "start": 1547.6399993896484,
+      "end": 1552.6399993896484,
+      "text": "And it's like, oh, my God, I spent all this fucking time to talk about this much and I'm"
+    },
+    {
+      "start": 1552.6399993896484,
+      "end": 1555.6399993896484,
+      "text": "proud of it to talk about this much about literature or something, you know?"
+    },
+    {
+      "start": 1555.6399993896484,
+      "end": 1559.6399993896484,
+      "text": "And then someone else comes along, knows everything about there, knows everything about there,"
+    },
+    {
+      "start": 1559.6399993896484,
+      "end": 1560.6399993896484,
+      "text": "knows everything about..."
+    },
+    {
+      "start": 1560.6399993896484,
+      "end": 1563.6399993896484,
+      "text": "It's like, how the fuck do you make time for that?"
+    },
+    {
+      "start": 1563.8399963378906,
+      "end": 1567.8399963378906,
+      "text": "It's, it's, you know, so people are unbelievably, unbelievably smart."
+    },
+    {
+      "start": 1567.8399963378906,
+      "end": 1574.8399963378906,
+      "text": "And what my, my approach has been, if you kind of coordinate personally, like on personal"
+    },
+    {
+      "start": 1574.8399963378906,
+      "end": 1578.8399963378906,
+      "text": "traits, well, then you just, you just uplift each other, you know?"
+    },
+    {
+      "start": 1578.8399963378906,
+      "end": 1581.8399963378906,
+      "text": "Like, that's how I think about us in some real sense."
+    },
+    {
+      "start": 1581.8399963378906,
+      "end": 1582.8399963378906,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 1582.8399963378906,
+      "end": 1587.8399963378906,
+      "text": "Well, I think about, I think about people like, I don't have, I told you this before,"
+    },
+    {
+      "start": 1587.8399963378906,
+      "end": 1591.8399963378906,
+      "text": "but most of the people I have these conversations with, they tend to be girls."
+    },
+    {
+      "start": 1591.8399963378906,
+      "end": 1592.8399963378906,
+      "text": "They're girls, yeah."
+    },
+    {
+      "start": 1593.0400085449219,
+      "end": 1594.0400085449219,
+      "text": "That's normal, actually."
+    },
+    {
+      "start": 1594.0400085449219,
+      "end": 1595.0400085449219,
+      "text": "Yeah."
+    },
+    {
+      "start": 1595.0400085449219,
+      "end": 1600.0400085449219,
+      "text": "But, you know, I think because kind of what we're doing is we're lifting each other up."
+    },
+    {
+      "start": 1600.0400085449219,
+      "end": 1601.0400085449219,
+      "text": "Yeah."
+    },
+    {
+      "start": 1601.0400085449219,
+      "end": 1604.0400085449219,
+      "text": "You know, intellectually, like it's back and forth, ping pong."
+    },
+    {
+      "start": 1604.0400085449219,
+      "end": 1608.0400085449219,
+      "text": "It's conversational ping pong, you know, but we're not trying to win the point."
+    },
+    {
+      "start": 1608.0400085449219,
+      "end": 1609.0400085449219,
+      "text": "We're trying to keep it going."
+    },
+    {
+      "start": 1609.0400085449219,
+      "end": 1610.0400085449219,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 1610.0400085449219,
+      "end": 1611.0400085449219,
+      "text": "That's what it is."
+    },
+    {
+      "start": 1611.0400085449219,
+      "end": 1615.0400085449219,
+      "text": "And also we're trying to not only keep it going, but we're also trying to hit shots"
+    },
+    {
+      "start": 1615.0400085449219,
+      "end": 1617.0400085449219,
+      "text": "we have never hit before."
+    },
+    {
+      "start": 1617.0400085449219,
+      "end": 1618.0400085449219,
+      "text": "Right, right, right, right."
+    },
+    {
+      "start": 1618.0400085449219,
+      "end": 1621.0400085449219,
+      "text": "We're trying to hit shots not only that we've never hit before, but also challenge each"
+    },
+    {
+      "start": 1621.0400085449219,
+      "end": 1622.0400085449219,
+      "text": "other with those shots."
+    },
+    {
+      "start": 1622.239990234375,
+      "end": 1623.239990234375,
+      "text": "What about this one?"
+    },
+    {
+      "start": 1625.239990234375,
+      "end": 1627.239990234375,
+      "text": "And then you're like, huh, I don't know."
+    },
+    {
+      "start": 1627.239990234375,
+      "end": 1628.239990234375,
+      "text": "What about this one?"
+    },
+    {
+      "start": 1628.239990234375,
+      "end": 1629.239990234375,
+      "text": "What about this one?"
+    },
+    {
+      "start": 1629.239990234375,
+      "end": 1630.239990234375,
+      "text": "Yeah, yeah, yeah."
+    },
+    {
+      "start": 1630.239990234375,
+      "end": 1631.239990234375,
+      "text": "Or a spitzer."
+    },
+    {
+      "start": 1631.239990234375,
+      "end": 1632.239990234375,
+      "text": "Right, right."
+    },
+    {
+      "start": 1632.239990234375,
+      "end": 1634.239990234375,
+      "text": "So we're trying weird things, right?"
+    },
+    {
+      "start": 1634.239990234375,
+      "end": 1636.239990234375,
+      "text": "It's not just about keeping going, but it's about expanding."
+    },
+    {
+      "start": 1636.239990234375,
+      "end": 1637.239990234375,
+      "text": "Of course."
+    },
+    {
+      "start": 1637.239990234375,
+      "end": 1638.239990234375,
+      "text": "It's about expanding your repertoire."
+    },
+    {
+      "start": 1638.239990234375,
+      "end": 1639.239990234375,
+      "text": "Of course."
+    },
+    {
+      "start": 1639.239990234375,
+      "end": 1640.239990234375,
+      "text": "Of course."
+    },
+    {
+      "start": 1640.239990234375,
+      "end": 1641.239990234375,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 1641.239990234375,
+      "end": 1642.239990234375,
+      "text": "Right, right."
+    },
+    {
+      "start": 1642.239990234375,
+      "end": 1646.239990234375,
+      "text": "And refining what, right, right, and refining what you already know, too."
+    },
+    {
+      "start": 1646.239990234375,
+      "end": 1647.239990234375,
+      "text": "Right."
+    },
+    {
+      "start": 1647.239990234375,
+      "end": 1651.239990234375,
+      "text": "I think when you meet people that know about, so much about this and about that, I think"
+    },
+    {
+      "start": 1651.4400024414062,
+      "end": 1656.4400024414062,
+      "text": "it's only when you, I mean obviously I think they've put their time into that and they're"
+    },
+    {
+      "start": 1656.4400024414062,
+      "end": 1658.4400024414062,
+      "text": "lacking elsewhere, right, that you aren't."
+    },
+    {
+      "start": 1658.4400024414062,
+      "end": 1659.4400024414062,
+      "text": "Very true."
+    },
+    {
+      "start": 1659.4400024414062,
+      "end": 1660.4400024414062,
+      "text": "That's how I think about it."
+    },
+    {
+      "start": 1660.4400024414062,
+      "end": 1661.4400024414062,
+      "text": "Very true."
+    },
+    {
+      "start": 1661.4400024414062,
+      "end": 1662.4400024414062,
+      "text": "That's actually true."
+    },
+    {
+      "start": 1662.4400024414062,
+      "end": 1663.4400024414062,
+      "text": "It just doesn't look like it."
+    },
+    {
+      "start": 1663.4400024414062,
+      "end": 1664.4400024414062,
+      "text": "Right."
+    },
+    {
+      "start": 1664.4400024414062,
+      "end": 1665.4400024414062,
+      "text": "On the surface level, yeah, yeah."
+    },
+    {
+      "start": 1665.4400024414062,
+      "end": 1669.4400024414062,
+      "text": "Because obviously you want to be outwardly the person that you are the best."
+    },
+    {
+      "start": 1669.4400024414062,
+      "end": 1670.4400024414062,
+      "text": "That's right."
+    },
+    {
+      "start": 1670.4400024414062,
+      "end": 1673.4400024414062,
+      "text": "And so, but once you get to know them and you understand, you start to understand them"
+    },
+    {
+      "start": 1673.4400024414062,
+      "end": 1676.4400024414062,
+      "text": "and where their head's at, like you start to see."
+    },
+    {
+      "start": 1676.4400024414062,
+      "end": 1677.4400024414062,
+      "text": "That's a really good point."
+    },
+    {
+      "start": 1677.6400146484375,
+      "end": 1680.6400146484375,
+      "text": "I think about that with like really smart people, like blah, blah, they know all these"
+    },
+    {
+      "start": 1680.6400146484375,
+      "end": 1681.6400146484375,
+      "text": "things, blah, blah, blah, blah."
+    },
+    {
+      "start": 1681.6400146484375,
+      "end": 1685.6400146484375,
+      "text": "And then I ask myself, would I rather be me or would I rather be them?"
+    },
+    {
+      "start": 1685.6400146484375,
+      "end": 1686.6400146484375,
+      "text": "Right?"
+    },
+    {
+      "start": 1686.6400146484375,
+      "end": 1688.6400146484375,
+      "text": "And usually I'd rather be me."
+    },
+    {
+      "start": 1688.6400146484375,
+      "end": 1689.6400146484375,
+      "text": "Right."
+    },
+    {
+      "start": 1689.6400146484375,
+      "end": 1690.6400146484375,
+      "text": "I love that question."
+    },
+    {
+      "start": 1690.6400146484375,
+      "end": 1693.6400146484375,
+      "text": "Because again, the only person you have to compare yourself to is your older self and"
+    },
+    {
+      "start": 1693.6400146484375,
+      "end": 1694.6400146484375,
+      "text": "your younger self."
+    },
+    {
+      "start": 1694.6400146484375,
+      "end": 1695.6400146484375,
+      "text": "That's right."
+    },
+    {
+      "start": 1695.6400146484375,
+      "end": 1696.6400146484375,
+      "text": "Yeah."
+    },
+    {
+      "start": 1696.6400146484375,
+      "end": 1697.6400146484375,
+      "text": "I love that question."
+    },
+    {
+      "start": 1697.6400146484375,
+      "end": 1703.6400146484375,
+      "text": "If you, like, it's like my life is great right now, but if I was me now, in 10 years, I would"
+    },
+    {
+      "start": 1703.6400146484375,
+      "end": 1704.6400146484375,
+      "text": "be sad."
+    },
+    {
+      "start": 1704.6400146484375,
+      "end": 1705.6400146484375,
+      "text": "Yeah."
+    },
+    {
+      "start": 1705.8399963378906,
+      "end": 1708.8399963378906,
+      "text": "I'm good because I've come up from where I was."
+    },
+    {
+      "start": 1708.8399963378906,
+      "end": 1709.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 1709.8399963378906,
+      "end": 1710.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 1710.8399963378906,
+      "end": 1711.8399963378906,
+      "text": "And because I'm still growing up."
+    },
+    {
+      "start": 1711.8399963378906,
+      "end": 1712.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 1712.8399963378906,
+      "end": 1713.8399963378906,
+      "text": "And suddenly that continues."
+    },
+    {
+      "start": 1713.8399963378906,
+      "end": 1714.8399963378906,
+      "text": "Exactly."
+    },
+    {
+      "start": 1714.8399963378906,
+      "end": 1717.8399963378906,
+      "text": "And in a way that complements my values."
+    },
+    {
+      "start": 1717.8399963378906,
+      "end": 1718.8399963378906,
+      "text": "Right?"
+    },
+    {
+      "start": 1718.8399963378906,
+      "end": 1723.8399963378906,
+      "text": "So, so if I decided to nerd out about blank, blank, blank, 10 fields, right?"
+    },
+    {
+      "start": 1723.8399963378906,
+      "end": 1724.8399963378906,
+      "text": "Great."
+    },
+    {
+      "start": 1724.8399963378906,
+      "end": 1726.8399963378906,
+      "text": "But like, where did my emotional intelligence go?"
+    },
+    {
+      "start": 1726.8399963378906,
+      "end": 1728.8399963378906,
+      "text": "Where did my arts go?"
+    },
+    {
+      "start": 1728.8399963378906,
+      "end": 1730.8399963378906,
+      "text": "Where did my law go?"
+    },
+    {
+      "start": 1730.8399963378906,
+      "end": 1733.8399963378906,
+      "text": "Where did all the other things that I want in my life go?"
+    },
+    {
+      "start": 1733.8399963378906,
+      "end": 1734.8399963378906,
+      "text": "Right?"
+    },
+    {
+      "start": 1735.0400085449219,
+      "end": 1736.0400085449219,
+      "text": "So it's going to be a downward trajectory for me."
+    },
+    {
+      "start": 1736.0400085449219,
+      "end": 1737.0400085449219,
+      "text": "Yeah."
+    },
+    {
+      "start": 1737.0400085449219,
+      "end": 1740.0400085449219,
+      "text": "From my past self, because I have all these skills right now."
+    },
+    {
+      "start": 1740.0400085449219,
+      "end": 1741.0400085449219,
+      "text": "Right?"
+    },
+    {
+      "start": 1741.0400085449219,
+      "end": 1742.0400085449219,
+      "text": "Right."
+    },
+    {
+      "start": 1742.0400085449219,
+      "end": 1743.0400085449219,
+      "text": "You know what I'm saying?"
+    },
+    {
+      "start": 1743.0400085449219,
+      "end": 1744.0400085449219,
+      "text": "No, I do."
+    },
+    {
+      "start": 1744.0400085449219,
+      "end": 1745.0400085449219,
+      "text": "Right."
+    },
+    {
+      "start": 1745.0400085449219,
+      "end": 1746.0400085449219,
+      "text": "No, I love that question a lot too."
+    },
+    {
+      "start": 1746.0400085449219,
+      "end": 1747.0400085449219,
+      "text": "Right."
+    },
+    {
+      "start": 1747.0400085449219,
+      "end": 1748.0400085449219,
+      "text": "And that's a non-performative question."
+    },
+    {
+      "start": 1748.0400085449219,
+      "end": 1749.0400085449219,
+      "text": "Exactly."
+    },
+    {
+      "start": 1749.0400085449219,
+      "end": 1750.0400085449219,
+      "text": "There's no stress to it."
+    },
+    {
+      "start": 1750.0400085449219,
+      "end": 1751.0400085449219,
+      "text": "Nobody even needs to hear your answer ever."
+    },
+    {
+      "start": 1751.0400085449219,
+      "end": 1752.0400085449219,
+      "text": "That's right."
+    },
+    {
+      "start": 1752.0400085449219,
+      "end": 1753.0400085449219,
+      "text": "That's right."
+    },
+    {
+      "start": 1753.0400085449219,
+      "end": 1754.0400085449219,
+      "text": "It's just for you."
+    },
+    {
+      "start": 1754.0400085449219,
+      "end": 1755.0400085449219,
+      "text": "That's right."
+    },
+    {
+      "start": 1755.0400085449219,
+      "end": 1759.0400085449219,
+      "text": "And oftentimes, right, oftentimes those people are actually better, you know, because they"
+    },
+    {
+      "start": 1759.0400085449219,
+      "end": 1764.0400085449219,
+      "text": "think, because they think to themselves, oh my God, like, he's so knowledgeable, but no,"
+    },
+    {
+      "start": 1764.239990234375,
+      "end": 1767.239990234375,
+      "text": "I'd rather be me, you know, and I think the same way as you."
+    },
+    {
+      "start": 1767.239990234375,
+      "end": 1769.239990234375,
+      "text": "Like, I'd rather be me."
+    },
+    {
+      "start": 1769.239990234375,
+      "end": 1770.239990234375,
+      "text": "Well, no stress."
+    },
+    {
+      "start": 1770.239990234375,
+      "end": 1771.239990234375,
+      "text": "It's non-performative."
+    },
+    {
+      "start": 1771.239990234375,
+      "end": 1775.239990234375,
+      "text": "But then after, hey, you listen to them and you get a lot of information from them."
+    },
+    {
+      "start": 1775.239990234375,
+      "end": 1776.239990234375,
+      "text": "Exactly."
+    },
+    {
+      "start": 1776.239990234375,
+      "end": 1777.239990234375,
+      "text": "So you're going up."
+    },
+    {
+      "start": 1777.239990234375,
+      "end": 1778.239990234375,
+      "text": "You ask questions."
+    },
+    {
+      "start": 1778.239990234375,
+      "end": 1779.239990234375,
+      "text": "You ask questions."
+    },
+    {
+      "start": 1779.239990234375,
+      "end": 1780.239990234375,
+      "text": "Without stress also."
+    },
+    {
+      "start": 1780.239990234375,
+      "end": 1781.239990234375,
+      "text": "Right."
+    },
+    {
+      "start": 1781.239990234375,
+      "end": 1782.239990234375,
+      "text": "Without needing to catch up to them."
+    },
+    {
+      "start": 1782.239990234375,
+      "end": 1783.239990234375,
+      "text": "That's right."
+    },
+    {
+      "start": 1783.239990234375,
+      "end": 1784.239990234375,
+      "text": "That's right."
+    },
+    {
+      "start": 1784.239990234375,
+      "end": 1785.239990234375,
+      "text": "That's what you're interested in."
+    },
+    {
+      "start": 1785.239990234375,
+      "end": 1786.239990234375,
+      "text": "Right."
+    },
+    {
+      "start": 1786.239990234375,
+      "end": 1787.239990234375,
+      "text": "You're not catching up."
+    },
+    {
+      "start": 1787.239990234375,
+      "end": 1788.239990234375,
+      "text": "Oh my God, that's brilliant."
+    },
+    {
+      "start": 1788.239990234375,
+      "end": 1789.239990234375,
+      "text": "You're just doing whatever you feel like."
+    },
+    {
+      "start": 1789.239990234375,
+      "end": 1790.239990234375,
+      "text": "That's right."
+    },
+    {
+      "start": 1790.239990234375,
+      "end": 1791.239990234375,
+      "text": "That's right."
+    },
+    {
+      "start": 1791.239990234375,
+      "end": 1792.239990234375,
+      "text": "Right."
+    },
+    {
+      "start": 1792.239990234375,
+      "end": 1793.239990234375,
+      "text": "And that's so true."
+    },
+    {
+      "start": 1793.4400024414062,
+      "end": 1794.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1794.4400024414062,
+      "end": 1795.4400024414062,
+      "text": "That's really good, actually."
+    },
+    {
+      "start": 1795.4400024414062,
+      "end": 1796.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1796.4400024414062,
+      "end": 1797.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1797.4400024414062,
+      "end": 1798.4400024414062,
+      "text": "Yeah."
+    },
+    {
+      "start": 1798.4400024414062,
+      "end": 1799.4400024414062,
+      "text": "Right."
+    },
+    {
+      "start": 1799.4400024414062,
+      "end": 1800.4400024414062,
+      "text": "Because sometimes you go up to someone and you're like, it's kind of like, because you"
+    },
+    {
+      "start": 1800.4400024414062,
+      "end": 1801.4400024414062,
+      "text": "could kind of, sometimes you, like my brother and myself, unfortunately, we're trying to"
+    },
+    {
+      "start": 1801.4400024414062,
+      "end": 1802.4400024414062,
+      "text": "like battle the wits."
+    },
+    {
+      "start": 1802.4400024414062,
+      "end": 1803.4400024414062,
+      "text": "So like, so like he'll say something, right."
+    },
+    {
+      "start": 1803.4400024414062,
+      "end": 1804.4400024414062,
+      "text": "He'll say something."
+    },
+    {
+      "start": 1804.4400024414062,
+      "end": 1805.4400024414062,
+      "text": "And then I said, wait, wait, didn't you just say this 10 minutes ago?"
+    },
+    {
+      "start": 1805.4400024414062,
+      "end": 1806.4400024414062,
+      "text": "And he says, well, no."
+    },
+    {
+      "start": 1806.4400024414062,
+      "end": 1807.4400024414062,
+      "text": "And I said, what did you say?"
+    },
+    {
+      "start": 1807.4400024414062,
+      "end": 1808.4400024414062,
+      "text": "And he said, I didn't say it 10 minutes ago."
+    },
+    {
+      "start": 1808.4400024414062,
+      "end": 1809.4400024414062,
+      "text": "I said nine minutes ago."
+    },
+    {
+      "start": 1809.4400024414062,
+      "end": 1810.4400024414062,
+      "text": "That type of thing."
+    },
+    {
+      "start": 1810.4400024414062,
+      "end": 1811.4400024414062,
+      "text": "It's like, you know, it's like, you know, it's like, you know, it's like, you know,"
+    },
+    {
+      "start": 1811.4400024414062,
+      "end": 1831.8400268554688,
+      "text": "It's stressful because it's performative because you're wanting to show the other person"
+    },
+    {
+      "start": 1831.8400268554688,
+      "end": 1836.3599853515625,
+      "text": "that, hey, you have an advantage, you're stronger verbally or something."
+    },
+    {
+      "start": 1836.3599853515625,
+      "end": 1838.2000122070312,
+      "text": "You have an advantage somewhere."
+    },
+    {
+      "start": 1838.2000122070312,
+      "end": 1846.1199951171875,
+      "text": "But oftentimes, they don't get as much from the conversation as they could had they not"
+    },
+    {
+      "start": 1846.1199951171875,
+      "end": 1847.7999877929688,
+      "text": "been performative."
+    },
+    {
+      "start": 1847.7999877929688,
+      "end": 1850.7999877929688,
+      "text": "You could get so much more from a conversation if you're not performative."
+    },
+    {
+      "start": 1850.7999877929688,
+      "end": 1852.8800048828125,
+      "text": "And people know this."
+    },
+    {
+      "start": 1852.8800048828125,
+      "end": 1854.719970703125,
+      "text": "People know it when you're genuine."
+    },
+    {
+      "start": 1854.719970703125,
+      "end": 1858.6799926757812,
+      "text": "People know it when you're actually trying to explore ideas rather than punishing the"
+    },
+    {
+      "start": 1858.6799926757812,
+      "end": 1861.52001953125,
+      "text": "other person's ideas."
+    },
+    {
+      "start": 1861.52001953125,
+      "end": 1864.280029296875,
+      "text": "Because that's something like a lawyer."
+    },
+    {
+      "start": 1864.280029296875,
+      "end": 1865.280029296875,
+      "text": "This is not court."
+    },
+    {
+      "start": 1865.280029296875,
+      "end": 1869.0800170898438,
+      "text": "I'm not trying to look for the holes."
+    },
+    {
+      "start": 1869.0800170898438,
+      "end": 1875.8800048828125,
+      "text": "And if I do find holes, or you find holes, well, it's, hey, you have a hole there, you"
+    },
+    {
+      "start": 1875.8800048828125,
+      "end": 1876.8800048828125,
+      "text": "know?"
+    },
+    {
+      "start": 1876.8800048828125,
+      "end": 1877.8800048828125,
+      "text": "What do you think about it?"
+    },
+    {
+      "start": 1877.8800048828125,
+      "end": 1878.8800048828125,
+      "text": "What do you think about it?"
+    },
+    {
+      "start": 1878.8800048828125,
+      "end": 1879.8800048828125,
+      "text": "Right, right."
+    },
+    {
+      "start": 1879.8800048828125,
+      "end": 1880.8800048828125,
+      "text": "I get ping pong."
+    },
+    {
+      "start": 1880.8800048828125,
+      "end": 1881.8800048828125,
+      "text": "Conversational ping pong."
+    },
+    {
+      "start": 1881.8800048828125,
+      "end": 1885.6799926757812,
+      "text": "And by doing that, we're hitting the spot."
+    },
+    {
+      "start": 1885.6799926757812,
+      "end": 1893.3200073242188,
+      "text": "We're hitting, actually, there, we're hitting the spot we thought was flat."
+    },
+    {
+      "start": 1893.3200073242188,
+      "end": 1896.2000122070312,
+      "text": "We're hitting the spot that we thought was flat, but it's kind of bumpy, and so we kind"
+    },
+    {
+      "start": 1896.2000122070312,
+      "end": 1897.9199829101562,
+      "text": "of have to make it flat."
+    },
+    {
+      "start": 1897.9199829101562,
+      "end": 1898.9199829101562,
+      "text": "Right, right, right."
+    },
+    {
+      "start": 1898.9199829101562,
+      "end": 1900.5599975585938,
+      "text": "But like, it's so true."
+    },
+    {
+      "start": 1900.5599975585938,
+      "end": 1905.6799926757812,
+      "text": "So when people say they're stressed, okay, when people say they're stressed, like, oh,"
+    },
+    {
+      "start": 1905.6799926757812,
+      "end": 1907.280029296875,
+      "text": "I perform better under stress."
+    },
+    {
+      "start": 1907.280029296875,
+      "end": 1909.4000244140625,
+      "text": "It's like, yeah, yeah, oh, you definitely do."
+    },
+    {
+      "start": 1909.4000244140625,
+      "end": 1911.5599975585938,
+      "text": "Oh, you definitely do perform better under stress."
+    },
+    {
+      "start": 1911.5599975585938,
+      "end": 1912.9600219726562,
+      "text": "But that, what does that mean?"
+    },
+    {
+      "start": 1912.9600219726562,
+      "end": 1913.9600219726562,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 1913.9600219726562,
+      "end": 1915.239990234375,
+      "text": "It means you do better on the test."
+    },
+    {
+      "start": 1915.239990234375,
+      "end": 1918.6799926757812,
+      "text": "It means you do better for a performative thing."
+    },
+    {
+      "start": 1918.6799926757812,
+      "end": 1922.1599731445312,
+      "text": "It's like, I want to see you in your element when you're not stressed."
+    },
+    {
+      "start": 1922.1599731445312,
+      "end": 1923.719970703125,
+      "text": "And that's really you."
+    },
+    {
+      "start": 1923.719970703125,
+      "end": 1928.1599731445312,
+      "text": "And then I'll ask you, and then I'll ask them the question, well, would you rather no stress"
+    },
+    {
+      "start": 1928.1599731445312,
+      "end": 1929.1599731445312,
+      "text": "or stress?"
+    },
+    {
+      "start": 1929.1599731445312,
+      "end": 1932.1599731445312,
+      "text": "And I bet everyone would say, you know, no stress."
+    },
+    {
+      "start": 1932.1599731445312,
+      "end": 1935.1599731445312,
+      "text": "Because you're in your element there."
+    },
+    {
+      "start": 1935.1599731445312,
+      "end": 1936.1599731445312,
+      "text": "Right."
+    },
+    {
+      "start": 1936.1599731445312,
+      "end": 1937.1599731445312,
+      "text": "Right."
+    },
+    {
+      "start": 1937.1599731445312,
+      "end": 1938.1599731445312,
+      "text": "Yeah."
+    },
+    {
+      "start": 1938.1599731445312,
+      "end": 1939.1599731445312,
+      "text": "It feels better to work under stress."
+    },
+    {
+      "start": 1939.1599731445312,
+      "end": 1940.1599731445312,
+      "text": "I think so."
+    },
+    {
+      "start": 1940.1599731445312,
+      "end": 1942.1599731445312,
+      "text": "And you also do better work on the stage."
+    },
+    {
+      "start": 1942.1599731445312,
+      "end": 1943.1599731445312,
+      "text": "You do better work."
+    },
+    {
+      "start": 1943.1599731445312,
+      "end": 1944.1599731445312,
+      "text": "Right, right."
+    },
+    {
+      "start": 1944.1599731445312,
+      "end": 1945.1599731445312,
+      "text": "And it's so..."
+    },
+    {
+      "start": 1945.1599731445312,
+      "end": 1946.1599731445312,
+      "text": "Less is more."
+    },
+    {
+      "start": 1946.1599731445312,
+      "end": 1947.1599731445312,
+      "text": "Less is more."
+    },
+    {
+      "start": 1948.1599731445312,
+      "end": 1949.1599731445312,
+      "text": "No, but it's true."
+    },
+    {
+      "start": 1949.1599731445312,
+      "end": 1952.7999877929688,
+      "text": "In the way that the people who, like, like your brother who's trying the most to win"
+    },
+    {
+      "start": 1952.7999877929688,
+      "end": 1953.7999877929688,
+      "text": "your argument, right?"
+    },
+    {
+      "start": 1953.7999877929688,
+      "end": 1959.9600219726562,
+      "text": "If you want to use that example, like, you who isn't trying to win the argument, who's"
+    },
+    {
+      "start": 1959.9600219726562,
+      "end": 1965,
+      "text": "being genuine, who's like, whatever, like, you're doing less."
+    },
+    {
+      "start": 1965,
+      "end": 1969.159999847412,
+      "text": "Like he's doing so much to try to win his argument, but you're going to end up winning it"
+    },
+    {
+      "start": 1969.159999847412,
+      "end": 1970.4400000572205,
+      "text": "because you're just being you."
+    },
+    {
+      "start": 1970.4400000572205,
+      "end": 1971.2399997711182,
+      "text": "That's right."
+    },
+    {
+      "start": 1971.2399997711182,
+      "end": 1972.039999961853,
+      "text": "And he's not."
+    },
+    {
+      "start": 1972.039999961853,
+      "end": 1973.960000038147,
+      "text": "He has his armor up, he's got his shield."
+    },
+    {
+      "start": 1973.960000038147,
+      "end": 1975.159999847412,
+      "text": "Less of more, right."
+    },
+    {
+      "start": 1975.159999847412,
+      "end": 1979.8000001907349,
+      "text": "So in that same way, just like the people who don't have that much pressure to win their"
+    },
+    {
+      "start": 1979.8000001907349,
+      "end": 1983.3199996948242,
+      "text": "soccer game because they're already losing 3-0, they're going to do less."
+    },
+    {
+      "start": 1983.3199996948242,
+      "end": 1988.4400005340576,
+      "text": "And the people who are trying relentlessly to break their defense to score a goal longer,"
+    },
+    {
+      "start": 1988.4400005340576,
+      "end": 1989.7199993133545,
+      "text": "they're just playing how they want."
+    },
+    {
+      "start": 1989.7199993133545,
+      "end": 1990.4400005340576,
+      "text": "They're doing less."
+    },
+    {
+      "start": 1991,
+      "end": 1993.7199993133545,
+      "text": "But they're going to end up getting a few goals back because that's his more."
+    },
+    {
+      "start": 1993.7199993133545,
+      "end": 1996.1200008392334,
+      "text": "Right, right, right, right, right, right."
+    },
+    {
+      "start": 1997.6399993896484,
+      "end": 1999.400001525879,
+      "text": "Yeah, right, right, right."
+    },
+    {
+      "start": 2001.6399993896484,
+      "end": 2003.8800010681152,
+      "text": "So yeah, less is more if it's..."
+    },
+    {
+      "start": 2004.9199981689453,
+      "end": 2005.7200012207031,
+      "text": "Less is more..."
+    },
+    {
+      "start": 2005.7200012207031,
+      "end": 2006.599998474121,
+      "text": "Less performance."
+    },
+    {
+      "start": 2006.599998474121,
+      "end": 2007.400001525879,
+      "text": "No, wait, wait, wait, wait."
+    },
+    {
+      "start": 2007.400001525879,
+      "end": 2010.840000152588,
+      "text": "Less is more if you're against someone who's performing."
+    },
+    {
+      "start": 2012.840000152588,
+      "end": 2013.4799995422363,
+      "text": "Right, you're right."
+    },
+    {
+      "start": 2014.5200004577637,
+      "end": 2017.560001373291,
+      "text": "Because if you're in your element, like you're doing magical soccer."
+    },
+    {
+      "start": 2017.560001373291,
+      "end": 2017.7999992370605,
+      "text": "Right."
+    },
+    {
+      "start": 2017.7999992370605,
+      "end": 2019.3199996948242,
+      "text": "You know, you're doing your dribbles and stuff."
+    },
+    {
+      "start": 2019.3199996948242,
+      "end": 2021,
+      "text": "I'm not going to say less is more there."
+    },
+    {
+      "start": 2021,
+      "end": 2021.6399993896484,
+      "text": "Right."
+    },
+    {
+      "start": 2022.3600006103516,
+      "end": 2024.1199989318848,
+      "text": "But I'm not going to say more is more, too."
+    },
+    {
+      "start": 2025.400001525879,
+      "end": 2025.9599990844727,
+      "text": "That doesn't mean more is more."
+    },
+    {
+      "start": 2025.9599990844727,
+      "end": 2026.9199981689453,
+      "text": "You should just keep beating you."
+    },
+    {
+      "start": 2026.9199981689453,
+      "end": 2029.2399978637695,
+      "text": "But I'm saying less performance."
+    },
+    {
+      "start": 2030.120002746582,
+      "end": 2030.620002746582,
+      "text": "Right."
+    },
+    {
+      "start": 2031.9599990844727,
+      "end": 2035,
+      "text": "There's a point where you're just trying too hard."
+    },
+    {
+      "start": 2035,
+      "end": 2036.3600006103516,
+      "text": "And that's not going to get you anywhere."
+    },
+    {
+      "start": 2036.3600006103516,
+      "end": 2037,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 2037,
+      "end": 2037.5599975585938,
+      "text": "Right, very true."
+    },
+    {
+      "start": 2037.5599975585938,
+      "end": 2039.2399978637695,
+      "text": "Like you're overthinking."
+    },
+    {
+      "start": 2039.2399978637695,
+      "end": 2040.9199981689453,
+      "text": "You're practicing too much."
+    },
+    {
+      "start": 2040.9199981689453,
+      "end": 2042.3600006103516,
+      "text": "You're blah, blah, blah, blah."
+    },
+    {
+      "start": 2042.3600006103516,
+      "end": 2043.4800033569336,
+      "text": "Just live."
+    },
+    {
+      "start": 2043.4800033569336,
+      "end": 2043.9800033569336,
+      "text": "Right."
+    },
+    {
+      "start": 2046.0400009155273,
+      "end": 2046.8399963378906,
+      "text": "Take a breather."
+    },
+    {
+      "start": 2046.8399963378906,
+      "end": 2047.400001525879,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 2048.3600006103516,
+      "end": 2050.9199981689453,
+      "text": "In that way, the performance, the less of that."
+    },
+    {
+      "start": 2051,
+      "end": 2052.199996948242,
+      "text": "It's like, no, I got to get this thing."
+    },
+    {
+      "start": 2052.199996948242,
+      "end": 2053.0800018310547,
+      "text": "I got to get this thing."
+    },
+    {
+      "start": 2053.0800018310547,
+      "end": 2053.5800018310547,
+      "text": "Right."
+    },
+    {
+      "start": 2055,
+      "end": 2056.4400024414062,
+      "text": "What do you feel like right now?"
+    },
+    {
+      "start": 2056.4400024414062,
+      "end": 2057.2399978637695,
+      "text": "That's so true."
+    },
+    {
+      "start": 2057.2399978637695,
+      "end": 2058.5199966430664,
+      "text": "Be in touch with yourself."
+    },
+    {
+      "start": 2058.5199966430664,
+      "end": 2059.5599975585938,
+      "text": "Be in touch with the world."
+    },
+    {
+      "start": 2061.1600036621094,
+      "end": 2061.720001220703,
+      "text": "Like, I don't know."
+    },
+    {
+      "start": 2061.720001220703,
+      "end": 2062.599998474121,
+      "text": "That's what I think about."
+    },
+    {
+      "start": 2063.1600036621094,
+      "end": 2063.6600036621094,
+      "text": "Right."
+    },
+    {
+      "start": 2064.599998474121,
+      "end": 2065.099998474121,
+      "text": "Right."
+    },
+    {
+      "start": 2065.800003051758,
+      "end": 2066.300003051758,
+      "text": "Yeah."
+    },
+    {
+      "start": 2067,
+      "end": 2067.800003051758,
+      "text": "That was good."
+    },
+    {
+      "start": 2067.800003051758,
+      "end": 2068.279998779297,
+      "text": "Yeah."
+    },
+    {
+      "start": 2068.279998779297,
+      "end": 2069.800003051758,
+      "text": "That was really good."
+    },
+    {
+      "start": 2069.800003051758,
+      "end": 2070.599998474121,
+      "text": "For the time we had."
+    }
+  ]
+}
