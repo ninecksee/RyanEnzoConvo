@@ -10,7 +10,7 @@
 <header class="site-header">
   <div class="container">
     <div class="brand">
-      <h1 id="siteTitle">Ryan &amp; Enzo</h1>
+      <h1 id="siteTitle"><a href="index.html">Ryan &amp; Enzo</a></h1>
       <span class="tag">conversation archive</span>
     </div>
     <nav class="top-nav">
@@ -25,12 +25,17 @@
   <div class="empty-state">Loading…</div>
 </main>
 
-<!-- Cache-busted: config.js can change at runtime (e.g. Admin's passphrase
-     setup commits to it), and GitHub Pages' CDN caches files for ~10min. -->
-<script>document.write('<script src="js/config.js?v=' + Date.now() + '"><\/script>');</script>
-<script src="js/util.js"></script>
-<script src="js/store.js"></script>
-<script src="js/media.js"></script>
-<script src="js/conversation.js"></script>
+<!-- Cache-busted: GitHub Pages' CDN caches every file for ~10min, which has
+     repeatedly caused stale JS/config to run after a fresh push. Loading
+     every local script with a per-load timestamp query guarantees each
+     page load always runs current code, no hard-refresh required. -->
+<script>
+  (function () {
+    var v = Date.now();
+    ["js/config.js", "js/util.js", "js/store.js", "js/media.js", "js/conversation.js"].forEach(function (src) {
+      document.write('<script src="' + src + '?v=' + v + '"><\/script>');
+    });
+  })();
+</script>
 </body>
 </html>

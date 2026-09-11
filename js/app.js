@@ -3,7 +3,7 @@
 let ALL_CONVERSATIONS = [];
 
 function conversationCardHtml(c) {
-  const topics = (c.topics || []).slice(0, 6)
+  const topics = (c.topics || []).slice(0, 3)
     .map((t) => `<span class="chip">${escapeHtml(t)}</span>`)
     .join("");
   return `
