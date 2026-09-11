@@ -7,6 +7,9 @@ const SUPPORTED_EXTENSIONS = ["mp3", "m4a", "wav", "webm", "mp4", "mov", "aac", 
 let QUEUE = [];
 let PROCESSING = false;
 let REVIEWING_UID = null;
+// Set instead of REVIEWING_UID when the review panel is editing/redoing an
+// already-published conversation rather than a fresh upload from the queue.
+let EDITING_EXISTING = null;
 
 function uid() {
   return `${Date.now().toString(36)}-${randomHex(3)}`;
@@ -115,6 +118,7 @@ function showAdminArea() {
   document.getElementById("branchLabel").textContent = APP_CONFIG.githubBranch;
   document.getElementById("openaiKeyInput").value = getOpenAIKey();
   document.getElementById("githubTokenInput").value = getGithubToken();
+  loadManageList();
 }
 
 // ---------- Settings ----------
@@ -362,6 +366,7 @@ function renderQueue() {
 // ---------- Review panel ----------
 
 function currentReviewItem() {
+  if (EDITING_EXISTING) return EDITING_EXISTING;
   return QUEUE.find((i) => i.uid === REVIEWING_UID) || null;
 }
 
@@ -390,13 +395,9 @@ function renderTopicsEditor() {
 }
 
 function parseTimestampList(str) {
-  return str.split(",").map((s) => s.trim()).filter(Boolean).map((part) => {
-    const bits = part.split(":").map(Number);
-    if (bits.some(isNaN)) return null;
-    if (bits.length === 3) return bits[0] * 3600 + bits[1] * 60 + bits[2];
-    if (bits.length === 2) return bits[0] * 60 + bits[1];
-    return bits[0];
-  }).filter((n) => n != null);
+  return str.split(",").map((s) => s.trim()).filter(Boolean)
+    .map(parseTimestampLabel)
+    .filter((n) => n != null);
 }
 
 function collectTopicsFromEditor() {
@@ -412,10 +413,18 @@ function collectTopicsFromEditor() {
 
 function openReviewPanel(itemUid) {
   REVIEWING_UID = itemUid;
+  EDITING_EXISTING = null;
+  document.getElementById("reviewPanelTitle").textContent = "Review before publishing";
+  showReviewPanel();
+}
+
+function showReviewPanel() {
   const item = currentReviewItem();
+  if (!item) return;
   document.getElementById("revTitle").value = item.title;
   document.getElementById("revDate").value = item.date;
-  document.getElementById("revSummary").value = item.summary;
+  document.getElementById("revSummary").value = item.summary || "";
+  document.getElementById("revMajorPoints").value = (item.majorPoints || []).join("\n");
   document.getElementById("revTranscript").value = buildTimestampedTranscript(item.segments);
   document.getElementById("publishLog").innerHTML = "";
   renderTopicsEditor();
@@ -423,11 +432,119 @@ function openReviewPanel(itemUid) {
   document.getElementById("reviewPanel").scrollIntoView({ behavior: "smooth" });
 }
 
+function handleCancelReview() {
+  REVIEWING_UID = null;
+  EDITING_EXISTING = null;
+  document.getElementById("reviewPanel").style.display = "none";
+}
+
 function handleAddTopic() {
   const item = currentReviewItem();
   if (!item) return;
   item.topics.push({ name: "New topic", timestamps: [] });
   renderTopicsEditor();
+}
+
+function collectMajorPointsFromEditor() {
+  return document.getElementById("revMajorPoints").value
+    .split("\n")
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
+// ---------- Manage existing conversations ----------
+
+async function loadManageList() {
+  const el = document.getElementById("manageList");
+  el.innerHTML = `<p class="hint">Loading…</p>`;
+  try {
+    const items = (await loadIndex()).slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+    if (!items.length) {
+      el.innerHTML = `<p class="hint">No conversations published yet.</p>`;
+      return;
+    }
+    el.innerHTML = items.map(manageRowHtml).join("");
+    wireManageRowButtons();
+  } catch (e) {
+    el.innerHTML = `<p class="hint">Could not load conversations: ${escapeHtml(e.message)}</p>`;
+  }
+}
+
+function manageRowHtml(c) {
+  return `
+    <div class="queue-item" data-manage-id="${escapeHtml(c.id)}">
+      <div class="queue-item-top">
+        <div>
+          <div class="fname">${escapeHtml(c.title)}</div>
+          <div class="hint">${escapeHtml(formatDate(c.date))}</div>
+        </div>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="secondary manage-edit-btn">Edit</button>
+        <button type="button" class="secondary manage-reindex-btn">Redo indexing</button>
+        <a href="conversation.html?id=${encodeURIComponent(c.id)}" target="_blank">View &rarr;</a>
+      </div>
+      <div class="progress-note manage-status"></div>
+    </div>
+  `;
+}
+
+function wireManageRowButtons() {
+  document.querySelectorAll(".manage-edit-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      const id = e.target.closest("[data-manage-id]").dataset.manageId;
+      openExistingForEdit(id, { reindex: false });
+    });
+  });
+  document.querySelectorAll(".manage-reindex-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      const id = e.target.closest("[data-manage-id]").dataset.manageId;
+      openExistingForEdit(id, { reindex: true });
+    });
+  });
+}
+
+async function openExistingForEdit(id, { reindex }) {
+  const statusEl = document.querySelector(`[data-manage-id="${id}"] .manage-status`);
+  if (statusEl) statusEl.textContent = reindex ? "Loading transcript…" : "Loading…";
+  try {
+    const full = await loadConversation(id);
+    EDITING_EXISTING = {
+      id: full.id,
+      date: full.date,
+      audio: full.audio,
+      audioFilename: full.audioFilename,
+      duration: full.duration,
+      segments: full.segments || [],
+      title: full.title,
+      summary: full.summary || "",
+      majorPoints: full.majorPoints || [],
+      topics: full.topics || []
+    };
+    REVIEWING_UID = null;
+
+    if (reindex) {
+      const openaiKey = getOpenAIKey();
+      if (!openaiKey) throw new Error("Save an OpenAI API key in Connection settings first.");
+      if (statusEl) statusEl.textContent = "Regenerating summary and topic index…";
+      const result = await summarizeAndExtractTopics(
+        EDITING_EXISTING.segments, openaiKey, APP_CONFIG.openaiSummaryModel,
+        { title: EDITING_EXISTING.title },
+        (m) => { if (statusEl) statusEl.textContent = m; }
+      );
+      EDITING_EXISTING.summary = result.summary;
+      EDITING_EXISTING.majorPoints = result.majorPoints;
+      EDITING_EXISTING.topics = result.topics;
+    }
+
+    if (statusEl) statusEl.textContent = "";
+    document.getElementById("reviewPanelTitle").textContent = reindex
+      ? "Review regenerated summary & topics before publishing"
+      : "Edit conversation";
+    showReviewPanel();
+  } catch (e) {
+    if (statusEl) statusEl.textContent = `Error: ${e.message}`;
+  }
 }
 
 // ---------- Publish ----------
@@ -453,6 +570,7 @@ async function blobToBase64(blob) {
 async function handlePublish() {
   const item = currentReviewItem();
   if (!item) return;
+  const isExistingEdit = !!EDITING_EXISTING;
   const logId = "publishLog";
   document.getElementById(logId).innerHTML = "";
 
@@ -466,15 +584,11 @@ async function handlePublish() {
   const title = document.getElementById("revTitle").value.trim() || "Untitled conversation";
   const date = document.getElementById("revDate").value || todayIso();
   const summary = document.getElementById("revSummary").value.trim();
+  const majorPoints = collectMajorPointsFromEditor();
   const topics = collectTopicsFromEditor();
 
-  const id = `${date}-${slugify(title)}-${randomHex(3)}`;
-  const ext = fileExtension(item.file.name);
-  const audioFilename = `${slugify(title)}-${date}.${ext}`;
-
   document.getElementById("publishBtn").disabled = true;
-  item.status = "publishing";
-  renderQueue();
+  if (!isExistingEdit) { item.status = "publishing"; renderQueue(); }
   try {
     const gh = new GitHubClient({
       token: githubToken,
@@ -483,23 +597,37 @@ async function handlePublish() {
       branch: APP_CONFIG.githubBranch
     });
 
-    // GitHub's blob-creation API rejects large files well under its
-    // documented 100MB ceiling, at a real cutoff that isn't published.
-    // createAdaptiveParts uploads each piece and, on a "too large"
-    // rejection, halves that specific piece and retries — self-correcting
-    // instead of trusting a fixed guess. Playback/download stitch the
-    // resulting parts back together transparently (see js/media.js).
-    let partsUploaded = 0;
-    const adaptiveParts = await createAdaptiveParts(item.file, GITHUB_BLOB_SAFE_BYTES, async (slice) => {
-      partsUploaded++;
-      log(logId, `Uploading part ${partsUploaded}…`);
-      return gh.createBlob(await blobToBase64(slice));
-    });
+    let id, audioPaths, audioFileEntries, audioFilename;
 
-    const audioPaths = adaptiveParts.length === 1
-      ? [`audio/${id}.${ext}`]
-      : adaptiveParts.map((_, i) => `audio/${id}.part${i}.${ext}`);
-    const audioFileEntries = adaptiveParts.map((p, i) => ({ path: audioPaths[i], sha: p.sha }));
+    if (isExistingEdit) {
+      // Editing/redoing an existing conversation never touches its audio —
+      // same id, same stored audio parts, only the JSON changes.
+      id = item.id;
+      audioPaths = audioPartPaths(item);
+      audioFileEntries = [];
+      audioFilename = item.audioFilename;
+    } else {
+      id = `${date}-${slugify(title)}-${randomHex(3)}`;
+      const ext = fileExtension(item.file.name);
+      audioFilename = `${slugify(title)}-${date}.${ext}`;
+
+      // GitHub's blob-creation API rejects large files well under its
+      // documented 100MB ceiling, at a real cutoff that isn't published.
+      // createAdaptiveParts uploads each piece and, on a "too large"
+      // rejection, halves that specific piece and retries — self-correcting
+      // instead of trusting a fixed guess. Playback/download stitch the
+      // resulting parts back together transparently (see js/media.js).
+      let partsUploaded = 0;
+      const adaptiveParts = await createAdaptiveParts(item.file, GITHUB_BLOB_SAFE_BYTES, async (slice) => {
+        partsUploaded++;
+        log(logId, `Uploading part ${partsUploaded}…`);
+        return gh.createBlob(await blobToBase64(slice));
+      });
+      audioPaths = adaptiveParts.length === 1
+        ? [`audio/${id}.${ext}`]
+        : adaptiveParts.map((_, i) => `audio/${id}.part${i}.${ext}`);
+      audioFileEntries = adaptiveParts.map((p, i) => ({ path: audioPaths[i], sha: p.sha }));
+    }
 
     const detail = {
       id, title, date,
@@ -507,6 +635,7 @@ async function handlePublish() {
       audio: audioPaths,
       audioFilename,
       summary,
+      majorPoints,
       topics,
       segments: item.segments
     };
@@ -517,12 +646,10 @@ async function handlePublish() {
     if (existing) {
       try { indexArr = JSON.parse(existing.content); } catch { indexArr = []; }
     }
-    indexArr.push({
-      id, title, date,
-      duration: item.duration,
-      summary,
-      topics: topics.map((t) => t.name)
-    });
+    const indexEntry = { id, title, date, duration: item.duration, summary, topics: topics.map((t) => t.name) };
+    const existingIdx = indexArr.findIndex((e) => e.id === id);
+    if (existingIdx >= 0) indexArr[existingIdx] = indexEntry;
+    else indexArr.push(indexEntry);
 
     const files = [
       ...audioFileEntries,
@@ -530,19 +657,24 @@ async function handlePublish() {
       { path: "data/conversations.json", base64: utf8ToBase64(JSON.stringify(indexArr, null, 2)) }
     ];
 
-    const sha = await gh.commitFiles(files, `Add conversation: ${title}`, (m) => log(logId, m));
+    const commitMsg = isExistingEdit ? `Update conversation: ${title}` : `Add conversation: ${title}`;
+    const sha = await gh.commitFiles(files, commitMsg, (m) => log(logId, m));
     log(logId, `Published. Commit ${sha.slice(0, 7)}.`, "ok");
     log(logId, "GitHub Pages may take a minute to rebuild before it shows up live.", "ok");
 
-    item.status = "done";
-    item.publishedId = id;
     document.getElementById("reviewPanel").style.display = "none";
-    REVIEWING_UID = null;
-    renderQueue();
+    if (isExistingEdit) {
+      EDITING_EXISTING = null;
+      loadManageList();
+    } else {
+      item.status = "done";
+      item.publishedId = id;
+      REVIEWING_UID = null;
+      renderQueue();
+    }
   } catch (e) {
     log(logId, e.message || String(e), "err");
-    item.status = "ready";
-    renderQueue();
+    if (!isExistingEdit) { item.status = "ready"; renderQueue(); }
   } finally {
     document.getElementById("publishBtn").disabled = false;
   }
@@ -582,6 +714,7 @@ document.getElementById("saveKeysBtn").addEventListener("click", handleSaveKeys)
 document.getElementById("clearKeysBtn").addEventListener("click", handleClearKeys);
 document.getElementById("addTopicBtn").addEventListener("click", handleAddTopic);
 document.getElementById("publishBtn").addEventListener("click", handlePublish);
+document.getElementById("cancelReviewBtn").addEventListener("click", handleCancelReview);
 wireDropzone();
 
 if (window.APP_CONFIG && APP_CONFIG.siteTitle) {

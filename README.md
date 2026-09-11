@@ -120,11 +120,39 @@ If these are conversations you want genuinely private, either:
   that isn't published — if even an 18MB piece is rejected, it's
   automatically halved and retried until it fits) — this is invisible
   from the browsing/playback side; see below.
-- Browse and search past conversations from `index.html`; click into one
-  for the full transcript, summary, and a clickable topic index that seeks
-  the audio player to that moment. Every conversation — in the browse list
-  and on its own page — has a **Download** button that hands you back the
-  exact original file you uploaded, even if it's stored as multiple parts.
+- Browse and search past conversations from `index.html` — a responsive
+  grid of cards; click into one for the full transcript, summary, an
+  expandable "Major points discussed" list, and a clickable topic index
+  that seeks the audio player to that moment. Every conversation — in the
+  browse grid and on its own page — has a **Download** button that hands
+  you back the exact original file you uploaded, even if it's stored as
+  multiple parts.
+
+## Editing and regenerating a published conversation
+
+Admin has a **Manage existing conversations** section listing everything
+already published:
+
+- **Edit** opens the same review form used for new uploads (title, date,
+  summary, major points, topic index) pre-filled with the current values —
+  change whatever by hand and publish. The audio file is never touched.
+- **Redo indexing** does the same, but first re-runs the summarizer against
+  the conversation's already-transcribed segments (no re-transcription, so
+  no new OpenAI transcription cost) and pre-fills the form with a freshly
+  generated summary, major points, and topic index for you to review before
+  publishing. Useful after improving the summarizer, or if a topic's
+  timestamps look off.
+
+Both publish by updating just that conversation's own two files (`data/conversations/<id>.json` and its entry in `data/conversations.json`) —
+nothing else in the repo, including every other conversation's audio and
+data, is touched.
+
+Topic timestamps are copied verbatim from the transcript's `[mm:ss]`
+markers by the model and parsed deterministically in code, rather than
+asking the model to compute raw seconds itself — LLM arithmetic across a
+long transcript with many timestamps was the source of "timestamps are out
+of whack"-style drift; copying a label it can already see is far more
+reliable than converting it.
 
 ## How large files are stored and played back
 
@@ -138,13 +166,15 @@ If these are conversations you want genuinely private, either:
   limit isn't published, and has moved before — that piece is
   automatically halved and retried until it's accepted, so this
   self-corrects rather than relying on a fixed guess.
-- **Playback**: audio/video containers generally can't be decoded starting
-  mid-file, so the only way to guarantee there's no audible seam between
-  parts is to fetch every piece and reassemble the exact original bytes
-  into one in-memory file *before* handing anything to the `<audio>`
-  element. A single-part file skips all of this and streams directly from
-  its path, exactly as before — only multi-part files pay the "fetch
-  everything first" cost, with a small progress indicator while it does.
+- **Playback**: a single-part file streams directly from its path, exactly
+  as before. A multi-part file starts playing from part 1 alone as soon as
+  it's downloaded — fast start, no waiting for the whole file — while the
+  rest fetch in the background; once everything's in, it swaps to the
+  fully reassembled file at the same playback position (one brief reload,
+  otherwise imperceptible), because audio/video containers generally can't
+  be decoded starting mid-file, so a true seamless join needs the exact
+  original bytes reassembled before the swap. Seeking ahead of what's
+  loaded so far won't work until that swap completes.
 - **Download**: the same fetch-and-stitch logic reconstructs the exact
   original file and saves it under the name you gave the conversation. A
   single-part file downloads directly with no extra work.

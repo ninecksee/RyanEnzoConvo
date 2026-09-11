@@ -105,6 +105,19 @@ function wireClickToSeek() {
   });
 }
 
+function majorPointsHtml() {
+  const points = CONV.majorPoints || [];
+  if (!points.length) return "";
+  return `
+    <details class="major-points">
+      <summary>Major points discussed</summary>
+      <ul>
+        ${points.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}
+      </ul>
+    </details>
+  `;
+}
+
 function audioBarHtml() {
   const parts = audioPartPaths(CONV);
   if (!parts.length) return "";
@@ -124,18 +137,45 @@ async function setupAudioPlayer() {
   if (!parts.length || !AUDIO_EL) return;
   const statusEl = document.getElementById("audioStatus");
 
+  if (parts.length === 1) {
+    AUDIO_EL.src = parts[0];
+    return;
+  }
+
+  // Multi-part file: rather than block playback until every part is
+  // fetched, play from part 1 alone as soon as it's in (fast start), then
+  // swap to the fully stitched file once the rest finish downloading in
+  // the background — preserving position/play state at the swap, so the
+  // only cost is a brief reload once, not a wait up front. Seeking past
+  // what's loaded so far won't work until that swap completes.
   try {
-    if (parts.length > 1 && statusEl) statusEl.textContent = `Loading audio… part 1 of ${parts.length}`;
-    // For a multi-part file every piece is fetched and stitched into one
-    // Blob before playback starts — the only way to guarantee there's no
-    // audible seam between parts (see js/media.js for why).
-    const url = await getPlayableAudioUrl(CONV, (i, total) => {
-      if (statusEl) statusEl.textContent = `Loading audio… part ${i + 1} of ${total}`;
-    });
-    AUDIO_EL.src = url;
-    if (statusEl) statusEl.textContent = "";
+    statusEl.textContent = `Loading part 1 of ${parts.length}…`;
+    const type = guessAudioMimeType(CONV.audioFilename || parts[0]);
+    const firstRes = await fetch(parts[0]);
+    if (!firstRes.ok) throw new Error(`Could not load ${parts[0]} (HTTP ${firstRes.status})`);
+    const blobs = [await firstRes.blob()];
+
+    const partialUrl = URL.createObjectURL(new Blob(blobs, { type }));
+    AUDIO_EL.src = partialUrl;
+    statusEl.textContent = `Playable now — loading the rest in the background…`;
+
+    for (let i = 1; i < parts.length; i++) {
+      statusEl.textContent = `Loading part ${i + 1} of ${parts.length} in the background…`;
+      const res = await fetch(parts[i]);
+      if (!res.ok) throw new Error(`Could not load ${parts[i]} (HTTP ${res.status})`);
+      blobs.push(await res.blob());
+    }
+
+    const fullUrl = URL.createObjectURL(new Blob(blobs, { type }));
+    const wasPlaying = !AUDIO_EL.paused;
+    const resumeAt = AUDIO_EL.currentTime;
+    AUDIO_EL.src = fullUrl;
+    AUDIO_EL.currentTime = resumeAt;
+    if (wasPlaying) AUDIO_EL.play().catch(() => {});
+    URL.revokeObjectURL(partialUrl);
+    statusEl.textContent = "";
   } catch (e) {
-    if (statusEl) statusEl.textContent = `Couldn't load audio: ${e.message}`;
+    statusEl.textContent = `Couldn't load audio: ${e.message}`;
   }
 }
 
@@ -170,6 +210,7 @@ function render() {
     <div class="summary-box">
       <h3>Summary</h3>
       <p>${escapeHtml(CONV.summary || "")}</p>
+      ${majorPointsHtml()}
     </div>
 
     ${audioBarHtml()}

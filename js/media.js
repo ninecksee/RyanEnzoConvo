@@ -115,22 +115,6 @@ async function fetchAndStitchParts(parts, onProgress) {
   return blobs;
 }
 
-// Returns a URL ready to hand to an <audio>/<video> element. A single-part
-// file is streamed natively straight from its path (fast start, native
-// seeking via HTTP range requests). A multi-part file is fully fetched and
-// reassembled into one in-memory Blob first — slower to start, but the
-// only way to guarantee there's no audible seam between parts, since
-// audio/video containers generally can't be decoded starting mid-file.
-async function getPlayableAudioUrl(conv, onProgress) {
-  const parts = audioPartPaths(conv);
-  if (!parts.length) return null;
-  if (parts.length === 1) return parts[0];
-
-  const blobs = await fetchAndStitchParts(parts, onProgress);
-  const type = guessAudioMimeType(conv.audioFilename || parts[0]);
-  return URL.createObjectURL(new Blob(blobs, { type }));
-}
-
 function triggerBrowserDownload(href, filename) {
   const a = document.createElement("a");
   a.href = href;

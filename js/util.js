@@ -50,6 +50,18 @@ async function sha256Hex(text) {
   return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+// Parses a single "mm:ss" or "h:mm:ss" (or plain seconds) label into
+// seconds. Returns null if it doesn't look like a timestamp at all.
+function parseTimestampLabel(str) {
+  const trimmed = String(str).trim();
+  if (!trimmed) return null;
+  const bits = trimmed.split(":").map(Number);
+  if (bits.some((n) => isNaN(n))) return null;
+  if (bits.length === 3) return bits[0] * 3600 + bits[1] * 60 + bits[2];
+  if (bits.length === 2) return bits[0] * 60 + bits[1];
+  return bits[0];
+}
+
 function debounce(fn, wait) {
   let t;
   return (...args) => {
@@ -75,4 +87,8 @@ function arrayBufferToBase64(buffer) {
 
 function utf8ToBase64(str) {
   return arrayBufferToBase64(new TextEncoder().encode(str));
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { parseTimestampLabel, formatTime, slugify };
 }
