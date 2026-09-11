@@ -26,7 +26,10 @@ class GitHubClient {
     });
     if (!res.ok) {
       const body = await res.text().catch(() => "");
-      throw new Error(`GitHub API ${res.status} on ${path}: ${body.slice(0, 300)}`);
+      const err = new Error(`GitHub API ${res.status} on ${path}: ${body.slice(0, 300)}`);
+      err.status = res.status;
+      err.tooLarge = res.status === 422 && /too large/i.test(body);
+      throw err;
     }
     return res.json();
   }
@@ -56,7 +59,9 @@ class GitHubClient {
     return data.sha;
   }
 
-  // files: [{ path, base64 }]
+  // files: [{ path, base64 }] or [{ path, sha }] — pass a pre-computed
+  // blob sha (e.g. from an adaptive split, see media.js) to skip
+  // re-uploading content that's already been committed as a blob.
   // Creates one commit containing all files, then fast-forwards the branch.
   async commitFiles(files, message, onProgress) {
     const ref = await this.getRef();
@@ -66,8 +71,11 @@ class GitHubClient {
 
     const treeEntries = [];
     for (const f of files) {
-      if (onProgress) onProgress(`Uploading ${f.path}…`);
-      const blobSha = await this.createBlob(f.base64);
+      let blobSha = f.sha;
+      if (!blobSha) {
+        if (onProgress) onProgress(`Uploading ${f.path}…`);
+        blobSha = await this.createBlob(f.base64);
+      }
       treeEntries.push({ path: f.path, mode: "100644", type: "blob", sha: blobSha });
     }
 

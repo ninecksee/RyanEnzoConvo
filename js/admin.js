@@ -476,20 +476,30 @@ async function handlePublish() {
   item.status = "publishing";
   renderQueue();
   try {
-    // GitHub's blob-creation API rejects large files well under its
-    // documented 100MB ceiling. Split into several smaller committed
-    // files rather than risk a 422 — playback/download stitch them back
-    // together transparently (see js/media.js).
-    const partBlobs = splitBlobIntoParts(item.file, GITHUB_BLOB_SAFE_BYTES);
-    const audioPaths = partBlobs.length === 1
-      ? [`audio/${id}.${ext}`]
-      : partBlobs.map((_, i) => `audio/${id}.part${i}.${ext}`);
+    const gh = new GitHubClient({
+      token: githubToken,
+      owner: APP_CONFIG.githubOwner,
+      repo: APP_CONFIG.githubRepo,
+      branch: APP_CONFIG.githubBranch
+    });
 
-    const audioFileEntries = [];
-    for (let i = 0; i < partBlobs.length; i++) {
-      log(logId, partBlobs.length > 1 ? `Reading part ${i + 1} of ${partBlobs.length}…` : "Reading original file…");
-      audioFileEntries.push({ path: audioPaths[i], base64: await blobToBase64(partBlobs[i]) });
-    }
+    // GitHub's blob-creation API rejects large files well under its
+    // documented 100MB ceiling, at a real cutoff that isn't published.
+    // createAdaptiveParts uploads each piece and, on a "too large"
+    // rejection, halves that specific piece and retries — self-correcting
+    // instead of trusting a fixed guess. Playback/download stitch the
+    // resulting parts back together transparently (see js/media.js).
+    let partsUploaded = 0;
+    const adaptiveParts = await createAdaptiveParts(item.file, GITHUB_BLOB_SAFE_BYTES, async (slice) => {
+      partsUploaded++;
+      log(logId, `Uploading part ${partsUploaded}…`);
+      return gh.createBlob(await blobToBase64(slice));
+    });
+
+    const audioPaths = adaptiveParts.length === 1
+      ? [`audio/${id}.${ext}`]
+      : adaptiveParts.map((_, i) => `audio/${id}.part${i}.${ext}`);
+    const audioFileEntries = adaptiveParts.map((p, i) => ({ path: audioPaths[i], sha: p.sha }));
 
     const detail = {
       id, title, date,
@@ -500,13 +510,6 @@ async function handlePublish() {
       topics,
       segments: item.segments
     };
-
-    const gh = new GitHubClient({
-      token: githubToken,
-      owner: APP_CONFIG.githubOwner,
-      repo: APP_CONFIG.githubRepo,
-      branch: APP_CONFIG.githubBranch
-    });
 
     log(logId, "Fetching current conversation index…");
     const existing = await gh.getFile("data/conversations.json");

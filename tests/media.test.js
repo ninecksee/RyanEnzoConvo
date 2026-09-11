@@ -1,6 +1,12 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { computeByteRanges, audioPartPaths, guessAudioMimeType, GITHUB_BLOB_SAFE_BYTES } = require("../js/media.js");
+const { computeByteRanges, audioPartPaths, guessAudioMimeType, GITHUB_BLOB_SAFE_BYTES, createAdaptiveParts } = require("../js/media.js");
+
+function tooLargeError() {
+  const e = new Error("too large");
+  e.tooLarge = true;
+  return e;
+}
 
 test("computeByteRanges splits evenly with no gaps or overlaps", () => {
   const ranges = computeByteRanges(100, 40);
@@ -46,4 +52,51 @@ test("guessAudioMimeType maps common extensions and falls back for unknown ones"
   assert.equal(guessAudioMimeType("x.wav"), "audio/wav");
   assert.equal(guessAudioMimeType("x.mp4"), "video/mp4");
   assert.equal(guessAudioMimeType("x.xyz"), "application/octet-stream");
+});
+
+test("createAdaptiveParts uploads whole parts as-is when the upload succeeds", async () => {
+  const blob = new Blob([new Uint8Array(100).fill(1)]);
+  const uploaded = [];
+  const results = await createAdaptiveParts(blob, 50, async (slice) => {
+    uploaded.push(slice.size);
+    return `sha-${uploaded.length}`;
+  });
+  assert.deepEqual(uploaded, [50, 50]);
+  assert.equal(results.length, 2);
+  assert.equal(results[0].size + results[1].size, 100);
+});
+
+test("createAdaptiveParts halves a part that comes back too-large and retries, self-correcting the effective limit", async () => {
+  const blob = new Blob([new Uint8Array(100).fill(1)]);
+  const attempts = [];
+  const results = await createAdaptiveParts(blob, 50, async (slice) => {
+    attempts.push(slice.size);
+    if (slice.size > 30) throw tooLargeError();
+    return `sha-${attempts.length}`;
+  }, { minBytes: 1 });
+
+  // Both initial 50-byte parts should have been rejected and split into
+  // 25-byte halves (<=30, so those succeed) — 4 parts covering all 100 bytes.
+  assert.equal(results.length, 4);
+  assert.deepEqual(results.map((r) => r.size), [25, 25, 25, 25]);
+  const totalCovered = results.reduce((sum, r) => sum + r.size, 0);
+  assert.equal(totalCovered, 100);
+});
+
+test("createAdaptiveParts gives up and rethrows once a part hits minBytes and still fails", async () => {
+  const blob = new Blob([new Uint8Array(10).fill(1)]);
+  await assert.rejects(
+    () => createAdaptiveParts(blob, 10, async () => { throw tooLargeError(); }, { minBytes: 2 }),
+    (e) => e.tooLarge === true
+  );
+});
+
+test("createAdaptiveParts rethrows non-size errors immediately without retrying", async () => {
+  const blob = new Blob([new Uint8Array(10).fill(1)]);
+  let calls = 0;
+  await assert.rejects(
+    () => createAdaptiveParts(blob, 10, async () => { calls++; throw new Error("network down"); }),
+    /network down/
+  );
+  assert.equal(calls, 1);
 });

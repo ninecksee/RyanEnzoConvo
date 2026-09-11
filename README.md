@@ -114,10 +114,12 @@ If these are conversations you want genuinely private, either:
   adjust timestamps as `mm:ss`), then **Publish to GitHub** — it commits
   the original audio/video file and the generated JSON straight to your
   repo. GitHub Pages takes a minute or so to rebuild before it's live.
-  **Files over ~40MB are automatically split** into several smaller
+  **Files over ~18MB are automatically split** into several smaller
   committed pieces first (GitHub's blob-upload API rejects large files
-  well before its documented 100MB ceiling in practice) — this is
-  invisible from the browsing/playback side; see below.
+  well before its documented 100MB ceiling in practice, at a real cutoff
+  that isn't published — if even an 18MB piece is rejected, it's
+  automatically halved and retried until it fits) — this is invisible
+  from the browsing/playback side; see below.
 - Browse and search past conversations from `index.html`; click into one
   for the full transcript, summary, and a clickable topic index that seeks
   the audio player to that moment. Every conversation — in the browse list
@@ -128,11 +130,14 @@ If these are conversations you want genuinely private, either:
 
 `js/media.js` handles this end to end:
 
-- **Publishing**: a file over ~40MB is split into fixed-size byte ranges of
+- **Publishing**: a file over ~18MB is split into fixed-size byte ranges of
   the *original, untouched* file (no re-encoding) and each piece is
   committed as `audio/<id>.part0.<ext>`, `audio/<id>.part1.<ext>`, etc.
   Files under that threshold publish as a single `audio/<id>.<ext>`, same
-  as before.
+  as before. If GitHub still rejects a given piece as too large — its real
+  limit isn't published, and has moved before — that piece is
+  automatically halved and retried until it's accepted, so this
+  self-corrects rather than relying on a fixed guess.
 - **Playback**: audio/video containers generally can't be decoded starting
   mid-file, so the only way to guarantee there's no audible seam between
   parts is to fetch every piece and reassemble the exact original bytes

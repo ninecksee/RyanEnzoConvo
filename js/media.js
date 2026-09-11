@@ -18,7 +18,10 @@
 // <audio> element — never to play pieces back-to-back as separate
 // sources.
 
-const GITHUB_BLOB_SAFE_BYTES = 40 * 1024 * 1024; // conservative margin under GitHub's real limit
+// GitHub's actual blob-size ceiling is lower than its documented 100MB and
+// isn't published (40MB has failed in practice) — start conservative;
+// createAdaptiveParts() below handles anything this still overshoots.
+const GITHUB_BLOB_SAFE_BYTES = 18 * 1024 * 1024;
 
 const AUDIO_MIME_BY_EXTENSION = {
   mp3: "audio/mpeg",
@@ -54,6 +57,42 @@ function computeByteRanges(totalBytes, maxPartBytes) {
 // Browser-only: slices a File/Blob into the parts computeByteRanges plans.
 function splitBlobIntoParts(blob, maxPartBytes) {
   return computeByteRanges(blob.size, maxPartBytes).map((r) => blob.slice(r.start, r.end));
+}
+
+// GitHub's blob-creation API rejects content well under its documented
+// 100MB ceiling in practice, and the real cutoff isn't published — rather
+// than hardcode a guess and risk another round of 422s, this uploads each
+// planned part via `uploadFn`, and on a "too large" rejection (uploadFn's
+// rejection must carry `.tooLarge = true`, matching github.js) halves that
+// specific part and retries each half, recursively, until every piece
+// either succeeds or hits `minBytes`. Self-corrects to whatever the actual
+// limit is instead of assuming one.
+//
+// uploadFn: (Blob) => Promise<sha>
+// Returns [{ size, sha }, ...] in the original left-to-right byte order —
+// callers derive sequential part paths from this array's length/order.
+async function createAdaptiveParts(blob, initialMaxBytes, uploadFn, { minBytes = 1 * 1024 * 1024 } = {}) {
+  const results = [];
+
+  async function processSlice(slice) {
+    try {
+      const sha = await uploadFn(slice);
+      results.push({ size: slice.size, sha });
+    } catch (e) {
+      if (e && e.tooLarge && slice.size > minBytes) {
+        const mid = Math.floor(slice.size / 2);
+        await processSlice(slice.slice(0, mid));
+        await processSlice(slice.slice(mid));
+      } else {
+        throw e;
+      }
+    }
+  }
+
+  for (const initialSlice of splitBlobIntoParts(blob, initialMaxBytes)) {
+    await processSlice(initialSlice);
+  }
+  return results;
 }
 
 // Pure + testable: normalizes a conversation's `audio` field (a single
@@ -123,5 +162,5 @@ async function downloadOriginalFile(conv, onProgress) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { GITHUB_BLOB_SAFE_BYTES, guessAudioMimeType, computeByteRanges, audioPartPaths };
+  module.exports = { GITHUB_BLOB_SAFE_BYTES, guessAudioMimeType, computeByteRanges, audioPartPaths, splitBlobIntoParts, createAdaptiveParts };
 }
