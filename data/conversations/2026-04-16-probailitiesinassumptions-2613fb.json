@@ -12,78 +12,62 @@
     "audio/2026-04-16-probailitiesinassumptions-2613fb.part5.mp3"
   ],
   "audioFilename": "probailitiesinassumptions-2026-04-16.mp3",
-  "summary": "The conversation revolves around the nature of life, logic, and the human experience of danger and uncertainty. The friends discuss how embracing risk can provide perspective on life's problems, the role of faith and belief in the afterlife, and the complexities of truth and belief systems.",
+  "summary": "The friends explore the nature of human existence and the importance of embracing uncertainty in life. They discuss how humans have historically faced real dangers and how this has shaped their understanding of life's unpredictability. The conversation shifts to the idea that life is not entirely logical, and they ponder the role of expectations in shaping their experiences. They also delve into the concept of faith, particularly in relation to the afterlife, and how it can provide comfort in the face of suffering. Ultimately, they consider how beliefs and values can be shared among individuals, leading to broader societal implications.",
+  "majorPoints": [
+    "The friends discuss how humans have historically faced real dangers, which has influenced their perception of life's unpredictability.",
+    "They emphasize the importance of recognizing that life is not guaranteed and that embracing some level of danger can provide perspective on personal problems.",
+    "The conversation touches on the idea that expectations can lead to disappointment, and they explore how this affects their daily lives.",
+    "They reflect on the role of faith in providing comfort, particularly regarding the afterlife and the hope that justice will prevail for those who suffer.",
+    "The friends debate the nature of truth and how it relates to personal beliefs, particularly in the context of religion and shared values."
+  ],
   "topics": [
     {
-      "name": "embracing danger for perspective",
+      "name": "embracing uncertainty in life",
       "timestamps": [
-        0,
-        0,
-        0,
-        0
+        36,
+        84
       ]
     },
     {
-      "name": "Alex Honnold and free solo climbing",
+      "name": "importance of danger for perspective",
       "timestamps": [
-        0,
-        0
+        89,
+        175
       ]
     },
     {
-      "name": "the nature of logic and life",
+      "name": "expectations and disappointment",
       "timestamps": [
-        0,
-        0
+        196,
+        211
       ]
     },
     {
-      "name": "exam anxiety and faith",
+      "name": "faith and the afterlife",
       "timestamps": [
-        0,
-        10
+        310,
+        419
       ]
     },
     {
-      "name": "the role of religion in understanding suffering",
+      "name": "truth and personal beliefs",
       "timestamps": [
-        10,
-        10
+        641,
+        670
       ]
     },
     {
-      "name": "truth versus belief",
+      "name": "value hierarchies in society",
       "timestamps": [
-        10,
-        15
+        899,
+        984
       ]
     },
     {
-      "name": "value hierarchies in beliefs",
+      "name": "defining religion versus cults",
       "timestamps": [
-        15,
-        15
-      ]
-    },
-    {
-      "name": "defining cults versus religions",
-      "timestamps": [
-        15,
-        15
-      ]
-    },
-    {
-      "name": "the concept of blind faith",
-      "timestamps": [
-        15,
-        23
-      ]
-    },
-    {
-      "name": "the impact of shared beliefs",
-      "timestamps": [
-        23,
-        23
+        4561,
+        4724
       ]
     }
   ],
