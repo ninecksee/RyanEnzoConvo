@@ -8,7 +8,7 @@ window.APP_CONFIG = {
   // SHA-256 hex hash of the admin passphrase (just a UI lock, not real security —
   // see README). Generate one from the Admin page's "Set passphrase" panel and
   // paste the hash here, then commit it.
-  adminPassphraseHash: "",
+  adminPassphraseHash: "5b89ebce60426d6ce9b76e9baae730f158a8245525de769296caed35fb4d4bca",
 
   siteTitle: "Ryan & Enzo",
 
