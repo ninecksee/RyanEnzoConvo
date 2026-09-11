@@ -81,26 +81,72 @@ If these are conversations you want genuinely private, either:
 ## Using it
 
 - Go to `admin.html` on your deployed site, unlock with your passphrase,
-  paste in your OpenAI key and GitHub token (saved once per browser),
-  pick an audio file (under ~25MB — split longer recordings first),
-  optionally give it a title/date, and click **Transcribe & summarize**.
-- Review the generated title, summary, and topic index (everything is
-  editable — add/remove topics, adjust timestamps as `mm:ss`), then click
-  **Publish to GitHub**. It commits the audio file and JSON directly to
-  your repo. GitHub Pages takes a minute or so to rebuild before the new
-  conversation shows up on the live site.
+  and paste in your OpenAI key and GitHub token (saved once per browser).
+- **Drag and drop as many audio or video files as you want** onto the
+  dropzone (or click it to browse). Each one becomes a row in a queue with
+  its own status (needs info → queued → processing → ready to review →
+  published), and files keep processing one after another automatically —
+  a failure on one file doesn't stop the rest.
+- **Filenames**: name files `MM-DD-YYYY_Title.ext` or `MM-DD-YYYY-Title.ext`
+  (underscore or dash both work as the date/title separator; a title may
+  itself contain dashes) and the date and title are picked up automatically.
+  The date must be a real calendar date. Anything that doesn't match —
+  including an invalid date — drops into a "needs info" row where you fill
+  in the date and title by hand before it's queued for processing.
+- **Large files**: OpenAI's transcription API rejects anything over 25MB.
+  Files under that go straight through. Anything larger is automatically:
+  1. Loaded into `ffmpeg.wasm` (runs entirely in your browser, lazy-loaded
+     the first time it's needed).
+  2. Transcoded to a mono, 64kbps "working" MP3 — used only for
+     transcription, never stored or shown anywhere.
+  3. Split into ~20MB, non-overlapping, sequential chunks.
+  4. Transcribed chunk by chunk, in order, with automatic retry/backoff on
+     transient API errors.
+  5. Stitched back into a single transcript with correct, continuous
+     timestamps.
+  6. All chunk/working files are discarded immediately after — only your
+     original uploaded file is ever committed to the repo and shown on the
+     site, with one-click playback.
+- Once a file reaches "ready to review," click **Review & publish** to
+  edit the generated title, summary, and topic index (add/remove topics,
+  adjust timestamps as `mm:ss`), then **Publish to GitHub** — it commits
+  the original audio/video file and the generated JSON straight to your
+  repo. GitHub Pages takes a minute or so to rebuild before it's live.
 - Browse and search past conversations from `index.html`; click into one
   for the full transcript, summary, and a clickable topic index that seeks
   the audio player to that moment.
 
 ## Notes / limits
 
-- OpenAI's transcription API caps individual files at 25MB — split longer
-  recordings before uploading.
-- Audio files are committed straight into the repo (`audio/`), which is
-  simple but will grow the repo over time; keep an eye on total size if you
-  archive a lot of long conversations.
+- Audio/video files are committed straight into the repo (`audio/`), which
+  is simple but will grow the repo over time; keep an eye on total size if
+  you archive a lot of long conversations.
+- **GitHub itself caps an individual committed file at 100MB** (the Git
+  Data API used to publish rejects anything larger). Transcription now
+  handles audio of any *length* via chunking, but the original file being
+  stored/played back still needs to fit under that 100MB ceiling — for
+  audio-only recordings this is rarely an issue even at several hours long;
+  large video files are more likely to hit it, in which case you'd need to
+  host the video elsewhere and adapt this to link out rather than commit it.
+- Large-file chunking transcodes only a temporary, throwaway copy for
+  transcription — your original file's quality is untouched, since that's
+  the one actually committed and played back.
+- The first time a browser session needs to chunk a large file, it
+  downloads `ffmpeg.wasm`'s core (~30MB, cached by the browser after that).
+  It's loaded lazily — small files never trigger this at all.
 - This is a static site with no database — "editing" an already-published
   conversation means hand-editing its file under `data/conversations/` and
   pushing again (or re-running through Admin and manually removing the old
   entry).
+- No new environment variables or config are needed for chunking — it uses
+  the same OpenAI key you already enter in Admin, and ffmpeg.wasm loads
+  from a public CDN at runtime.
+
+## Running the tests
+
+The filename parser and chunk-planning/reassembly logic have a small test
+suite (Node's built-in test runner, no dependencies to install):
+
+```bash
+npm test
+```

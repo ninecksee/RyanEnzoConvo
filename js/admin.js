@@ -1,23 +1,25 @@
-// Orchestrates the Admin page: unlock -> settings -> transcribe/summarize -> review -> publish.
+// Orchestrates the Admin page: unlock -> settings -> drag/drop queue ->
+// (parse filename | ask for metadata) -> transcribe (chunked if needed) ->
+// summarize -> review -> publish.
 
-let WORKING = null; // { file, segments, duration, title, date, summary, topics }
+const SUPPORTED_EXTENSIONS = ["mp3", "m4a", "wav", "webm", "mp4", "mov", "aac", "ogg", "flac"];
 
-function log(elId, msg, cls) {
-  const el = document.getElementById(elId);
-  const line = document.createElement("div");
-  if (cls) line.className = cls;
-  line.textContent = msg;
-  el.appendChild(line);
-  el.scrollTop = el.scrollHeight;
-}
+let QUEUE = [];
+let PROCESSING = false;
+let REVIEWING_UID = null;
 
-function setProgress(pct) {
-  document.getElementById("progressFill").style.width = `${pct}%`;
+function uid() {
+  return `${Date.now().toString(36)}-${randomHex(3)}`;
 }
 
 function todayIso() {
-  const d = new Date();
-  return d.toISOString().slice(0, 10);
+  return new Date().toISOString().slice(0, 10);
+}
+
+function isSupportedMediaFile(file) {
+  if (file.type && (file.type.startsWith("audio/") || file.type.startsWith("video/"))) return true;
+  const ext = (file.name.split(".").pop() || "").toLowerCase();
+  return SUPPORTED_EXTENSIONS.includes(ext);
 }
 
 // ---------- Lock screen ----------
@@ -36,8 +38,7 @@ async function handleUnlock() {
 async function handleGenHash() {
   const val = document.getElementById("newPassphraseInput").value;
   if (!val) return;
-  const hash = await sha256Hex(val);
-  document.getElementById("hashOutput").value = hash;
+  document.getElementById("hashOutput").value = await sha256Hex(val);
 }
 
 function showAdminArea() {
@@ -47,7 +48,6 @@ function showAdminArea() {
   document.getElementById("branchLabel").textContent = APP_CONFIG.githubBranch;
   document.getElementById("openaiKeyInput").value = getOpenAIKey();
   document.getElementById("githubTokenInput").value = getGithubToken();
-  document.getElementById("dateInput").value = todayIso();
 }
 
 // ---------- Settings ----------
@@ -67,60 +67,236 @@ function handleClearKeys() {
   setTimeout(() => (document.getElementById("keysSavedMsg").textContent = ""), 2500);
 }
 
-// ---------- Transcribe & summarize ----------
+// ---------- Dropzone / queue intake ----------
 
-async function handleProcess() {
-  const fileInput = document.getElementById("audioFileInput");
-  const file = fileInput.files[0];
-  const statusLogId = "statusLog";
-  document.getElementById(statusLogId).innerHTML = "";
-  setProgress(0);
+function handleFiles(fileList) {
+  Array.from(fileList).forEach((file) => {
+    const item = {
+      uid: uid(),
+      file,
+      status: "needs-metadata",
+      date: null,
+      title: null,
+      error: null,
+      progressNote: "",
+      segments: null,
+      duration: null,
+      summary: "",
+      topics: [],
+      publishedId: null
+    };
 
-  if (!file) {
-    log(statusLogId, "Choose an audio file first.", "err");
+    if (file.size === 0) {
+      item.status = "failed";
+      item.error = "This file is empty.";
+    } else if (!isSupportedMediaFile(file)) {
+      item.status = "failed";
+      item.error = "Unsupported file type — expected an audio or video file.";
+    } else {
+      const parsed = parseFilename(file.name);
+      if (parsed) {
+        item.status = "queued";
+        item.date = parsed.date;
+        item.title = parsed.title;
+      } else {
+        item.status = "needs-metadata";
+        item.date = todayIso();
+        item.title = "";
+      }
+    }
+
+    QUEUE.push(item);
+  });
+  renderQueue();
+  maybeStartProcessing();
+}
+
+function handleConfirmMetadata(itemUid) {
+  const item = QUEUE.find((i) => i.uid === itemUid);
+  if (!item) return;
+  const row = document.querySelector(`.queue-item[data-uid="${itemUid}"]`);
+  const dateVal = row.querySelector(".meta-date").value;
+  const titleVal = row.querySelector(".meta-title").value.trim();
+
+  if (!dateVal) {
+    row.querySelector(".meta-error").textContent = "Pick a date.";
     return;
   }
-  const openaiKey = getOpenAIKey();
-  if (!openaiKey) {
-    log(statusLogId, "Save an OpenAI API key above first.", "err");
+  const [y, m, d] = dateVal.split("-").map(Number);
+  if (!isValidCalendarDate(m, d, y)) {
+    row.querySelector(".meta-error").textContent = "That's not a real calendar date.";
     return;
   }
-  if (file.size > 26 * 1024 * 1024) {
-    log(statusLogId, "File is larger than ~25MB — OpenAI's transcription API will reject it. Split it first.", "err");
+  if (!titleVal) {
+    row.querySelector(".meta-error").textContent = "Give it a title.";
     return;
   }
 
-  const titleHint = document.getElementById("titleHintInput").value.trim();
-  const date = document.getElementById("dateInput").value || todayIso();
+  item.date = dateVal;
+  item.title = sanitizeTitle(titleVal);
+  item.status = "queued";
+  renderQueue();
+  maybeStartProcessing();
+}
 
-  document.getElementById("processBtn").disabled = true;
+// ---------- Processing pipeline ----------
+
+async function maybeStartProcessing() {
+  if (PROCESSING) return;
+  const next = QUEUE.find((i) => i.status === "queued");
+  if (!next) return;
+  PROCESSING = true;
+  await runPipeline(next);
+  PROCESSING = false;
+  maybeStartProcessing();
+}
+
+async function runPipeline(item) {
+  const note = (m) => { item.progressNote = m; renderQueue(); };
   try {
-    setProgress(15);
-    const { segments, duration } = await transcribeAudio(
-      file, openaiKey, APP_CONFIG.openaiTranscribeModel,
-      (m) => log(statusLogId, m)
-    );
-    log(statusLogId, `Transcribed ${segments.length} segments, ${formatTime(duration)} total.`, "ok");
-    setProgress(60);
+    const openaiKey = getOpenAIKey();
+    if (!openaiKey) throw new Error("Save an OpenAI API key in Connection settings first.");
 
+    let segments, duration;
+    if (item.file.size > OPENAI_TRANSCRIBE_LIMIT_BYTES) {
+      item.status = "working";
+      note("Large file — will be split for transcription…");
+      ({ segments, duration } = await transcribeLargeFile(item.file, openaiKey, APP_CONFIG.openaiTranscribeModel, note));
+    } else {
+      item.status = "working";
+      ({ segments, duration } = await transcribeAudio(item.file, openaiKey, APP_CONFIG.openaiTranscribeModel, note));
+    }
+    item.segments = segments;
+    item.duration = duration;
+
+    note("Summarizing and extracting topics…");
     const { title, summary, topics } = await summarizeAndExtractTopics(
-      segments, openaiKey, APP_CONFIG.openaiSummaryModel, { title: titleHint },
-      (m) => log(statusLogId, m)
+      segments, openaiKey, APP_CONFIG.openaiSummaryModel, { title: item.title }, note
     );
-    log(statusLogId, `Got summary and ${topics.length} topics.`, "ok");
-    setProgress(100);
+    item.title = item.title || title;
+    item.summary = summary;
+    item.topics = topics;
 
-    WORKING = { file, segments, duration, title: titleHint || title, date, summary, topics };
-    populateReviewPanel();
+    item.status = "ready";
+    item.progressNote = "Ready to review.";
   } catch (e) {
-    log(statusLogId, e.message || String(e), "err");
-    setProgress(0);
-  } finally {
-    document.getElementById("processBtn").disabled = false;
+    item.status = "failed";
+    item.error = e.message || String(e);
   }
+  renderQueue();
+}
+
+function handleRetry(itemUid) {
+  const item = QUEUE.find((i) => i.uid === itemUid);
+  if (!item) return;
+  item.status = "queued";
+  item.error = null;
+  renderQueue();
+  maybeStartProcessing();
+}
+
+function handleRemoveItem(itemUid) {
+  QUEUE = QUEUE.filter((i) => i.uid !== itemUid);
+  renderQueue();
+}
+
+// ---------- Queue rendering ----------
+
+const STATUS_LABELS = {
+  "needs-metadata": "Needs info",
+  queued: "Queued",
+  working: "Processing…",
+  ready: "Ready to review",
+  publishing: "Publishing…",
+  done: "Done",
+  failed: "Failed"
+};
+
+function statusPillClass(status) {
+  if (status === "needs-metadata") return "st-needs-metadata";
+  if (status === "queued") return "st-queued";
+  if (status === "working" || status === "publishing") return "st-working";
+  if (status === "ready") return "st-ready";
+  if (status === "done") return "st-done";
+  if (status === "failed") return "st-failed";
+  return "";
+}
+
+function queueItemHtml(item) {
+  const pill = `<span class="status-pill ${statusPillClass(item.status)}">${STATUS_LABELS[item.status] || item.status}</span>`;
+  const sizeMb = (item.file.size / (1024 * 1024)).toFixed(1);
+  const meta = item.date && item.title ? `${escapeHtml(item.title)} &middot; ${escapeHtml(item.date)}` : "";
+
+  let body = "";
+  if (item.status === "needs-metadata") {
+    body = `
+      <div class="metadata-form">
+        <div>
+          <label>Date</label>
+          <input type="date" class="meta-date" value="${escapeHtml(item.date || todayIso())}" />
+        </div>
+        <div>
+          <label>Title</label>
+          <input type="text" class="meta-title" value="${escapeHtml(item.title || "")}" placeholder="e.g. Sunday catch-up" />
+        </div>
+        <button type="button" class="confirm-meta">Confirm</button>
+      </div>
+      <div class="error-text meta-error"></div>
+    `;
+  } else if (item.status === "failed") {
+    body = `<div class="error-text">${escapeHtml(item.error || "Something went wrong.")}</div>
+      <div class="row-actions">
+        <button type="button" class="retry-btn secondary">Retry</button>
+        <button type="button" class="remove-btn secondary">Remove</button>
+      </div>`;
+  } else if (item.status === "ready") {
+    body = `<div class="progress-note">${escapeHtml(item.progressNote)}</div>
+      <div class="row-actions"><button type="button" class="review-btn">Review &amp; publish</button></div>`;
+  } else if (item.status === "done") {
+    body = `<div class="row-actions">
+        <a href="conversation.html?id=${encodeURIComponent(item.publishedId)}" target="_blank">View conversation &rarr;</a>
+      </div>`;
+  } else {
+    body = `<div class="progress-note">${escapeHtml(item.progressNote || "")}</div>`;
+  }
+
+  return `
+    <div class="queue-item" data-uid="${item.uid}">
+      <div class="queue-item-top">
+        <div>
+          <div class="fname">${escapeHtml(item.file.name)} <span class="hint">(${sizeMb}MB)</span></div>
+          ${meta ? `<div class="hint">${meta}</div>` : ""}
+        </div>
+        ${pill}
+      </div>
+      ${body}
+    </div>
+  `;
+}
+
+function renderQueue() {
+  const el = document.getElementById("queueList");
+  el.innerHTML = QUEUE.slice().reverse().map(queueItemHtml).join("");
+
+  el.querySelectorAll(".confirm-meta").forEach((btn) => {
+    btn.addEventListener("click", (e) => handleConfirmMetadata(e.target.closest(".queue-item").dataset.uid));
+  });
+  el.querySelectorAll(".retry-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => handleRetry(e.target.closest(".queue-item").dataset.uid));
+  });
+  el.querySelectorAll(".remove-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => handleRemoveItem(e.target.closest(".queue-item").dataset.uid));
+  });
+  el.querySelectorAll(".review-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => openReviewPanel(e.target.closest(".queue-item").dataset.uid));
+  });
 }
 
 // ---------- Review panel ----------
+
+function currentReviewItem() {
+  return QUEUE.find((i) => i.uid === REVIEWING_UID) || null;
+}
 
 function topicRowHtml(topic, idx) {
   const tsStr = (topic.timestamps || []).map(formatTime).join(", ");
@@ -134,12 +310,13 @@ function topicRowHtml(topic, idx) {
 }
 
 function renderTopicsEditor() {
+  const item = currentReviewItem();
   const el = document.getElementById("topicsEditor");
-  el.innerHTML = WORKING.topics.map(topicRowHtml).join("");
+  el.innerHTML = item.topics.map(topicRowHtml).join("");
   el.querySelectorAll(".remove").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       const idx = Number(e.target.closest(".topic-edit-row").dataset.idx);
-      WORKING.topics.splice(idx, 1);
+      item.topics.splice(idx, 1);
       renderTopicsEditor();
     });
   });
@@ -166,22 +343,36 @@ function collectTopicsFromEditor() {
   return topics;
 }
 
-function populateReviewPanel() {
-  document.getElementById("revTitle").value = WORKING.title;
-  document.getElementById("revDate").value = WORKING.date;
-  document.getElementById("revSummary").value = WORKING.summary;
-  document.getElementById("revTranscript").value = buildTimestampedTranscript(WORKING.segments);
+function openReviewPanel(itemUid) {
+  REVIEWING_UID = itemUid;
+  const item = currentReviewItem();
+  document.getElementById("revTitle").value = item.title;
+  document.getElementById("revDate").value = item.date;
+  document.getElementById("revSummary").value = item.summary;
+  document.getElementById("revTranscript").value = buildTimestampedTranscript(item.segments);
+  document.getElementById("publishLog").innerHTML = "";
   renderTopicsEditor();
   document.getElementById("reviewPanel").style.display = "block";
   document.getElementById("reviewPanel").scrollIntoView({ behavior: "smooth" });
 }
 
 function handleAddTopic() {
-  WORKING.topics.push({ name: "New topic", timestamps: [] });
+  const item = currentReviewItem();
+  if (!item) return;
+  item.topics.push({ name: "New topic", timestamps: [] });
   renderTopicsEditor();
 }
 
 // ---------- Publish ----------
+
+function log(elId, msg, cls) {
+  const el = document.getElementById(elId);
+  const line = document.createElement("div");
+  if (cls) line.className = cls;
+  line.textContent = msg;
+  el.appendChild(line);
+  el.scrollTop = el.scrollHeight;
+}
 
 function fileExtension(name) {
   const m = /\.([a-zA-Z0-9]+)$/.exec(name || "");
@@ -189,11 +380,12 @@ function fileExtension(name) {
 }
 
 async function readFileAsBase64(file) {
-  const buf = await file.arrayBuffer();
-  return arrayBufferToBase64(buf);
+  return arrayBufferToBase64(await file.arrayBuffer());
 }
 
 async function handlePublish() {
+  const item = currentReviewItem();
+  if (!item) return;
   const logId = "publishLog";
   document.getElementById(logId).innerHTML = "";
 
@@ -210,21 +402,23 @@ async function handlePublish() {
   const topics = collectTopicsFromEditor();
 
   const id = `${date}-${slugify(title)}-${randomHex(3)}`;
-  const ext = fileExtension(WORKING.file.name);
+  const ext = fileExtension(item.file.name);
   const audioPath = `audio/${id}.${ext}`;
 
   document.getElementById("publishBtn").disabled = true;
+  item.status = "publishing";
+  renderQueue();
   try {
-    log(logId, "Reading audio file…");
-    const audioBase64 = await readFileAsBase64(WORKING.file);
+    log(logId, "Reading original file…");
+    const audioBase64 = await readFileAsBase64(item.file);
 
     const detail = {
       id, title, date,
-      duration: WORKING.duration,
+      duration: item.duration,
       audio: audioPath,
       summary,
       topics,
-      segments: WORKING.segments
+      segments: item.segments
     };
 
     const gh = new GitHubClient({
@@ -242,7 +436,7 @@ async function handlePublish() {
     }
     indexArr.push({
       id, title, date,
-      duration: WORKING.duration,
+      duration: item.duration,
       summary,
       topics: topics.map((t) => t.name),
       audio: audioPath
@@ -258,18 +452,42 @@ async function handlePublish() {
     log(logId, `Published. Commit ${sha.slice(0, 7)}.`, "ok");
     log(logId, "GitHub Pages may take a minute to rebuild before it shows up live.", "ok");
 
-    const link = document.createElement("a");
-    link.href = `conversation.html?id=${encodeURIComponent(id)}`;
-    link.textContent = "View this conversation";
-    link.target = "_blank";
-    const wrap = document.createElement("div");
-    wrap.appendChild(link);
-    document.getElementById(logId).appendChild(wrap);
+    item.status = "done";
+    item.publishedId = id;
+    document.getElementById("reviewPanel").style.display = "none";
+    REVIEWING_UID = null;
+    renderQueue();
   } catch (e) {
     log(logId, e.message || String(e), "err");
+    item.status = "ready";
+    renderQueue();
   } finally {
     document.getElementById("publishBtn").disabled = false;
   }
+}
+
+// ---------- Dropzone wiring ----------
+
+function wireDropzone() {
+  const zone = document.getElementById("dropzone");
+  const input = document.getElementById("fileInput");
+
+  zone.addEventListener("click", () => input.click());
+  input.addEventListener("change", () => {
+    if (input.files.length) handleFiles(input.files);
+    input.value = "";
+  });
+
+  ["dragenter", "dragover"].forEach((evt) => {
+    zone.addEventListener(evt, (e) => { e.preventDefault(); zone.classList.add("dragover"); });
+  });
+  ["dragleave", "drop"].forEach((evt) => {
+    zone.addEventListener(evt, (e) => { e.preventDefault(); zone.classList.remove("dragover"); });
+  });
+  zone.addEventListener("drop", (e) => {
+    const files = e.dataTransfer && e.dataTransfer.files;
+    if (files && files.length) handleFiles(files);
+  });
 }
 
 // ---------- Wire up ----------
@@ -279,9 +497,9 @@ document.getElementById("passphraseInput").addEventListener("keydown", (e) => { 
 document.getElementById("genHashBtn").addEventListener("click", handleGenHash);
 document.getElementById("saveKeysBtn").addEventListener("click", handleSaveKeys);
 document.getElementById("clearKeysBtn").addEventListener("click", handleClearKeys);
-document.getElementById("processBtn").addEventListener("click", handleProcess);
 document.getElementById("addTopicBtn").addEventListener("click", handleAddTopic);
 document.getElementById("publishBtn").addEventListener("click", handlePublish);
+wireDropzone();
 
 if (window.APP_CONFIG && APP_CONFIG.siteTitle) {
   document.getElementById("siteTitle").textContent = APP_CONFIG.siteTitle;

@@ -1,0 +1,9 @@
+{
+  "name": "ryan-enzo-convo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static conversation archive site. No build step — this is only used to run the test suite.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
