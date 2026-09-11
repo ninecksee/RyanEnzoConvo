@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { computeChunkPlan, mergeChunkTranscripts, CHUNK_TARGET_BYTES } = require("../js/chunker.js");
+const { computeChunkPlan, mergeChunkTranscripts, CHUNK_TARGET_BYTES, WAV_BYTES_PER_SEC } = require("../js/chunker.js");
 
 test("computeChunkPlan covers the whole duration with no gaps or overlaps", () => {
   const plan = computeChunkPlan(5400); // 90 minutes
@@ -21,11 +21,10 @@ test("computeChunkPlan returns a single chunk for short files", () => {
   assert.equal(plan[0].duration, 120);
 });
 
-test("computeChunkPlan keeps each chunk's estimated size under the target", () => {
+test("computeChunkPlan keeps each chunk's estimated WAV size under the target", () => {
   const plan = computeChunkPlan(10000);
-  const bytesPerSec = CHUNK_TARGET_BYTES / Math.floor(CHUNK_TARGET_BYTES / (64000 / 8));
   for (const c of plan) {
-    assert.ok(c.duration * bytesPerSec <= CHUNK_TARGET_BYTES + 1);
+    assert.ok(c.duration * WAV_BYTES_PER_SEC <= CHUNK_TARGET_BYTES + 1);
   }
 });
 

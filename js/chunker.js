@@ -1,62 +1,91 @@
-// Handles large-file transcription in the browser:
-//   1. Lazily loads ffmpeg.wasm (only when a file actually needs chunking).
-//   2. Transcodes the file's audio to a fixed-bitrate mono mp3 "working
-//      master" (transcription-only — never stored or shown to the user).
-//   3. Splits that master into pieces under OpenAI's 25MB request limit.
+// Handles large-file transcription using only native browser APIs — no
+// external CDN/wasm dependency, nothing to download or hang on:
+//   1. Decodes the file's audio via the Web Audio API.
+//   2. Resamples it to mono 16kHz (the format Whisper is natively trained
+//      on) using an OfflineAudioContext.
+//   3. Slices the resulting PCM into pieces under OpenAI's 25MB request
+//      limit and encodes each as a small WAV file.
 //   4. Transcribes each piece (with retry/backoff), sequentially, so
 //      ordering is deterministic.
 //   5. Stitches the per-chunk segments back into one ordered transcript.
-//   6. Deletes every temporary chunk/master file, success or failure —
-//      only the caller's original File is ever persisted (that happens
-//      later, in admin.js's publish step).
+//
+// Everything lives in memory for the duration of processing one file —
+// nothing is ever written to disk. Only the caller's original File is
+// persisted later, by admin.js's publish step.
 //
 // transcribeLargeFile() returns the same shape as transcribeAudio() in
 // openai.js: { segments, duration }.
 
 const OPENAI_TRANSCRIBE_LIMIT_BYTES = 25 * 1024 * 1024;
+const TARGET_SAMPLE_RATE = 16000; // Whisper's native input rate
+const BYTES_PER_SAMPLE = 2; // 16-bit PCM
+const WAV_BYTES_PER_SEC = TARGET_SAMPLE_RATE * BYTES_PER_SAMPLE;
 const CHUNK_TARGET_BYTES = 20 * 1024 * 1024; // safety margin under the 25MB API limit
-const WORKING_AUDIO_BITRATE_KBPS = 64; // mono, voice-quality — plenty for STT, keeps size predictable
-const WORKING_AUDIO_BYTES_PER_SEC = (WORKING_AUDIO_BITRATE_KBPS * 1000) / 8;
-const FFMPEG_CORE_BASE_URL = "https://unpkg.com/@ffmpeg/core@0.12.6/dist/umd";
 
-let ffmpegSingleton = null;
+async function decodeToMono16k(file, onProgress) {
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  if (!AudioCtx) {
+    throw new Error("This browser doesn't support the Web Audio API needed to process large files.");
+  }
 
-async function loadFFmpeg(onProgress) {
-  if (ffmpegSingleton) return ffmpegSingleton;
-  if (onProgress) onProgress("Loading audio splitter (first time only, ~30MB, cached after)…");
-  const { FFmpeg } = FFmpegWASM;
-  const { toBlobURL } = FFmpegUtil;
-  const ffmpeg = new FFmpeg();
-  await ffmpeg.load({
-    coreURL: await toBlobURL(`${FFMPEG_CORE_BASE_URL}/ffmpeg-core.js`, "text/javascript"),
-    wasmURL: await toBlobURL(`${FFMPEG_CORE_BASE_URL}/ffmpeg-core.wasm`, "application/wasm")
-  });
-  ffmpegSingleton = ffmpeg;
-  return ffmpeg;
+  if (onProgress) onProgress("Decoding audio…");
+  const arrayBuffer = await file.arrayBuffer();
+  const probeCtx = new AudioCtx();
+  let decoded;
+  try {
+    decoded = await probeCtx.decodeAudioData(arrayBuffer.slice(0));
+  } catch (e) {
+    throw new Error("Couldn't decode this file's audio. Try converting it to MP3 or WAV first.");
+  } finally {
+    probeCtx.close();
+  }
+
+  if (onProgress) onProgress("Resampling for transcription…");
+  const frameCount = Math.max(1, Math.ceil(decoded.duration * TARGET_SAMPLE_RATE));
+  const offlineCtx = new OfflineAudioContext(1, frameCount, TARGET_SAMPLE_RATE);
+  const src = offlineCtx.createBufferSource();
+  src.buffer = decoded;
+  src.connect(offlineCtx.destination);
+  src.start(0);
+  return offlineCtx.startRendering(); // AudioBuffer: 1 channel, TARGET_SAMPLE_RATE
 }
 
-function getMediaDuration(file) {
-  return new Promise((resolve, reject) => {
-    const el = document.createElement(file.type.startsWith("video") ? "video" : "audio");
-    el.preload = "metadata";
-    const url = URL.createObjectURL(file);
-    el.src = url;
-    el.onloadedmetadata = () => {
-      const d = el.duration;
-      URL.revokeObjectURL(url);
-      resolve(d);
-    };
-    el.onerror = () => {
-      URL.revokeObjectURL(url);
-      reject(new Error("Could not read media duration — the file may be corrupt or an unsupported format."));
-    };
-  });
+function encodeWav(float32Samples, sampleRate) {
+  const numSamples = float32Samples.length;
+  const buffer = new ArrayBuffer(44 + numSamples * 2);
+  const view = new DataView(buffer);
+
+  const writeString = (offset, str) => {
+    for (let i = 0; i < str.length; i++) view.setUint8(offset + i, str.charCodeAt(i));
+  };
+
+  writeString(0, "RIFF");
+  view.setUint32(4, 36 + numSamples * 2, true);
+  writeString(8, "WAVE");
+  writeString(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true); // PCM
+  view.setUint16(22, 1, true); // mono
+  view.setUint32(24, sampleRate, true);
+  view.setUint32(28, sampleRate * BYTES_PER_SAMPLE, true);
+  view.setUint16(32, BYTES_PER_SAMPLE, true);
+  view.setUint16(34, 16, true); // bits per sample
+  writeString(36, "data");
+  view.setUint32(40, numSamples * 2, true);
+
+  let offset = 44;
+  for (let i = 0; i < numSamples; i++) {
+    const s = Math.max(-1, Math.min(1, float32Samples[i]));
+    view.setInt16(offset, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+    offset += 2;
+  }
+  return new Blob([buffer], { type: "audio/wav" });
 }
 
 // Pure + testable: given a total duration, decide chunk boundaries so each
-// chunk's working-audio export stays comfortably under the API limit.
+// chunk's WAV export stays comfortably under the API limit.
 function computeChunkPlan(totalDurationSeconds) {
-  const chunkDurationSeconds = Math.max(60, Math.floor(CHUNK_TARGET_BYTES / WORKING_AUDIO_BYTES_PER_SEC));
+  const chunkDurationSeconds = Math.max(30, Math.floor(CHUNK_TARGET_BYTES / WAV_BYTES_PER_SEC));
   const chunkCount = Math.max(1, Math.ceil(totalDurationSeconds / chunkDurationSeconds));
   const chunks = [];
   for (let i = 0; i < chunkCount; i++) {
@@ -97,55 +126,33 @@ async function withRetry(fn, { attempts = 3, baseDelayMs = 1500 } = {}, onProgre
   throw lastErr;
 }
 
-async function fileToUint8Array(file) {
-  const buf = await file.arrayBuffer();
-  return new Uint8Array(buf);
-}
-
 async function transcribeLargeFile(file, apiKey, model, onProgress) {
-  const duration = await getMediaDuration(file);
-  const plan = computeChunkPlan(duration);
-  const ffmpeg = await loadFFmpeg(onProgress);
+  const rendered = await decodeToMono16k(file, onProgress);
+  const samples = rendered.getChannelData(0);
+  const sampleRate = rendered.sampleRate;
+  const plan = computeChunkPlan(rendered.duration);
 
-  const inputName = `input.${(file.name.split(".").pop() || "dat").toLowerCase()}`;
-  const masterName = "master.mp3";
+  const chunkResults = [];
+  for (const c of plan) {
+    const startSample = Math.round(c.start * sampleRate);
+    const endSample = Math.min(samples.length, Math.round((c.start + c.duration) * sampleRate));
+    const slice = samples.subarray(startSample, endSample);
 
-  try {
-    if (onProgress) onProgress("Extracting audio track for transcription…");
-    await ffmpeg.writeFile(inputName, await fileToUint8Array(file));
-    await ffmpeg.exec(["-i", inputName, "-vn", "-ac", "1", "-b:a", `${WORKING_AUDIO_BITRATE_KBPS}k`, masterName]);
+    if (onProgress) onProgress(`Transcribing part ${c.index + 1} of ${plan.length}…`);
+    const wavBlob = encodeWav(slice, sampleRate);
+    const chunkFile = new File([wavBlob], `chunk_${c.index}.wav`, { type: "audio/wav" });
 
-    const chunkResults = [];
-    for (const c of plan) {
-      const chunkName = `chunk_${c.index}.mp3`;
-      if (onProgress) onProgress(`Splitting part ${c.index + 1} of ${plan.length}…`);
-      await ffmpeg.exec(["-ss", String(c.start), "-t", String(c.duration), "-i", masterName, "-c", "copy", chunkName]);
-
-      const data = await ffmpeg.readFile(chunkName);
-      const chunkBlob = new Blob([data.buffer], { type: "audio/mpeg" });
-      const chunkFile = new File([chunkBlob], chunkName, { type: "audio/mpeg" });
-
-      if (onProgress) onProgress(`Transcribing part ${c.index + 1} of ${plan.length}…`);
-      const result = await withRetry(
-        () => transcribeAudio(chunkFile, apiKey, model, () => {}),
-        { attempts: 3 },
-        onProgress
-      );
-      chunkResults.push({ index: c.index, chunkStart: c.start, segments: result.segments });
-
-      await ffmpeg.deleteFile(chunkName);
-    }
-
-    return { segments: mergeChunkTranscripts(chunkResults), duration };
-  } finally {
-    // Clean up temp artifacts regardless of success or failure. Nothing
-    // here is ever the file that gets published — only the caller's
-    // original File object is persisted, later, by admin.js.
-    try { await ffmpeg.deleteFile(inputName); } catch {}
-    try { await ffmpeg.deleteFile(masterName); } catch {}
+    const result = await withRetry(
+      () => transcribeAudio(chunkFile, apiKey, model, () => {}),
+      { attempts: 3 },
+      onProgress
+    );
+    chunkResults.push({ index: c.index, chunkStart: c.start, segments: result.segments });
   }
+
+  return { segments: mergeChunkTranscripts(chunkResults), duration: rendered.duration };
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { computeChunkPlan, mergeChunkTranscripts, OPENAI_TRANSCRIBE_LIMIT_BYTES, CHUNK_TARGET_BYTES };
+  module.exports = { computeChunkPlan, mergeChunkTranscripts, OPENAI_TRANSCRIBE_LIMIT_BYTES, CHUNK_TARGET_BYTES, WAV_BYTES_PER_SEC };
 }

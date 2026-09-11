@@ -95,18 +95,20 @@ If these are conversations you want genuinely private, either:
   in the date and title by hand before it's queued for processing.
 - **Large files**: OpenAI's transcription API rejects anything over 25MB.
   Files under that go straight through. Anything larger is automatically:
-  1. Loaded into `ffmpeg.wasm` (runs entirely in your browser, lazy-loaded
-     the first time it's needed).
-  2. Transcoded to a mono, 64kbps "working" MP3 — used only for
-     transcription, never stored or shown anywhere.
-  3. Split into ~20MB, non-overlapping, sequential chunks.
+  1. Decoded with the browser's built-in Web Audio API (no download, no
+     external library — just `AudioContext`).
+  2. Resampled to mono 16kHz — the format Whisper is natively trained on —
+     via an `OfflineAudioContext`. Used only for transcription, never
+     stored or shown anywhere.
+  3. Sliced into ~20MB, non-overlapping, sequential WAV chunks, entirely
+     in memory.
   4. Transcribed chunk by chunk, in order, with automatic retry/backoff on
      transient API errors.
   5. Stitched back into a single transcript with correct, continuous
      timestamps.
-  6. All chunk/working files are discarded immediately after — only your
-     original uploaded file is ever committed to the repo and shown on the
-     site, with one-click playback.
+  6. Nothing from steps 1–5 is ever written to disk or committed — only
+     your original uploaded file is ever committed to the repo and shown
+     on the site, with one-click playback.
 - Once a file reaches "ready to review," click **Review & publish** to
   edit the generated title, summary, and topic index (add/remove topics,
   adjust timestamps as `mm:ss`), then **Publish to GitHub** — it commits
@@ -128,19 +130,22 @@ If these are conversations you want genuinely private, either:
   audio-only recordings this is rarely an issue even at several hours long;
   large video files are more likely to hit it, in which case you'd need to
   host the video elsewhere and adapt this to link out rather than commit it.
-- Large-file chunking transcodes only a temporary, throwaway copy for
-  transcription — your original file's quality is untouched, since that's
-  the one actually committed and played back.
-- The first time a browser session needs to chunk a large file, it
-  downloads `ffmpeg.wasm`'s core (~30MB, cached by the browser after that).
-  It's loaded lazily — small files never trigger this at all.
+- Large-file chunking decodes and resamples only a temporary, in-memory
+  copy for transcription — your original file's quality is untouched,
+  since that's the one actually committed and played back.
+- Decoding a very long recording (multiple hours) can use a fair amount of
+  browser memory, especially on mobile — if a huge file seems to hang or
+  crash the tab, try a desktop browser, or split the file first.
+- Video containers (`.mp4`/`.mov`) generally decode fine for their audio
+  track, but this depends on the browser's media support — if decoding
+  fails, convert the file to audio-only first (e.g. MP3 or WAV).
 - This is a static site with no database — "editing" an already-published
   conversation means hand-editing its file under `data/conversations/` and
   pushing again (or re-running through Admin and manually removing the old
   entry).
-- No new environment variables or config are needed for chunking — it uses
-  the same OpenAI key you already enter in Admin, and ffmpeg.wasm loads
-  from a public CDN at runtime.
+- No new environment variables, config, or external services are needed
+  for chunking — it's plain browser APIs plus the same OpenAI key you
+  already enter in Admin.
 
 ## Running the tests
 
