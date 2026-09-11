@@ -22,7 +22,25 @@ function isSupportedMediaFile(file) {
   return SUPPORTED_EXTENSIONS.includes(ext);
 }
 
-// ---------- Lock screen ----------
+// ---------- Lock screen / setup screen ----------
+
+function hasPassphraseConfigured() {
+  return !!(window.APP_CONFIG && APP_CONFIG.adminPassphraseHash);
+}
+
+function determineInitialView() {
+  document.getElementById("lockScreen").style.display = "none";
+  document.getElementById("setupScreen").style.display = "none";
+  document.getElementById("adminArea").style.display = "none";
+
+  if (!hasPassphraseConfigured()) {
+    document.getElementById("setupScreen").style.display = "block";
+  } else if (isUnlocked()) {
+    showAdminArea();
+  } else {
+    document.getElementById("lockScreen").style.display = "block";
+  }
+}
 
 async function handleUnlock() {
   const val = document.getElementById("passphraseInput").value;
@@ -41,8 +59,57 @@ async function handleGenHash() {
   document.getElementById("hashOutput").value = await sha256Hex(val);
 }
 
+async function handleSetupSubmit() {
+  const logId = "setupLog";
+  document.getElementById(logId).innerHTML = "";
+  const token = document.getElementById("setupGithubToken").value.trim();
+  const passphrase = document.getElementById("setupPassphrase").value;
+
+  if (!token) { log(logId, "Paste a GitHub token first.", "err"); return; }
+  if (!passphrase || passphrase.length < 4) { log(logId, "Choose a passphrase (at least 4 characters).", "err"); return; }
+  if (!APP_CONFIG.githubOwner || APP_CONFIG.githubOwner === "YOUR_GITHUB_USERNAME") {
+    log(logId, "Set githubOwner/githubRepo in js/config.js first.", "err");
+    return;
+  }
+
+  document.getElementById("setupSubmitBtn").disabled = true;
+  try {
+    log(logId, "Hashing passphrase…");
+    const hash = await sha256Hex(passphrase);
+
+    const gh = new GitHubClient({ token, owner: APP_CONFIG.githubOwner, repo: APP_CONFIG.githubRepo, branch: APP_CONFIG.githubBranch });
+    log(logId, "Fetching current js/config.js…");
+    const existing = await gh.getFile("js/config.js");
+    if (!existing) throw new Error("Could not find js/config.js in the repo.");
+    const updated = existing.content.replace(/adminPassphraseHash:\s*"[^"]*"/, `adminPassphraseHash: "${hash}"`);
+    if (updated === existing.content) {
+      throw new Error("Could not find adminPassphraseHash in js/config.js — was it renamed or edited?");
+    }
+
+    log(logId, "Committing to GitHub…");
+    await gh.commitFiles(
+      [{ path: "js/config.js", base64: utf8ToBase64(updated) }],
+      "Set admin passphrase",
+      (m) => log(logId, m)
+    );
+    log(logId, "Saved. Unlocking this browser now…", "ok");
+
+    // Reflect immediately in this session without waiting for GitHub Pages
+    // to redeploy — other devices/browsers will pick it up once it does.
+    APP_CONFIG.adminPassphraseHash = hash;
+    setGithubToken(token);
+    setUnlocked();
+    setTimeout(showAdminArea, 500);
+  } catch (e) {
+    log(logId, e.message || String(e), "err");
+  } finally {
+    document.getElementById("setupSubmitBtn").disabled = false;
+  }
+}
+
 function showAdminArea() {
   document.getElementById("lockScreen").style.display = "none";
+  document.getElementById("setupScreen").style.display = "none";
   document.getElementById("adminArea").style.display = "block";
   document.getElementById("repoLabel").textContent = `${APP_CONFIG.githubOwner}/${APP_CONFIG.githubRepo}`;
   document.getElementById("branchLabel").textContent = APP_CONFIG.githubBranch;
@@ -495,6 +562,7 @@ function wireDropzone() {
 document.getElementById("unlockBtn").addEventListener("click", handleUnlock);
 document.getElementById("passphraseInput").addEventListener("keydown", (e) => { if (e.key === "Enter") handleUnlock(); });
 document.getElementById("genHashBtn").addEventListener("click", handleGenHash);
+document.getElementById("setupSubmitBtn").addEventListener("click", handleSetupSubmit);
 document.getElementById("saveKeysBtn").addEventListener("click", handleSaveKeys);
 document.getElementById("clearKeysBtn").addEventListener("click", handleClearKeys);
 document.getElementById("addTopicBtn").addEventListener("click", handleAddTopic);
@@ -504,4 +572,4 @@ wireDropzone();
 if (window.APP_CONFIG && APP_CONFIG.siteTitle) {
   document.getElementById("siteTitle").textContent = APP_CONFIG.siteTitle;
 }
-if (isUnlocked()) showAdminArea();
+determineInitialView();

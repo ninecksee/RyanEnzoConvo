@@ -28,22 +28,41 @@
     local storage — they are never written into the repo. See the README for details.
   </div>
 
-  <!-- LOCK SCREEN -->
-  <section id="lockScreen" class="card">
+  <!-- LOCK SCREEN: shown when a passphrase IS configured but not yet unlocked this session -->
+  <section id="lockScreen" class="card" style="display:none;">
     <h2>Enter passphrase</h2>
     <p class="hint">Light UI lock only — see the banner above for what actually protects this repo.</p>
     <label for="passphraseInput">Passphrase</label>
     <input type="password" id="passphraseInput" placeholder="Passphrase" />
     <button id="unlockBtn">Unlock</button>
     <p id="lockError" class="hint" style="color:var(--danger)"></p>
+  </section>
+
+  <!-- SETUP SCREEN: shown when NO passphrase is configured yet. The admin
+       area stays hidden until this is completed — nobody gets a working
+       upload/publish UI without doing this first. -->
+  <section id="setupScreen" class="card" style="display:none;">
+    <h2>Set up admin access</h2>
+    <p class="hint">
+      No passphrase is configured yet, so this page hasn't unlocked anything below.
+      Set one now — it'll be committed straight to <code>js/config.js</code> so it applies
+      on every device from then on.
+    </p>
+    <label for="setupGithubToken">GitHub personal access token (repo write access)</label>
+    <input type="password" id="setupGithubToken" placeholder="ghp_…" />
+    <p class="hint">Used once now to save the passphrase, and reused below once you're in.</p>
+    <label for="setupPassphrase">Choose a passphrase</label>
+    <input type="password" id="setupPassphrase" placeholder="Choose a passphrase" />
+    <button id="setupSubmitBtn">Set passphrase &amp; unlock</button>
+    <div id="setupLog" class="status-log"></div>
 
     <details style="margin-top:20px;">
-      <summary style="cursor:pointer; color:var(--text-dim); font-size:0.85rem;">First time setup: generate a passphrase hash</summary>
+      <summary style="cursor:pointer; color:var(--text-dim); font-size:0.85rem;">I'd rather not paste a token here — just give me a hash to paste manually</summary>
       <div style="margin-top:12px;">
         <label for="newPassphraseInput">Choose a passphrase</label>
         <input type="text" id="newPassphraseInput" placeholder="Choose a passphrase" />
         <button id="genHashBtn" class="secondary">Generate hash</button>
-        <p class="hint">Paste the resulting hash into <code>js/config.js</code> as <code>adminPassphraseHash</code>, commit, and redeploy.</p>
+        <p class="hint">Paste the resulting hash into <code>js/config.js</code> as <code>adminPassphraseHash</code>, commit, and push — then reload this page.</p>
         <textarea id="hashOutput" readonly placeholder="Hash will appear here…"></textarea>
       </div>
     </details>
