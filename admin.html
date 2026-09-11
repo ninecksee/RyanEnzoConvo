@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand">
+      <h1 id="siteTitle">Ryan &amp; Enzo</h1>
+      <span class="tag">admin</span>
+    </div>
+    <nav class="top-nav">
+      <a href="index.html">Browse</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="banner">
+    This page runs entirely in your browser and talks directly to OpenAI and GitHub's APIs.
+    Nothing is stored on a server. Your API key and GitHub token stay in this browser's
+    local storage — they are never written into the repo. See the README for details.
+  </div>
+
+  <!-- LOCK SCREEN -->
+  <section id="lockScreen" class="card">
+    <h2>Enter passphrase</h2>
+    <p class="hint">Light UI lock only — see the banner above for what actually protects this repo.</p>
+    <label for="passphraseInput">Passphrase</label>
+    <input type="password" id="passphraseInput" placeholder="Passphrase" />
+    <button id="unlockBtn">Unlock</button>
+    <p id="lockError" class="hint" style="color:var(--danger)"></p>
+
+    <details style="margin-top:20px;">
+      <summary style="cursor:pointer; color:var(--text-dim); font-size:0.85rem;">First time setup: generate a passphrase hash</summary>
+      <div style="margin-top:12px;">
+        <label for="newPassphraseInput">Choose a passphrase</label>
+        <input type="text" id="newPassphraseInput" placeholder="Choose a passphrase" />
+        <button id="genHashBtn" class="secondary">Generate hash</button>
+        <p class="hint">Paste the resulting hash into <code>js/config.js</code> as <code>adminPassphraseHash</code>, commit, and redeploy.</p>
+        <textarea id="hashOutput" readonly placeholder="Hash will appear here…"></textarea>
+      </div>
+    </details>
+  </section>
+
+  <!-- MAIN ADMIN AREA -->
+  <div id="adminArea" style="display:none;">
+
+    <section class="card">
+      <h2>Connection settings</h2>
+      <p class="hint">
+        Repo: <strong id="repoLabel"></strong> &middot; branch <strong id="branchLabel"></strong>.
+        Edit <code>js/config.js</code> to change this.
+      </p>
+      <label for="openaiKeyInput">OpenAI API key</label>
+      <input type="password" id="openaiKeyInput" placeholder="sk-…" />
+      <label for="githubTokenInput">GitHub personal access token (repo write access)</label>
+      <input type="password" id="githubTokenInput" placeholder="ghp_…" />
+      <button id="saveKeysBtn">Save keys in this browser</button>
+      <button id="clearKeysBtn" class="secondary">Clear saved keys</button>
+      <p id="keysSavedMsg" class="hint"></p>
+    </section>
+
+    <section class="card">
+      <h2>1. Add a conversation</h2>
+      <label for="audioFileInput">Audio file</label>
+      <input type="file" id="audioFileInput" accept="audio/*,.m4a,.mp3,.wav,.webm,.mp4" />
+      <p class="hint">Keep it under ~25MB (OpenAI's transcription limit). Longer recordings: split first.</p>
+
+      <label for="titleHintInput">Title (optional — GPT will suggest one if left blank)</label>
+      <input type="text" id="titleHintInput" placeholder="e.g. Sunday catch-up" />
+
+      <label for="dateInput">Conversation date</label>
+      <input type="date" id="dateInput" />
+
+      <button id="processBtn">Transcribe &amp; summarize</button>
+      <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+      <div id="statusLog" class="status-log"></div>
+    </section>
+
+    <!-- REVIEW / EDIT -->
+    <section class="card" id="reviewPanel" style="display:none;">
+      <h2>2. Review before publishing</h2>
+      <label for="revTitle">Title</label>
+      <input type="text" id="revTitle" />
+
+      <label for="revDate">Date</label>
+      <input type="date" id="revDate" />
+
+      <label for="revSummary">Summary</label>
+      <textarea id="revSummary"></textarea>
+
+      <label>Topic index</label>
+      <p class="hint">Each topic's timestamps are a comma-separated list of mm:ss (e.g. 1:20, 14:05).</p>
+      <div id="topicsEditor"></div>
+      <button id="addTopicBtn" class="secondary">+ Add topic</button>
+
+      <label>Transcript preview</label>
+      <textarea id="revTranscript" readonly style="min-height:220px; font-family: ui-monospace, monospace; font-size:0.82rem;"></textarea>
+
+      <button id="publishBtn">Publish to GitHub</button>
+      <div id="publishLog" class="status-log"></div>
+    </section>
+
+  </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/openai.js"></script>
+<script src="js/github.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
