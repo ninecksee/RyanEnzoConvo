@@ -446,8 +446,8 @@ function fileExtension(name) {
   return m ? m[1].toLowerCase() : "mp3";
 }
 
-async function readFileAsBase64(file) {
-  return arrayBufferToBase64(await file.arrayBuffer());
+async function blobToBase64(blob) {
+  return arrayBufferToBase64(await blob.arrayBuffer());
 }
 
 async function handlePublish() {
@@ -470,19 +470,32 @@ async function handlePublish() {
 
   const id = `${date}-${slugify(title)}-${randomHex(3)}`;
   const ext = fileExtension(item.file.name);
-  const audioPath = `audio/${id}.${ext}`;
+  const audioFilename = `${slugify(title)}-${date}.${ext}`;
 
   document.getElementById("publishBtn").disabled = true;
   item.status = "publishing";
   renderQueue();
   try {
-    log(logId, "Reading original file…");
-    const audioBase64 = await readFileAsBase64(item.file);
+    // GitHub's blob-creation API rejects large files well under its
+    // documented 100MB ceiling. Split into several smaller committed
+    // files rather than risk a 422 — playback/download stitch them back
+    // together transparently (see js/media.js).
+    const partBlobs = splitBlobIntoParts(item.file, GITHUB_BLOB_SAFE_BYTES);
+    const audioPaths = partBlobs.length === 1
+      ? [`audio/${id}.${ext}`]
+      : partBlobs.map((_, i) => `audio/${id}.part${i}.${ext}`);
+
+    const audioFileEntries = [];
+    for (let i = 0; i < partBlobs.length; i++) {
+      log(logId, partBlobs.length > 1 ? `Reading part ${i + 1} of ${partBlobs.length}…` : "Reading original file…");
+      audioFileEntries.push({ path: audioPaths[i], base64: await blobToBase64(partBlobs[i]) });
+    }
 
     const detail = {
       id, title, date,
       duration: item.duration,
-      audio: audioPath,
+      audio: audioPaths,
+      audioFilename,
       summary,
       topics,
       segments: item.segments
@@ -505,12 +518,11 @@ async function handlePublish() {
       id, title, date,
       duration: item.duration,
       summary,
-      topics: topics.map((t) => t.name),
-      audio: audioPath
+      topics: topics.map((t) => t.name)
     });
 
     const files = [
-      { path: audioPath, base64: audioBase64 },
+      ...audioFileEntries,
       { path: `data/conversations/${id}.json`, base64: utf8ToBase64(JSON.stringify(detail, null, 2)) },
       { path: "data/conversations.json", base64: utf8ToBase64(JSON.stringify(indexArr, null, 2)) }
     ];

@@ -105,6 +105,59 @@ function wireClickToSeek() {
   });
 }
 
+function audioBarHtml() {
+  const parts = audioPartPaths(CONV);
+  if (!parts.length) return "";
+  return `
+    <div class="audio-bar">
+      <audio id="audioPlayer" controls preload="metadata"></audio>
+      <div class="row-actions" style="margin-top:8px; align-items:center;">
+        <button type="button" id="downloadBtn" class="secondary">Download original file</button>
+        <span id="audioStatus" class="hint"></span>
+      </div>
+    </div>
+  `;
+}
+
+async function setupAudioPlayer() {
+  const parts = audioPartPaths(CONV);
+  if (!parts.length || !AUDIO_EL) return;
+  const statusEl = document.getElementById("audioStatus");
+
+  try {
+    if (parts.length > 1 && statusEl) statusEl.textContent = `Loading audio… part 1 of ${parts.length}`;
+    // For a multi-part file every piece is fetched and stitched into one
+    // Blob before playback starts — the only way to guarantee there's no
+    // audible seam between parts (see js/media.js for why).
+    const url = await getPlayableAudioUrl(CONV, (i, total) => {
+      if (statusEl) statusEl.textContent = `Loading audio… part ${i + 1} of ${total}`;
+    });
+    AUDIO_EL.src = url;
+    if (statusEl) statusEl.textContent = "";
+  } catch (e) {
+    if (statusEl) statusEl.textContent = `Couldn't load audio: ${e.message}`;
+  }
+}
+
+function wireDownloadButton() {
+  const btn = document.getElementById("downloadBtn");
+  const statusEl = document.getElementById("audioStatus");
+  if (!btn) return;
+  btn.addEventListener("click", async () => {
+    btn.disabled = true;
+    try {
+      await downloadOriginalFile(CONV, (i, total) => {
+        if (statusEl) statusEl.textContent = total > 1 ? `Preparing download… part ${i + 1} of ${total}` : "Preparing download…";
+      });
+      if (statusEl) statusEl.textContent = "";
+    } catch (e) {
+      if (statusEl) statusEl.textContent = `Couldn't download: ${e.message}`;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}
+
 function render() {
   const main = document.getElementById("mainArea");
   main.innerHTML = `
@@ -119,10 +172,7 @@ function render() {
       <p>${escapeHtml(CONV.summary || "")}</p>
     </div>
 
-    ${CONV.audio ? `
-    <div class="audio-bar">
-      <audio id="audioPlayer" controls preload="metadata" src="${escapeHtml(CONV.audio)}"></audio>
-    </div>` : ""}
+    ${audioBarHtml()}
 
     <div class="layout">
       <div class="panel sticky">
@@ -141,7 +191,9 @@ function render() {
   renderTranscript();
   wireActiveSegmentTracking();
   wireClickToSeek();
+  wireDownloadButton();
   document.getElementById("transcriptSearch").addEventListener("input", debounce(applyTranscriptSearch, 100));
+  setupAudioPlayer();
 }
 
 async function init() {

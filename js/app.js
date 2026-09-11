@@ -12,6 +12,10 @@ function conversationCardHtml(c) {
       <h2>${escapeHtml(c.title)}</h2>
       <p class="conv-summary">${escapeHtml(c.summary || "")}</p>
       <div class="chip-row">${topics}</div>
+      <div class="row-actions" style="align-items:center;">
+        <button type="button" class="secondary card-download-btn" data-id="${escapeHtml(c.id)}">Download</button>
+        <span class="hint card-download-status"></span>
+      </div>
     </a>
   `;
 }
@@ -23,6 +27,30 @@ function renderList(items) {
     return;
   }
   area.innerHTML = `<div class="conv-list">${items.map(conversationCardHtml).join("")}</div>`;
+  wireCardDownloadButtons();
+}
+
+function wireCardDownloadButtons() {
+  document.querySelectorAll(".card-download-btn").forEach((btn) => {
+    btn.addEventListener("click", async (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const statusEl = btn.closest(".row-actions").querySelector(".card-download-status");
+      btn.disabled = true;
+      try {
+        statusEl.textContent = "Fetching…";
+        const conv = await loadConversation(btn.dataset.id);
+        await downloadOriginalFile(conv, (i, total) => {
+          statusEl.textContent = total > 1 ? `Downloading… part ${i + 1} of ${total}` : "Downloading…";
+        });
+        statusEl.textContent = "";
+      } catch (err) {
+        statusEl.textContent = `Couldn't download: ${err.message}`;
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  });
 }
 
 function matchesQuery(c, q) {

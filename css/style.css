@@ -494,12 +494,13 @@ button.danger {
 .metadata-form input[type=text] { width: 220px; }
 .metadata-form button { margin-top: 0; }
 
-.queue-item .row-actions {
+.row-actions {
   margin-top: 8px;
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
 }
-.queue-item .row-actions button { margin-top: 0; padding: 6px 12px; font-size: 0.85rem; }
+.row-actions button { margin-top: 0; padding: 6px 12px; font-size: 0.85rem; }
 
 .progress-track {
   height: 6px;

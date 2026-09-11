@@ -114,22 +114,41 @@ If these are conversations you want genuinely private, either:
   adjust timestamps as `mm:ss`), then **Publish to GitHub** — it commits
   the original audio/video file and the generated JSON straight to your
   repo. GitHub Pages takes a minute or so to rebuild before it's live.
+  **Files over ~40MB are automatically split** into several smaller
+  committed pieces first (GitHub's blob-upload API rejects large files
+  well before its documented 100MB ceiling in practice) — this is
+  invisible from the browsing/playback side; see below.
 - Browse and search past conversations from `index.html`; click into one
   for the full transcript, summary, and a clickable topic index that seeks
-  the audio player to that moment.
+  the audio player to that moment. Every conversation — in the browse list
+  and on its own page — has a **Download** button that hands you back the
+  exact original file you uploaded, even if it's stored as multiple parts.
+
+## How large files are stored and played back
+
+`js/media.js` handles this end to end:
+
+- **Publishing**: a file over ~40MB is split into fixed-size byte ranges of
+  the *original, untouched* file (no re-encoding) and each piece is
+  committed as `audio/<id>.part0.<ext>`, `audio/<id>.part1.<ext>`, etc.
+  Files under that threshold publish as a single `audio/<id>.<ext>`, same
+  as before.
+- **Playback**: audio/video containers generally can't be decoded starting
+  mid-file, so the only way to guarantee there's no audible seam between
+  parts is to fetch every piece and reassemble the exact original bytes
+  into one in-memory file *before* handing anything to the `<audio>`
+  element. A single-part file skips all of this and streams directly from
+  its path, exactly as before — only multi-part files pay the "fetch
+  everything first" cost, with a small progress indicator while it does.
+- **Download**: the same fetch-and-stitch logic reconstructs the exact
+  original file and saves it under the name you gave the conversation. A
+  single-part file downloads directly with no extra work.
 
 ## Notes / limits
 
 - Audio/video files are committed straight into the repo (`audio/`), which
   is simple but will grow the repo over time; keep an eye on total size if
   you archive a lot of long conversations.
-- **GitHub itself caps an individual committed file at 100MB** (the Git
-  Data API used to publish rejects anything larger). Transcription now
-  handles audio of any *length* via chunking, but the original file being
-  stored/played back still needs to fit under that 100MB ceiling — for
-  audio-only recordings this is rarely an issue even at several hours long;
-  large video files are more likely to hit it, in which case you'd need to
-  host the video elsewhere and adapt this to link out rather than commit it.
 - Large-file chunking decodes and resamples only a temporary, in-memory
   copy for transcription — your original file's quality is untouched,
   since that's the one actually committed and played back.
@@ -139,6 +158,10 @@ If these are conversations you want genuinely private, either:
 - Video containers (`.mp4`/`.mov`) generally decode fine for their audio
   track, but this depends on the browser's media support — if decoding
   fails, convert the file to audio-only first (e.g. MP3 or WAV).
+- A multi-part conversation's *playback* (not transcription) requires
+  fetching every part before it starts, so a very large multi-part file
+  means more upfront wait and bandwidth for the listener — GitHub Pages
+  doesn't meter this, but it's worth knowing about for a multi-hour file.
 - This is a static site with no database — "editing" an already-published
   conversation means hand-editing its file under `data/conversations/` and
   pushing again (or re-running through Admin and manually removing the old
