@@ -17,3 +17,12 @@ async function loadConversation(id) {
   if (!res.ok) throw new Error("Could not load that conversation.");
   return res.json();
 }
+
+// Returns { content: "" } if data/about.json hasn't been created yet
+// (nobody has saved anything from Admin's About Us editor).
+async function loadAbout() {
+  const res = await fetch(`data/about.json?v=${Date.now()}`, { cache: "no-store" });
+  if (res.status === 404) return { content: "" };
+  if (!res.ok) throw new Error("Could not load the About page.");
+  return res.json();
+}

@@ -119,6 +119,7 @@ function showAdminArea() {
   document.getElementById("openaiKeyInput").value = getOpenAIKey();
   document.getElementById("githubTokenInput").value = getGithubToken();
   loadManageList();
+  loadAboutEditor();
 }
 
 // ---------- Settings ----------
@@ -547,6 +548,45 @@ async function openExistingForEdit(id, { reindex }) {
   }
 }
 
+// ---------- About Us page ----------
+
+async function loadAboutEditor() {
+  try {
+    const about = await loadAbout();
+    document.getElementById("aboutContentInput").value = about.content || "";
+  } catch (e) {
+    log("aboutLog", `Could not load current About content: ${e.message}`, "err");
+  }
+}
+
+async function handleSaveAbout() {
+  const logId = "aboutLog";
+  document.getElementById(logId).innerHTML = "";
+  const githubToken = getGithubToken();
+  if (!githubToken) { log(logId, "Save a GitHub token above first.", "err"); return; }
+
+  const content = document.getElementById("aboutContentInput").value;
+  document.getElementById("saveAboutBtn").disabled = true;
+  try {
+    const gh = new GitHubClient({
+      token: githubToken,
+      owner: APP_CONFIG.githubOwner,
+      repo: APP_CONFIG.githubRepo,
+      branch: APP_CONFIG.githubBranch
+    });
+    const sha = await gh.commitFiles(
+      [{ path: "data/about.json", base64: utf8ToBase64(JSON.stringify({ content }, null, 2)) }],
+      "Update About Us page",
+      (m) => log(logId, m)
+    );
+    log(logId, `Saved. Commit ${sha.slice(0, 7)}.`, "ok");
+  } catch (e) {
+    log(logId, e.message || String(e), "err");
+  } finally {
+    document.getElementById("saveAboutBtn").disabled = false;
+  }
+}
+
 // ---------- Publish ----------
 
 function log(elId, msg, cls) {
@@ -715,6 +755,7 @@ document.getElementById("clearKeysBtn").addEventListener("click", handleClearKey
 document.getElementById("addTopicBtn").addEventListener("click", handleAddTopic);
 document.getElementById("publishBtn").addEventListener("click", handlePublish);
 document.getElementById("cancelReviewBtn").addEventListener("click", handleCancelReview);
+document.getElementById("saveAboutBtn").addEventListener("click", handleSaveAbout);
 wireDropzone();
 
 if (window.APP_CONFIG && APP_CONFIG.siteTitle) {

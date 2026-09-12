@@ -169,7 +169,15 @@ async function setupAudioPlayer() {
     const fullUrl = URL.createObjectURL(new Blob(blobs, { type }));
     const wasPlaying = !AUDIO_EL.paused;
     const resumeAt = AUDIO_EL.currentTime;
-    AUDIO_EL.src = fullUrl;
+
+    // Setting currentTime right after changing src is unreliable — the
+    // browser hasn't loaded the new blob's metadata yet, so the seek can
+    // be silently dropped and playback restarts from 0. Wait for
+    // loadedmetadata first, then seek.
+    await new Promise((resolve) => {
+      AUDIO_EL.addEventListener("loadedmetadata", resolve, { once: true });
+      AUDIO_EL.src = fullUrl;
+    });
     AUDIO_EL.currentTime = resumeAt;
     if (wasPlaying) AUDIO_EL.play().catch(() => {});
     URL.revokeObjectURL(partialUrl);

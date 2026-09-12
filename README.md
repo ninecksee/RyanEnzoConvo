@@ -128,6 +128,13 @@ If these are conversations you want genuinely private, either:
   you back the exact original file you uploaded, even if it's stored as
   multiple parts.
 
+## About Us page
+
+`about.html` shows freeform text you write from Admin's **About Us page**
+section (a plain textarea — blank lines separate paragraphs) and saves it
+to `data/about.json`. If nobody's saved anything yet, the page just says
+so instead of erroring.
+
 ## Editing and regenerating a published conversation
 
 Admin has a **Manage existing conversations** section listing everything
