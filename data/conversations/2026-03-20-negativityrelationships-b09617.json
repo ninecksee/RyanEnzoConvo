@@ -1,6 +1,6 @@
 {
   "id": "2026-03-20-negativityrelationships-b09617",
-  "title": "NegativityRelationships",
+  "title": "Negativity Relationships",
   "date": "2026-03-20",
   "duration": 5343.228,
   "audio": [
@@ -12,108 +12,71 @@
     "audio/2026-03-20-negativityrelationships-b09617.part5.mp3"
   ],
   "audioFilename": "negativityrelationships-2026-03-20.mp3",
-  "summary": "The conversation explores the impact of urban design on health, particularly obesity in Phoenix, and delves into the complexities of suffering, justice, and societal expectations. The friends discuss the differences between malnourishment and obesity, the role of education in food choices, and the implications of private versus public schooling. They also touch on the importance of understanding the root causes of behavior and the need for restorative justice.",
+  "summary": "The friends explore the complexities of societal issues such as obesity, urban design, and the justice system, while also discussing personal experiences and philosophical perspectives. They delve into the impact of environment on health and behavior, particularly in cities like Phoenix. The conversation shifts to the nature of suffering and whether individuals deserve it, particularly in the context of crime and punishment. They also touch on the importance of understanding the underlying causes of negative behaviors and the need for restorative justice. Ultimately, they reflect on how personal choices and societal structures intertwine, shaping their views on happiness and fulfillment.",
+  "majorPoints": [
+    "The friends discuss the lack of shade in Phoenix and how it contributes to the city's heat and obesity rates, highlighting the poor urban planning in desert cities.",
+    "They analyze the relationship between poverty, obesity, and access to healthy food, noting that cheap, unhealthy options often lead to poor health outcomes.",
+    "The conversation shifts to the concept of suffering, with the friends debating whether anyone deserves to suffer, especially in the context of crime and punishment.",
+    "They explore the idea that societal conditions and personal circumstances play a significant role in shaping individuals' actions and health outcomes.",
+    "The friends discuss the concept of restorative justice, emphasizing the importance of addressing the root causes of crime rather than simply punishing offenders.",
+    "They reflect on their own experiences with food education and how societal norms influence personal choices, particularly regarding diet and health.",
+    "The friends consider the complexities of personal relationships and how societal expectations can shape individual behaviors and choices."
+  ],
   "topics": [
     {
-      "name": "urban design and health",
+      "name": "urban design in Phoenix",
       "timestamps": [
         0,
-        6,
-        9,
-        14,
-        20,
-        29,
-        33,
-        50
-      ]
-    },
-    {
-      "name": "obesity vs malnourishment",
-      "timestamps": [
-        44,
-        50,
-        53,
-        59,
         59
       ]
     },
     {
-      "name": "food education and choices",
+      "name": "obesity and poverty",
       "timestamps": [
-        20,
-        33,
-        33,
-        37,
-        44,
-        59
-      ]
-    },
-    {
-      "name": "private vs public schooling",
-      "timestamps": [
-        9,
-        14,
-        29,
-        35,
-        40,
-        44
+        63,
+        182
       ]
     },
     {
       "name": "suffering and justice",
       "timestamps": [
-        33,
-        50,
-        59,
-        59,
-        63
+        190,
+        240
+      ]
+    },
+    {
+      "name": "malnourishment vs obesity",
+      "timestamps": [
+        244,
+        305
       ]
     },
     {
       "name": "restorative justice",
       "timestamps": [
-        59,
-        63,
-        68,
-        68,
-        73
+        340,
+        377
       ]
     },
     {
-      "name": "tribal instincts and judgment",
+      "name": "food education",
       "timestamps": [
-        73,
-        79,
-        79,
-        83,
-        85
+        381,
+        441
+      ]
+    },
+    {
+      "name": "personal relationships and societal norms",
+      "timestamps": [
+        601,
+        722
       ]
     },
     {
       "name": "finding personal fulfillment",
       "timestamps": [
-        91,
-        91,
-        95,
-        99
-      ]
-    },
-    {
-      "name": "dimensions of happiness",
-      "timestamps": [
-        102,
-        102,
-        109,
-        111
-      ]
-    },
-    {
-      "name": "experimentation in life choices",
-      "timestamps": [
-        115,
-        120,
-        120,
-        124
+        1083,
+        1133
       ]
     }
   ],
