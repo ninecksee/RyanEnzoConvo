@@ -1,6 +1,6 @@
 {
   "id": "2026-01-30-rollercoasters-9c9d61",
-  "title": "RollerCoasters",
+  "title": "Roller Coasters",
   "date": "2026-01-30",
   "duration": 3285.036,
   "audio": [
@@ -10,76 +10,66 @@
     "audio/2026-01-30-rollercoasters-9c9d61.part3.mp3"
   ],
   "audioFilename": "rollercoasters-2026-01-30.mp3",
-  "summary": "The conversation revolves around the challenges of making new friends in university and the emotional complexities associated with social interactions. They discuss feelings of shyness, the value of light friendships, and the effort required to build connections, using metaphors like roller coasters to illustrate their experiences.",
+  "summary": "The friends discuss their experiences with making new friends in university, exploring feelings of shyness and the challenges of socializing. They reflect on the balance between quality and quantity in friendships, emphasizing the importance of lighter connections. The conversation delves into personal growth, the impact of schedules on social interactions, and the emotional rollercoaster associated with pursuing new relationships. They also touch on the psychological aspects of friendships and how one's environment influences social goals. The friends conclude by considering the nature of maturity and decision-making in social contexts.",
+  "majorPoints": [
+    "The friends begin by discussing the challenges of making new friends in university, expressing feelings of shyness and the desire for deeper connections.",
+    "They reflect on their experiences from the first semester, noting that while they aimed to meet many new people, they ended up forming only a few significant friendships.",
+    "The conversation shifts to the idea of quality versus quantity in friendships, with one friend emphasizing the value of deep connections over a large social circle.",
+    "They explore the emotional barriers that prevent them from engaging with new people, discussing how perceptions of social dynamics can create feelings of isolation.",
+    "The friends analyze their current schedules and how improved time management has positively impacted their social lives, allowing for more energy to engage with others.",
+    "They discuss the psychological motivations behind wanting to meet new people, questioning whether this desire stems from a lack of connection or a societal expectation.",
+    "The friends use a rollercoaster analogy to describe the ups and downs of pursuing friendships, highlighting the fear that can accompany social interactions.",
+    "They delve into the idea that personal growth and maturity can influence social decisions, recognizing that their goals and environments shape their social experiences.",
+    "The conversation concludes with reflections on how maturity affects decision-making in friendships and the importance of being aware of one's social needs."
+  ],
   "topics": [
     {
-      "name": "shyness and social anxiety",
+      "name": "making new friends in university",
       "timestamps": [
-        78,
-        135
-      ]
-    },
-    {
-      "name": "making new friends",
-      "timestamps": [
-        95,
-        154
-      ]
-    },
-    {
-      "name": "value of friendships",
-      "timestamps": [
-        131,
-        173
-      ]
-    },
-    {
-      "name": "academic pressures",
-      "timestamps": [
-        223,
-        232
-      ]
-    },
-    {
-      "name": "roller coaster metaphor",
-      "timestamps": [
-        21,
-        38
-      ]
-    },
-    {
-      "name": "dreaming and sleep",
-      "timestamps": [
-        30,
-        38
-      ]
-    },
-    {
-      "name": "personal growth and maturity",
-      "timestamps": [
-        53,
-        63
-      ]
-    },
-    {
-      "name": "literary criticism and interpretation",
-      "timestamps": [
-        53,
+        0,
         71
       ]
     },
     {
-      "name": "effort in social interactions",
+      "name": "quality vs. quantity in friendships",
       "timestamps": [
-        53,
-        67
+        116,
+        122
       ]
     },
     {
-      "name": "environment and goals",
+      "name": "emotional barriers to socializing",
       "timestamps": [
-        47,
-        53
+        131,
+        180
+      ]
+    },
+    {
+      "name": "impact of schedules on social life",
+      "timestamps": [
+        206,
+        260
+      ]
+    },
+    {
+      "name": "psychological motivations for friendships",
+      "timestamps": [
+        282,
+        326
+      ]
+    },
+    {
+      "name": "rollercoaster analogy for friendships",
+      "timestamps": [
+        1323,
+        1361
+      ]
+    },
+    {
+      "name": "maturity and decision-making",
+      "timestamps": [
+        3260,
+        3281
       ]
     }
   ],
