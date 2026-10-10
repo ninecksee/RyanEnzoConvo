@@ -1,0 +1,5596 @@
+{
+  "id": "2026-10-07-intelligence-and-elections-855c73",
+  "title": "Intelligence and Elections",
+  "date": "2026-10-07",
+  "duration": 4397.76,
+  "audio": [
+    "audio/2026-10-07-intelligence-and-elections-855c73.part0.mp3",
+    "audio/2026-10-07-intelligence-and-elections-855c73.part1.mp3",
+    "audio/2026-10-07-intelligence-and-elections-855c73.part2.mp3",
+    "audio/2026-10-07-intelligence-and-elections-855c73.part3.mp3",
+    "audio/2026-10-07-intelligence-and-elections-855c73.part4.mp3",
+    "audio/2026-10-07-intelligence-and-elections-855c73.part5.mp3"
+  ],
+  "audioFilename": "intelligence-and-elections-2026-10-07.mp3",
+  "summary": "The friends explore the complexities of intelligence, particularly the G factor, and its implications in various contexts, including education and personal success. They debate the relationship between intelligence and conscientiousness, discussing how societal values influence perceptions of intelligence. The conversation shifts to recent elections in Quebec, analyzing the outcomes and the political landscape, particularly the performance of the Parti Québécois and the Liberal Party. They reflect on the implications of language and education in shaping political affiliations and the challenges faced by different parties in Quebec's electoral system.",
+  "majorPoints": [],
+  "topics": [
+    {
+      "name": "distinction between intelligence and talent",
+      "timestamps": [
+        25,
+        73
+      ]
+    },
+    {
+      "name": "understanding the G factor",
+      "timestamps": [
+        100,
+        122
+      ]
+    },
+    {
+      "name": "measuring intelligence",
+      "timestamps": [
+        180,
+        242
+      ]
+    },
+    {
+      "name": "conscientiousness and intelligence correlation",
+      "timestamps": [
+        330,
+        379
+      ]
+    },
+    {
+      "name": "Quebec elections overview",
+      "timestamps": [
+        1923,
+        2069
+      ]
+    },
+    {
+      "name": "language and political affiliations",
+      "timestamps": [
+        2462,
+        2506
+      ]
+    },
+    {
+      "name": "challenges of maintaining French culture",
+      "timestamps": [
+        3241,
+        3278
+      ]
+    },
+    {
+      "name": "urban vs rural voting patterns",
+      "timestamps": [
+        3510,
+        3540
+      ]
+    },
+    {
+      "name": "political instability in Quebec",
+      "timestamps": [
+        3603,
+        3660
+      ]
+    },
+    {
+      "name": "broader implications of intelligence discussion",
+      "timestamps": [
+        4200,
+        4380
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 4.619999885559082,
+      "text": "All right, we're off. We're good. We're good. It's been so long Ryan. The last time I saw you was warmer"
+    },
+    {
+      "start": 5.039999961853027,
+      "end": 8.199999809265137,
+      "text": "It was it's been so long. I think I'll feel like yeah"
+    },
+    {
+      "start": 9.319999694824219,
+      "end": 16.059999465942383,
+      "text": "It feels like a different we change seasons exactly like seasons. We literally change seasons. Yeah, true. Okay, what day is it?"
+    },
+    {
+      "start": 16.600000381469727,
+      "end": 18.600000381469727,
+      "text": "It's October 7th. Oh, wow"
+    },
+    {
+      "start": 19.260000228881836,
+      "end": 20.399999618530273,
+      "text": "Yeah"
+    },
+    {
+      "start": 20.399999618530273,
+      "end": 23.1200008392334,
+      "text": "so it is today October 7th and"
+    },
+    {
+      "start": 23.520000457763672,
+      "end": 24.719999313354492,
+      "text": "And"
+    },
+    {
+      "start": 24.719999313354492,
+      "end": 30.799999237060547,
+      "text": "I'm looking at Ryan's phone that says G intelligence of the G factor and what is your claim here with a G?"
+    },
+    {
+      "start": 30.799999237060547,
+      "end": 31.200000762939453,
+      "text": "Okay, right"
+    },
+    {
+      "start": 31.200000762939453,
+      "end": 36.20000076293945,
+      "text": "So so you put in three hours and the other guy puts in three hours and you say well the other guy might just be"
+    },
+    {
+      "start": 36.20000076293945,
+      "end": 41.84000015258789,
+      "text": "Better at math than me. It's like yeah fair enough. We all have talents. Yeah, and that's and that should be separated from intelligence"
+    },
+    {
+      "start": 41.84000015258789,
+      "end": 47.959999084472656,
+      "text": "Oh, oh, why well because well, why well, why would we have two different words for it?"
+    },
+    {
+      "start": 48.599998474121094,
+      "end": 50.20000076293945,
+      "text": "well"
+    },
+    {
+      "start": 50.20000076293945,
+      "end": 52.20000076293945,
+      "text": "right like"
+    },
+    {
+      "start": 52.279998779296875,
+      "end": 54.619998931884766,
+      "text": "Wait, wait, you're saying we there are no synonyms"
+    },
+    {
+      "start": 55.959999084472656,
+      "end": 57.560001373291016,
+      "text": "like"
+    },
+    {
+      "start": 57.560001373291016,
+      "end": 61.08000183105469,
+      "text": "No, there are cinema. There are many reasons why we have two words for the same thing"
+    },
+    {
+      "start": 61.720001220703125,
+      "end": 63.91999816894531,
+      "text": "Yes, but mmm. Yes"
+    },
+    {
+      "start": 64.80000305175781,
+      "end": 73.4800033569336,
+      "text": "But some well, they're synonyms. So there's some overlap, but there's some distinction. They can't do you agree that they can't be completely the same"
+    },
+    {
+      "start": 73.4800033569336,
+      "end": 80.27999877929688,
+      "text": "They're probably not completely the same exactly. I'll give you that. Oh, and there's actually there's actually not I'm not saying talent is intelligence"
+    },
+    {
+      "start": 80.44000244140625,
+      "end": 85.16000366210938,
+      "text": "I'm saying right perhaps your talent should be considered part of your intelligence"
+    },
+    {
+      "start": 86.95999908447266,
+      "end": 90.12000274658203,
+      "text": "Maybe but what this does is say no"
+    },
+    {
+      "start": 90.4800033569336,
+      "end": 96.0199966430664,
+      "text": "So instead of looking at well who's more talented at math you're what you're doing is looking at"
+    },
+    {
+      "start": 96.80000305175781,
+      "end": 98.16000366210938,
+      "text": "processing speed"
+    },
+    {
+      "start": 98.16000366210938,
+      "end": 100.16000366210938,
+      "text": "working memory a"
+    },
+    {
+      "start": 100.16000366210938,
+      "end": 102.16000366210938,
+      "text": "Crystallized intelligence. So what G is"
+    },
+    {
+      "start": 102.72000122070312,
+      "end": 107.80000305175781,
+      "text": "It's supposed to represent the broad mental capacity underlying a person's performance on very cotton. That's right"
+    },
+    {
+      "start": 108.12000274658203,
+      "end": 114.68000030517578,
+      "text": "So his idea Charles Spearman is that children who do well in one subject tend to do it well in others that actually well"
+    },
+    {
+      "start": 114.68000030517578,
+      "end": 121.95999908447266,
+      "text": "Yeah, that's that's that was that's true. That was the observation cool. So he suggests that intellectual performance depends on a combination of G"
+    },
+    {
+      "start": 122.4800033569336,
+      "end": 124.04000091552734,
+      "text": "Yes"
+    },
+    {
+      "start": 124.04000091552734,
+      "end": 125.68000030517578,
+      "text": "Yes, okay"
+    },
+    {
+      "start": 125.68000030517578,
+      "end": 133.16000366210938,
+      "text": "Yes, and I and I believe that right because because if you're fundamentally you can break that down that no"
+    },
+    {
+      "start": 133.32000732421875,
+      "end": 136.72000122070312,
+      "text": "No, I just yeah, yeah go on the way what we'll get into it"
+    },
+    {
+      "start": 136.9199981689453,
+      "end": 141.9199981689453,
+      "text": "No, I do think you can break so you could you break it down like that. That's how you break it down"
+    },
+    {
+      "start": 141.9199981689453,
+      "end": 148.9600067138672,
+      "text": "Um, sorry. Sorry. I can't find the chart. But the chart is how well do you remember faces like so imagine under working memory?"
+    },
+    {
+      "start": 148.9600067138672,
+      "end": 152.1199951171875,
+      "text": "It's you've remember people's names you remember people's faces"
+    },
+    {
+      "start": 153.9600067138672,
+      "end": 156.83999633789062,
+      "text": "Anything it sounds like those are just like how they measure it"
+    },
+    {
+      "start": 157.63999938964844,
+      "end": 158.83999633789062,
+      "text": "Okay, okay"
+    },
+    {
+      "start": 158.83999633789062,
+      "end": 162.52000427246094,
+      "text": "They give you like a score of like fluid reasoning crystallized intelligence working memory"
+    },
+    {
+      "start": 163,
+      "end": 165.9199981689453,
+      "text": "quantitative reasoning and visual spatial processing. Mm-hmm"
+    },
+    {
+      "start": 167.47999572753906,
+      "end": 171.63999938964844,
+      "text": "Well, right but my other ways, could you measure it?"
+    },
+    {
+      "start": 174.1199951171875,
+      "end": 179.72000122070312,
+      "text": "Um, hold on this is actual question because what the ways can you measure it? Yeah, like what do you think?"
+    },
+    {
+      "start": 179.72000122070312,
+      "end": 181.72000122070312,
+      "text": "I just don't think we should I"
+    },
+    {
+      "start": 181.72000122070312,
+      "end": 185.24000549316406,
+      "text": "Think it's stupid. Well fair enough. Okay, but right no, I agree"
+    },
+    {
+      "start": 185.24000549316406,
+      "end": 190.52000427246094,
+      "text": "Okay, but here's the thing other people don't think that and the and the reason why they don't think that is because"
+    },
+    {
+      "start": 191.52000427246094,
+      "end": 197.9199981689453,
+      "text": "As it turns out you could you you could extrapolate what someone's G is which is"
+    },
+    {
+      "start": 198.60000610351562,
+      "end": 204.39999389648438,
+      "text": "Somewhat predictive of their intelligence, but not entirely predictive of their intelligence and use that to predict certain things"
+    },
+    {
+      "start": 204.39999389648438,
+      "end": 208.83999633789062,
+      "text": "So for example, why is it that people who score higher on the G factor? Let's say"
+    },
+    {
+      "start": 209.52000427246094,
+      "end": 211.9199981689453,
+      "text": "Which is the combination of all the subsets of G?"
+    },
+    {
+      "start": 211.9199981689453,
+      "end": 218.60000610351562,
+      "text": "Why do they tend to have better long-term life success, you know, and you could say well, it's a whole bunch of other factors"
+    },
+    {
+      "start": 218.60000610351562,
+      "end": 220.60000610351562,
+      "text": "I think this only accounts for"
+    },
+    {
+      "start": 220.9199981689453,
+      "end": 225.75999450683594,
+      "text": "What 7% of someone like it doesn't predict ever it predicts nothing"
+    },
+    {
+      "start": 226.47999572753906,
+      "end": 231.32000732421875,
+      "text": "While widely used in psychometrics some scientists argue that G is merely a statistical summary of correlations"
+    },
+    {
+      "start": 231.75999450683594,
+      "end": 237.1999969482422,
+      "text": "Rather than a single physical or biological mental engine advocating instead for models of multiple distinct intelligences"
+    },
+    {
+      "start": 237.1999969482422,
+      "end": 241.47999572753906,
+      "text": "The multiple intelligences. Well, I I just I think it's kind of silly to say like"
+    },
+    {
+      "start": 242,
+      "end": 246.39999389648438,
+      "text": "Like I it is true that people who do well in one thing tend to do well in other things"
+    },
+    {
+      "start": 246.39999389648438,
+      "end": 253.83999633789062,
+      "text": "Mm-hmm, that doesn't necessarily mean that like they have some sort of intelligence that other people don't like perhaps that thing is literally just"
+    },
+    {
+      "start": 254.72000122070312,
+      "end": 258.4800109863281,
+      "text": "They care more about life. For example, they're happier in their life"
+    },
+    {
+      "start": 258.4800109863281,
+      "end": 263.55999755859375,
+      "text": "Maybe they'll care more about most things maybe they'll care more about their family. Maybe they'll care more about their job"
+    },
+    {
+      "start": 263.55999755859375,
+      "end": 267.4800109863281,
+      "text": "They're happier in their life, maybe they'll care more about most things in their life"
+    },
+    {
+      "start": 267.6400146484375,
+      "end": 270.1199951171875,
+      "text": "They'll do better in most things because they put more effort in"
+    },
+    {
+      "start": 270.8399963378906,
+      "end": 272.1199951171875,
+      "text": "like I"
+    },
+    {
+      "start": 272.1199951171875,
+      "end": 278.44000244140625,
+      "text": "Will in all of those cognitive tests, I will still do better than you if that is if I'm happier and I'm doing better"
+    },
+    {
+      "start": 278.44000244140625,
+      "end": 280.44000244140625,
+      "text": "Whatever, whatever. Mm-hmm"
+    },
+    {
+      "start": 280.44000244140625,
+      "end": 285.9200134277344,
+      "text": "I'll score higher in G according to your guy. I will be more intelligent than you. I"
+    },
+    {
+      "start": 286.8800048828125,
+      "end": 291.79998779296875,
+      "text": "Don't really conceive of the flawed conception of intelligence that way though. You know what I mean?"
+    },
+    {
+      "start": 291.79998779296875,
+      "end": 297.3599853515625,
+      "text": "Like I don't think my intelligence should be dependent on how much effort I want to put into the cognitive test"
+    },
+    {
+      "start": 297.3599853515625,
+      "end": 300.1199951171875,
+      "text": "I think my intelligence is the same regardless"
+    },
+    {
+      "start": 300.20001220703125,
+      "end": 307.20001220703125,
+      "text": "but what I'm saying is if my if I'm not putting effort into anything over like a year you could say that that's just like"
+    },
+    {
+      "start": 307.20001220703125,
+      "end": 308.32000732421875,
+      "text": "my"
+    },
+    {
+      "start": 308.32000732421875,
+      "end": 314.8800048828125,
+      "text": "Intelligence because it's just like I'm not trying on anything like, you know, I mean like like like what what are you like?"
+    },
+    {
+      "start": 314.8800048828125,
+      "end": 317.6400146484375,
+      "text": "I know it's it doesn't have to be your best day all the time"
+    },
+    {
+      "start": 317.6400146484375,
+      "end": 324.5199890136719,
+      "text": "But if this is you're always right, then what are you talking about? Right? And my response is that's still not what intelligence?"
+    },
+    {
+      "start": 324.5199890136719,
+      "end": 330.1199951171875,
+      "text": "No, I agree because that's that's but that's con right. I agree because that's conscientiousness, but isn't that part of intelligence?"
+    },
+    {
+      "start": 330.1199951171875,
+      "end": 336.0799865722656,
+      "text": "No conscious conscientiousness and intelligence have nothing. I think they have nothing in common. Yes. Yes"
+    },
+    {
+      "start": 336.0799865722656,
+      "end": 341.2799987792969,
+      "text": "So why do it more conscientious people tend to score higher in G? Is that true? I think so"
+    },
+    {
+      "start": 342.20001220703125,
+      "end": 344.55999755859375,
+      "text": "Well, why do they tend to do higher better in school?"
+    },
+    {
+      "start": 345.1600036621094,
+      "end": 351.760009765625,
+      "text": "How are you gonna correlate G to do better in school and correlate conscientiousness to do better in school and then say they have nothing"
+    },
+    {
+      "start": 351.760009765625,
+      "end": 356.6400146484375,
+      "text": "To do with each other. You've hit them against each other, right? So so so what you do is have a positive correlation"
+    },
+    {
+      "start": 357.7200012207031,
+      "end": 359.7200012207031,
+      "text": "No"
+    },
+    {
+      "start": 361.44000244140625,
+      "end": 365.7200012207031,
+      "text": "Yeah, she correlates positively with school grades for example conscientiousness"
+    },
+    {
+      "start": 366.32000732421875,
+      "end": 372.3999938964844,
+      "text": "Correlates positively with school grades. Yes, but therefore but to a lower extent cool. Therefore G and"
+    },
+    {
+      "start": 373.1600036621094,
+      "end": 375.739990234375,
+      "text": "Conscientiousness must share some sort of positive correlation"
+    },
+    {
+      "start": 378.8800048828125,
+      "end": 386.32000732421875,
+      "text": "No big no because G no because whoa, whoa, wait, wait, wait, let me think this through yeah type in Ryan. Oh"
+    },
+    {
+      "start": 388.9599914550781,
+      "end": 390.9599914550781,
+      "text": "My god"
+    },
+    {
+      "start": 397.6000061035156,
+      "end": 399.6000061035156,
+      "text": "No way because"
+    },
+    {
+      "start": 403.3999938964844,
+      "end": 404.3999938964844,
+      "text": "Conscientiousness"
+    },
+    {
+      "start": 404.3999938964844,
+      "end": 405.8800048828125,
+      "text": "is"
+    },
+    {
+      "start": 405.8800048828125,
+      "end": 407.8800048828125,
+      "text": "associated with school grades and so"
+    },
+    {
+      "start": 408.4800109863281,
+      "end": 414.6000061035156,
+      "text": "G is associated with school grades, too. Yeah, okay, but that but that doesn't mean that G is"
+    },
+    {
+      "start": 415.44000244140625,
+      "end": 419.3999938964844,
+      "text": "Correlated with conscientiousness to some extent. I think it does really yeah"
+    },
+    {
+      "start": 419.3999938964844,
+      "end": 425.67999267578125,
+      "text": "Cuz cuz imagine if I said you have a high G so I can probably predict that you have high school grades, right?"
+    },
+    {
+      "start": 426.0400085449219,
+      "end": 431.6400146484375,
+      "text": "Sure, probably like say I have a super you have a 60% chance that you have good school grades and then from there"
+    },
+    {
+      "start": 431.760009765625,
+      "end": 436,
+      "text": "From the fact that you have a 60% chance of having high school grades. I can predict with another"
+    },
+    {
+      "start": 436.79998779296875,
+      "end": 440.55999755859375,
+      "text": "20% of of chance that you have a high G of a high"
+    },
+    {
+      "start": 441.2799987792969,
+      "end": 444.2799987792969,
+      "text": "Conscientiousness because you have high school grades. No, I think it's independent"
+    },
+    {
+      "start": 444.2799987792969,
+      "end": 448.8399963378906,
+      "text": "I really do because no but it's literally impossible if they both have positive correlations. It's literally impossible"
+    },
+    {
+      "start": 449.7200012207031,
+      "end": 453.20001220703125,
+      "text": "Wait, how because again like I'm saying like, yeah, okay"
+    },
+    {
+      "start": 453.20001220703125,
+      "end": 458.3999938964844,
+      "text": "If I start with this the idea that I have school grades good school grades. Yeah, I can probably predict that you're conscientious, right?"
+    },
+    {
+      "start": 459.1600036621094,
+      "end": 467.2799987792969,
+      "text": "Sure, I can also probably predict that you have G. Sure. So to some extent. Yeah, she can predict conscientiousness. Yes, we agree there"
+    },
+    {
+      "start": 469.6000061035156,
+      "end": 474.8399963378906,
+      "text": "Because if G can predict school grades and school grades can predict conscientiousness you see how I can make a logical path that says"
+    },
+    {
+      "start": 475.44000244140625,
+      "end": 481.20001220703125,
+      "text": "Probably probably okay fine. I'll give you that right and therefore if G can somewhat predict and"
+    },
+    {
+      "start": 481.7200012207031,
+      "end": 484.7200012207031,
+      "text": "conscientiousness, they have a correlation necessarily"
+    },
+    {
+      "start": 485.239990234375,
+      "end": 490.8800048828125,
+      "text": "Like like it literally must yeah, maybe maybe because yeah, because if it wasn't so if they had no correlation"
+    },
+    {
+      "start": 490.8800048828125,
+      "end": 492.8800048828125,
+      "text": "Then you wouldn't be able to predict anything ever"
+    },
+    {
+      "start": 494.67999267578125,
+      "end": 499.0400085449219,
+      "text": "Okay, let me just tell you this I'm not as I'm thinking you're not necessarily disagree"
+    },
+    {
+      "start": 499.0400085449219,
+      "end": 501.0400085449219,
+      "text": "I'm telling you a statistical truth like I"
+    },
+    {
+      "start": 502.0400085449219,
+      "end": 505.1199951171875,
+      "text": "Argument but but go on right, right, right. Okay"
+    },
+    {
+      "start": 507.4800109863281,
+      "end": 511.8800048828125,
+      "text": "Let's say you're very smart and let's say you have very good school grades and so you derive from that"
+    },
+    {
+      "start": 512.5999755859375,
+      "end": 517.0399780273438,
+      "text": "That you you probably have a high G. Yeah, but let's say you're not very conscientious"
+    },
+    {
+      "start": 518,
+      "end": 524.5599975585938,
+      "text": "Okay, then you're not layer then the probability didn't work out for you. Just like right. I don't have a high G"
+    },
+    {
+      "start": 524.5599975585938,
+      "end": 529.5399780273438,
+      "text": "It doesn't mean you are good at everything. Maybe your s for a specifics subject is really low"
+    },
+    {
+      "start": 529.5399780273438,
+      "end": 536.7000122070312,
+      "text": "And so you do poorly in one thing an outlier does not mean that the model is wrong. That's why we use probabilities. Mm-hmm"
+    },
+    {
+      "start": 536.7000122070312,
+      "end": 541.6599731445312,
+      "text": "Okay, I'll agree if you actually because I I do think it's probably right. So therefore there's a correlation"
+    },
+    {
+      "start": 542.3400268554688,
+      "end": 545.4600219726562,
+      "text": "Okay, it sounds like you agree with me. No, I do. Okay, I do I do"
+    },
+    {
+      "start": 546.9400024414062,
+      "end": 549.6199951171875,
+      "text": "Right, no, okay, but that's interesting right? Yeah, because"
+    },
+    {
+      "start": 551.219970703125,
+      "end": 554.3400268554688,
+      "text": "What that means is that if you're if you're conscientious"
+    },
+    {
+      "start": 555.0999755859375,
+      "end": 558.02001953125,
+      "text": "If you're probably conscientious, you're probably"
+    },
+    {
+      "start": 558.5399780273438,
+      "end": 560.0599975585938,
+      "text": "high in G"
+    },
+    {
+      "start": 560.0599975585938,
+      "end": 568.2999877929688,
+      "text": "Yeah, and therefore there's some correlation between what you call or is that just because or is that just because we actually favor as a society"
+    },
+    {
+      "start": 568.3400268554688,
+      "end": 570.3400268554688,
+      "text": "highly conscientious people"
+    },
+    {
+      "start": 570.4600219726562,
+      "end": 571.9400024414062,
+      "text": "right"
+    },
+    {
+      "start": 571.9400024414062,
+      "end": 577.6199951171875,
+      "text": "Well, because because because think about this think about social success in in the world"
+    },
+    {
+      "start": 577.6199951171875,
+      "end": 582.0999755859375,
+      "text": "Yeah, your workplace your school, whatever you can measure it. However, you want actually, um"
+    },
+    {
+      "start": 583.0999755859375,
+      "end": 588.5,
+      "text": "Social success in in the world. Well, you say intelligence. It's like, okay, that's cool"
+    },
+    {
+      "start": 588.5800170898438,
+      "end": 596.4199829101562,
+      "text": "But then you got conscientiousness and so it could because conscientiousness is the second best predictor of school grades, right?"
+    },
+    {
+      "start": 596.4199829101562,
+      "end": 601.9000244140625,
+      "text": "So it's the first one intelligence. Okay, GG. I like G better. Okay. Mm-hmm"
+    },
+    {
+      "start": 602.739990234375,
+      "end": 604.739990234375,
+      "text": "Yeah, no, I do I do I do"
+    },
+    {
+      "start": 605.0999755859375,
+      "end": 611.8599853515625,
+      "text": "Dude because I think I like that better than intelligence because G gets right to the bottom of what you're doing"
+    },
+    {
+      "start": 611.8599853515625,
+      "end": 618.1400146484375,
+      "text": "So it doesn't say oh you're talented in math and he's talented in gym. So so we can't you know, no"
+    },
+    {
+      "start": 618.1400146484375,
+      "end": 620.5,
+      "text": "No, it's it's it's everyone has this"
+    },
+    {
+      "start": 621.780029296875,
+      "end": 623.97998046875,
+      "text": "So you can't put people up against each other"
+    },
+    {
+      "start": 626.4199829101562,
+      "end": 630.4400024414062,
+      "text": "Yeah, but I have a problem with the whole fast learning thing but we'll get into that finish your point, yeah"
+    },
+    {
+      "start": 631.4400024414062,
+      "end": 633.4400024414062,
+      "text": "Okay, so society"
+    },
+    {
+      "start": 633.47998046875,
+      "end": 634.52001953125,
+      "text": "rewards"
+    },
+    {
+      "start": 634.52001953125,
+      "end": 635.9199829101562,
+      "text": "highly smart"
+    },
+    {
+      "start": 635.9199829101562,
+      "end": 640.0399780273438,
+      "text": "Very hard-working people. So it's interesting to see half of that equation"
+    },
+    {
+      "start": 640.0399780273438,
+      "end": 646.239990234375,
+      "text": "How much of society actually just values conscientiousness and if they as a consequence say, oh you're conscientious"
+    },
+    {
+      "start": 646.760009765625,
+      "end": 651.7999877929688,
+      "text": "You you have you have a lot of six social success because workplace success"
+    },
+    {
+      "start": 651.7999877929688,
+      "end": 655.2000122070312,
+      "text": "Let's say because you're conscientious. They might attribute that to intelligence"
+    },
+    {
+      "start": 655,
+      "end": 660.960000038147,
+      "text": "It's just interesting to think about well, there's also a lot of other factors in social success though. That's right"
+    },
+    {
+      "start": 660.960000038147,
+      "end": 667.5200004577637,
+      "text": "That's like really a lot. No, that's right. Okay. Okay when I say this, I don't I I don't mean to say intelligence predicts 50% and"
+    },
+    {
+      "start": 668.4799995422363,
+      "end": 670.6800003051758,
+      "text": "conscientiousness predicts 40% I think it's like"
+    },
+    {
+      "start": 672,
+      "end": 678.1200008392334,
+      "text": "You know, I think it's 7-3. Yeah, it's not a lot. It's not okay like 90. Yeah. Yeah. Yeah. Sure"
+    },
+    {
+      "start": 678.1200008392334,
+      "end": 680.5200004577637,
+      "text": "A lot is unexplained. So that is true"
+    },
+    {
+      "start": 681.1599998474121,
+      "end": 683.1599998474121,
+      "text": "But again, it's interesting to think about"
+    },
+    {
+      "start": 683.3999996185303,
+      "end": 689.6800003051758,
+      "text": "Well, we think we think social success is intelligence, but but but if you're very conscientious and"
+    },
+    {
+      "start": 690.2400016784668,
+      "end": 694.4799995422363,
+      "text": "Like one thing you're gonna beat out a very smart person because you worked at it for 10 years"
+    },
+    {
+      "start": 694.4799995422363,
+      "end": 700.0800018310547,
+      "text": "Yes, and so you do and you so you get social success. So it's funny to think how people as a consequence think"
+    },
+    {
+      "start": 700.0800018310547,
+      "end": 706.0800018310547,
+      "text": "Oh, oh, he's really smart. We're oh, yeah, he's really smart. But it's is he I"
+    },
+    {
+      "start": 706.7999992370605,
+      "end": 712.560001373291,
+      "text": "Probably but he's also but he's probably very very conscientious and that's where you're attributing most of that"
+    },
+    {
+      "start": 712.560001373291,
+      "end": 717.5200004577637,
+      "text": "So it's silly to say it's very smart. Like that's what I mean. Like I think that I agree"
+    },
+    {
+      "start": 717.7200012207031,
+      "end": 722.2399978637695,
+      "text": "It's in the language that we use not in the like and it depends on what you're using it for"
+    },
+    {
+      "start": 722.7200012207031,
+      "end": 725.2399978637695,
+      "text": "Right. Yeah. What do you mean? Give me an example?"
+    },
+    {
+      "start": 726,
+      "end": 728.5199966430664,
+      "text": "Well, you know some people like to flaunt"
+    },
+    {
+      "start": 730.7200012207031,
+      "end": 735.4000015258789,
+      "text": "You know some people like I think Donald Trump actually just recently said he possesses an IQ of"
+    },
+    {
+      "start": 736.6800003051758,
+      "end": 738.6800003051758,
+      "text": "1168 it's probably"
+    },
+    {
+      "start": 739.4800033569336,
+      "end": 740.879997253418,
+      "text": "I"
+    },
+    {
+      "start": 740.879997253418,
+      "end": 742.879997253418,
+      "text": "Bet I bet it's lower. I"
+    },
+    {
+      "start": 743.2799987792969,
+      "end": 747.4800033569336,
+      "text": "Maybe just me. I'm not really sure. Yeah, okay, right"
+    },
+    {
+      "start": 749.1999969482422,
+      "end": 753.4000015258789,
+      "text": "But it depends on what you use it for if you're gonna say and I do think"
+    },
+    {
+      "start": 753.9199981689453,
+      "end": 758.9599990844727,
+      "text": "Psychometrically, you can't you can't get G and school grades independent"
+    },
+    {
+      "start": 760.1999969482422,
+      "end": 766,
+      "text": "Independent of conscientiousness because they are positively correlated. I'll give you that of course, but they're not right"
+    },
+    {
+      "start": 766,
+      "end": 771.7200012207031,
+      "text": "But they're not entirely correlated. And so it's interesting to think you can use it for certain things, right?"
+    },
+    {
+      "start": 772.3600006103516,
+      "end": 775.7200012207031,
+      "text": "school grades, um as if if you want to"
+    },
+    {
+      "start": 776.2399978637695,
+      "end": 780.2799987792969,
+      "text": "Actually, it's actually illegal to give IQ tests to to hire someone"
+    },
+    {
+      "start": 780.2799987792969,
+      "end": 786.2400054931641,
+      "text": "It should be it should be but what companies are doing are saying it's not an IQ. It's a cognitive assessment"
+    },
+    {
+      "start": 786.2400054931641,
+      "end": 789.7200012207031,
+      "text": "Oh my god, it's the same shit. Yeah"
+    },
+    {
+      "start": 790.2400054931641,
+      "end": 795.1600036621094,
+      "text": "How are you? See that to me is crazy. I'm never I'm not an advocate of"
+    },
+    {
+      "start": 796.6399993896484,
+      "end": 798.6399993896484,
+      "text": "Come in cuz cuz"
+    },
+    {
+      "start": 798.9600067138672,
+      "end": 801.6000061035156,
+      "text": "That's insane. That kind of surprises me about you"
+    },
+    {
+      "start": 802.3600006103516,
+      "end": 807.2799987792969,
+      "text": "Why wait that might be insulting but like I I kind of I feel like you would be the type of"
+    },
+    {
+      "start": 807.7200012207031,
+      "end": 811.1199951171875,
+      "text": "Employer to be like, yeah, like I just want a guy with hygiene like oh"
+    },
+    {
+      "start": 812.2400054931641,
+      "end": 814.2400054931641,
+      "text": "Here's a test. Here's a test like"
+    },
+    {
+      "start": 814.3600006103516,
+      "end": 820.8000030517578,
+      "text": "never comes back highest and at the core like does that's gonna impact my decision and then like whoever I like the most and"
+    },
+    {
+      "start": 821.1999969482422,
+      "end": 824.2799987792969,
+      "text": "Then I say like if you have to pick like the guy with the higher G"
+    },
+    {
+      "start": 826,
+      "end": 831.3600006103516,
+      "text": "No, because here's where it doesn't get independent. Here's where you have to have the other factors conscientiousness"
+    },
+    {
+      "start": 832,
+      "end": 834,
+      "text": "agreeableness like the ocean"
+    },
+    {
+      "start": 834.3200073242188,
+      "end": 837.9600067138672,
+      "text": "Right, you have a very very high IQ. This is a very stressful job"
+    },
+    {
+      "start": 839.1199951171875,
+      "end": 842.5200042724609,
+      "text": "Especially especially when when you're doing no, I'm playing when you're dealing with me"
+    },
+    {
+      "start": 844.6399993896484,
+      "end": 849.6000061035156,
+      "text": "This is a very stressful job, of course, of course very stressful job and you have to be very disagreeable"
+    },
+    {
+      "start": 849.6000061035156,
+      "end": 855.7599945068359,
+      "text": "Well, if you possess an IQ of 140, but you're very very agreeable and you're very very neurotic which can happen"
+    },
+    {
+      "start": 855.7599945068359,
+      "end": 857.0399932861328,
+      "text": "You're very very nervous"
+    },
+    {
+      "start": 857.0399932861328,
+      "end": 863.1999969482422,
+      "text": "I'm gonna pick what kind of IQ one like you're picking like the most like outlier people like what kind of IQ?"
+    },
+    {
+      "start": 863.3200073242188,
+      "end": 868.7599945068359,
+      "text": "140s are like fine fine one fit. Let's go 115. Okay, let's go one. Okay. Okay, I"
+    },
+    {
+      "start": 869.2799987792969,
+      "end": 874.3999938964844,
+      "text": "Fuck with that. Yeah, I mean it's average. I think that's the average. Well, it's above average"
+    },
+    {
+      "start": 874.8399963378906,
+      "end": 880.3999938964844,
+      "text": "Well, it's above average, but I think it's the average IQ of a university graduate. Okay, it's not far from that"
+    },
+    {
+      "start": 880.3999938964844,
+      "end": 884.0399932861328,
+      "text": "Yeah, it's like less than a standard of you. It's like one standard deviation away. That's right. That's right. That's right"
+    },
+    {
+      "start": 884.2400054931641,
+      "end": 886.6000061035156,
+      "text": "That's right, and so let's say you have an IQ of 115"
+    },
+    {
+      "start": 886.6000061035156,
+      "end": 891,
+      "text": "Yeah, and the the other guy has an IQ of 120 120"
+    },
+    {
+      "start": 891.0399932861328,
+      "end": 897.8000030517578,
+      "text": "But the 120 guy is very very neurotic and this is a very stressful job. I'm not gonna pick though, you know the 120"
+    },
+    {
+      "start": 898.8000030517578,
+      "end": 901.0599975585938,
+      "text": "First off. I don't actually think you should have"
+    },
+    {
+      "start": 902.0800018310547,
+      "end": 908.6000061035156,
+      "text": "Intelligent intelligence smart like you know their intelligence. I don't believe in that but assuming you do I still wouldn't pick"
+    },
+    {
+      "start": 908.6000061035156,
+      "end": 915.7999877929688,
+      "text": "You know, I I think anyone still wouldn't pick the smart guy just because he he's smarter by but although I'd although"
+    },
+    {
+      "start": 915.9599914550781,
+      "end": 919.8399963378906,
+      "text": "Those points do matter. I think it's really silly though to like value"
+    },
+    {
+      "start": 920.6000061035156,
+      "end": 926.5599975585938,
+      "text": "Like some manner of like general intelligence like I think that's really silly"
+    },
+    {
+      "start": 927.5599975585938,
+      "end": 933.9599914550781,
+      "text": "Like like, okay. Here's my question for you, right? Yeah, so we had a lot of talks at the top of Burnside about how like"
+    },
+    {
+      "start": 934.6400146484375,
+      "end": 941.9599914550781,
+      "text": "How how if intelligence is hereditary right members you remember yeah, and so we we looked it up and the conclusion was"
+    },
+    {
+      "start": 942.760009765625,
+      "end": 946.6799926757812,
+      "text": "More or less when you're a child. It's very"
+    },
+    {
+      "start": 947.9599914550781,
+      "end": 953.1199951171875,
+      "text": "Very learned and when you get older, I don't know how this I still don't understand how this works"
+    },
+    {
+      "start": 953.1199951171875,
+      "end": 957.6000061035156,
+      "text": "But like when you as you get older effectively when you go when you become an adult when you're like 25"
+    },
+    {
+      "start": 958.239990234375,
+      "end": 960.239990234375,
+      "text": "You 25. Yeah"
+    },
+    {
+      "start": 960.3999938964844,
+      "end": 962.3999938964844,
+      "text": "Yeah, your intelligence is 80%"
+    },
+    {
+      "start": 963.0400085449219,
+      "end": 966.8399963378906,
+      "text": "Hereditary and 20% like learned, right? I"
+    },
+    {
+      "start": 967.6400146484375,
+      "end": 973.0400085449219,
+      "text": "Think that's kind of weird. Whatever like that's that's what that's what the internet decided. Yeah, I don't think so either"
+    },
+    {
+      "start": 973.0400085449219,
+      "end": 975.0400085449219,
+      "text": "what I'm kind of saying is is"
+    },
+    {
+      "start": 975.6400146484375,
+      "end": 981.7999877929688,
+      "text": "If that is the case like that doesn't mean that there is a component you can improve 20 of your intelligence, right?"
+    },
+    {
+      "start": 981.7999877929688,
+      "end": 986.6400146484375,
+      "text": "Yeah by being around the right people right and so therefore this this this like"
+    },
+    {
+      "start": 986.6400146484375,
+      "end": 994.2799987792969,
+      "text": "Because of what I feel when I think of these tests that are like all-encompassing like Jesus, but literally supposed to be your general intelligence"
+    },
+    {
+      "start": 994.2799987792969,
+      "end": 1000.4800109863281,
+      "text": "Yeah, like it's supposed to go not obviously not for everything but like as a general manner. It's was to underlie everything that you do, right?"
+    },
+    {
+      "start": 1001.6799926757812,
+      "end": 1006.6400146484375,
+      "text": "That feels temporally like locked as well. Like it feels like something you cannot get rid of"
+    },
+    {
+      "start": 1007.2000122070312,
+      "end": 1011.5599975585938,
+      "text": "If you can change G though, if you can change G in any way"
+    },
+    {
+      "start": 1011.5599975585938,
+      "end": 1013.5599975585938,
+      "text": "Then like I feel like the whole thing breaks"
+    },
+    {
+      "start": 1013.5599975585938,
+      "end": 1019.7200012207031,
+      "text": "I don't know if you if you see where I'm coming from because like I I just I just don't get it"
+    },
+    {
+      "start": 1019.7200012207031,
+      "end": 1021.3999938964844,
+      "text": "You know, I mean like I don't"
+    },
+    {
+      "start": 1021.3999938964844,
+      "end": 1022.4400024414062,
+      "text": "Mm-hmm great"
+    },
+    {
+      "start": 1022.4400024414062,
+      "end": 1028.5599975585938,
+      "text": "Like you have this even even if we believe in it's like one intelligence thing like if you can change it then effectively you have"
+    },
+    {
+      "start": 1030.6400146484375,
+      "end": 1034.6799926757812,
+      "text": "What do you mean by change well like if you can get better if you can get more intelligent"
+    },
+    {
+      "start": 1034.6799926757812,
+      "end": 1036.6799926757812,
+      "text": "You can get more intelligent, right?"
+    },
+    {
+      "start": 1037.3599853515625,
+      "end": 1042,
+      "text": "What do you mean by change well like if you can get better if you can get more intelligent, oh, I see"
+    },
+    {
+      "start": 1042,
+      "end": 1042.9599914550781,
+      "text": "Okay, you can improve G"
+    },
+    {
+      "start": 1042.9599914550781,
+      "end": 1043.1600036621094,
+      "text": "Yeah"
+    },
+    {
+      "start": 1043.1600036621094,
+      "end": 1045.5199890136719,
+      "text": "I'm extent no matter what it might be right like"
+    },
+    {
+      "start": 1045.760009765625,
+      "end": 1050.1600036621094,
+      "text": "You live many different lives as a human like as in that's right as in you"
+    },
+    {
+      "start": 1050.3200073242188,
+      "end": 1054.8800048828125,
+      "text": "Occupy so many different tasks and for 10 years you do something and then you completely switch careers"
+    },
+    {
+      "start": 1055.1600036621094,
+      "end": 1059.6000061035156,
+      "text": "And then you do something else 20 years later and you're doing something that you never would have imagined"
+    },
+    {
+      "start": 1059.6000061035156,
+      "end": 1064,
+      "text": "Mm-hmm. Oh, that's my physics prof from last semester from first semester"
+    },
+    {
+      "start": 1064.239990234375,
+      "end": 1069.6400146484375,
+      "text": "Who that woman over there in the striped, oh, yeah, like yeah, it was really bad"
+    },
+    {
+      "start": 1070.3200073242188,
+      "end": 1073.5599975585938,
+      "text": "She was the first ever physics 101 class to be curved"
+    },
+    {
+      "start": 1074.3999938964844,
+      "end": 1078.9200134277344,
+      "text": "She could like 15 points the midterm. So what everyone just everyone did really bad"
+    },
+    {
+      "start": 1078.9599914550781,
+      "end": 1085.5599975585938,
+      "text": "So everyone just gets 15% higher three points and the average was still like a 65. It was it was really horrendous"
+    },
+    {
+      "start": 1087.0400085449219,
+      "end": 1092.6000061035156,
+      "text": "Well, I mean at least you got the 15 points up well, yes something the English department never dares do does"
+    },
+    {
+      "start": 1092.8399963378906,
+      "end": 1096.6799926757812,
+      "text": "Yeah, oh guess what? I have a test that I have to recognize the text. Oh"
+    },
+    {
+      "start": 1097.3999938964844,
+      "end": 1101.4800109863281,
+      "text": "Yeah, that's gonna be so well, but that's philosophy. So I"
+    },
+    {
+      "start": 1102.239990234375,
+      "end": 1106.0400085449219,
+      "text": "Guess I guess it is I located right cuz cuz you could associate. I feel like it's"
+    },
+    {
+      "start": 1108.3999938964844,
+      "end": 1114.6400146484375,
+      "text": "Right then remember the name of the text, okay, that's hard. It's like really so no, no, that's hard regardless regardless"
+    },
+    {
+      "start": 1114.6400146484375,
+      "end": 1117.5199890136719,
+      "text": "Oh, I hate I just wanted to tell you I relate to you now officially"
+    },
+    {
+      "start": 1118.0799865722656,
+      "end": 1122.4800109863281,
+      "text": "But what I was saying was we live different lives so it's ten years ago"
+    },
+    {
+      "start": 1123.0799865722656,
+      "end": 1128.239990234375,
+      "text": "Yeah, your performance in a specific task was whatever and then you got better G like I"
+    },
+    {
+      "start": 1129.5199890136719,
+      "end": 1132.2000122070312,
+      "text": "Don't know and then you got better. I don't I don't even know what I'm trying to say"
+    },
+    {
+      "start": 1132.2000122070312,
+      "end": 1133.6000061035156,
+      "text": "It just feels wrong to me. No"
+    },
+    {
+      "start": 1133.6000061035156,
+      "end": 1136,
+      "text": "No, if it feels wrong because you could change it, right?"
+    },
+    {
+      "start": 1136,
+      "end": 1137.239990234375,
+      "text": "It's what I'm getting like, yeah"
+    },
+    {
+      "start": 1137.239990234375,
+      "end": 1140.7999877929688,
+      "text": "Like this G feels like kind of like the end all be all thing that it's like this is your IQ"
+    },
+    {
+      "start": 1141.0799865722656,
+      "end": 1144.4400024414062,
+      "text": "Pretty good, but it became and you're kind of like fucked and it's kind of it is what it is"
+    },
+    {
+      "start": 1144.4400024414062,
+      "end": 1146.6000061035156,
+      "text": "Because it's like we're we're taking intelligence tests"
+    },
+    {
+      "start": 1146.6000061035156,
+      "end": 1152.3200073242188,
+      "text": "We're onboarding you as like our employee and it's like oh, yeah, but like this is like your capacity it right, right"
+    },
+    {
+      "start": 1152.5599975585938,
+      "end": 1157.760009765625,
+      "text": "intelligence tests feel like a measurement of capacity how much you can do in your life and I"
+    },
+    {
+      "start": 1158.3200073242188,
+      "end": 1164.239990234375,
+      "text": "Hate that because I don't not even in like a sense of like hope but genuinely in a sense of like I just don't think"
+    },
+    {
+      "start": 1164.239990234375,
+      "end": 1168.239990234375,
+      "text": "That's how humans work. None of the humans in my life have like reached a cap"
+    },
+    {
+      "start": 1169.8400268554688,
+      "end": 1171.719970703125,
+      "text": "Right like like"
+    },
+    {
+      "start": 1171.719970703125,
+      "end": 1175.9600219726562,
+      "text": "It's such a weird way to think about like intelligence, you know, I mean like yeah"
+    },
+    {
+      "start": 1175.9600219726562,
+      "end": 1181.7999877929688,
+      "text": "Your capacity to reason to think to be fluid like when has that ever like stayed the same?"
+    },
+    {
+      "start": 1181.7999877929688,
+      "end": 1183.4400024414062,
+      "text": "It doesn't even it can get better"
+    },
+    {
+      "start": 1183.4400024414062,
+      "end": 1184,
+      "text": "It can get worse"
+    },
+    {
+      "start": 1184,
+      "end": 1185.4000244140625,
+      "text": "But like in general like that's right"
+    },
+    {
+      "start": 1185.4000244140625,
+      "end": 1189.0800170898438,
+      "text": "It just always is changing the way you think about the world the references that you bring up"
+    },
+    {
+      "start": 1189.0800170898438,
+      "end": 1193.8400268554688,
+      "text": "What's in your head how long you're working memory is like all of these things like mm-hmm"
+    },
+    {
+      "start": 1193.8400268554688,
+      "end": 1199.760009765625,
+      "text": "It changes so much within your life and like you'll prioritize so many different aspects of it that the other ones will go down"
+    },
+    {
+      "start": 1199.9199829101562,
+      "end": 1203.7999877929688,
+      "text": "That it's just like yeah, even if there is a G like in real life"
+    },
+    {
+      "start": 1203.7999877929688,
+      "end": 1209.8400268554688,
+      "text": "Yeah, who really cares cuz like there's a point like if G like I feel like it's not a good way"
+    },
+    {
+      "start": 1209.8400268554688,
+      "end": 1214.0800170898438,
+      "text": "It factors like 5% of everything that you do. I agree. You know what I mean?"
+    },
+    {
+      "start": 1214.0800170898438,
+      "end": 1220.1599731445312,
+      "text": "I agree, but it's like thus like we have more writing things to focus on right? Well, I agree. I actually agree. I"
+    },
+    {
+      "start": 1220.9600219726562,
+      "end": 1224.280029296875,
+      "text": "Do agree, but then you think 5% will I isn't much?"
+    },
+    {
+      "start": 1224.3599853515625,
+      "end": 1227.719970703125,
+      "text": "Yeah, but then you look but then you look at other things that psychology predicts"
+    },
+    {
+      "start": 1227.719970703125,
+      "end": 1229.719970703125,
+      "text": "Let's say and then you realize oh my god"
+    },
+    {
+      "start": 1230.1199951171875,
+      "end": 1235.8400268554688,
+      "text": "The most, you know, predictive things. Let's say all fall under 5% like what?"
+    },
+    {
+      "start": 1236.8800048828125,
+      "end": 1238.1599731445312,
+      "text": "um"
+    },
+    {
+      "start": 1238.1599731445312,
+      "end": 1240.0800170898438,
+      "text": "Hit me"
+    },
+    {
+      "start": 1240.0800170898438,
+      "end": 1242.0800170898438,
+      "text": "What is it? What is it? Um"
+    },
+    {
+      "start": 1243.9199829101562,
+      "end": 1250.97998046875,
+      "text": "First off correlation between G and um high school grades, let's say you're just correlating G again"
+    },
+    {
+      "start": 1251.3200073242188,
+      "end": 1257.5999755859375,
+      "text": "No, right, right, right. Yeah, but you could say that you could say it's only 5% of what actually mattered throughout your high school"
+    },
+    {
+      "start": 1257.719970703125,
+      "end": 1261.7999877929688,
+      "text": "Which I agree with okay, because good friends, um, maybe you had bad teachers"
+    },
+    {
+      "start": 1261.7999877929688,
+      "end": 1266.239990234375,
+      "text": "Yeah, maybe you had teachers who just spoke in English to you, even though they should have been teaching in French"
+    },
+    {
+      "start": 1267.1599731445312,
+      "end": 1269.8800048828125,
+      "text": "It couldn't be me. That's so funny. Couldn't be me"
+    },
+    {
+      "start": 1272.5599975585938,
+      "end": 1278.6400146484375,
+      "text": "Yeah, oh we do have to get into the elections, okay, oh my god, oh my gosh"
+    },
+    {
+      "start": 1280.52001953125,
+      "end": 1282.4000244140625,
+      "text": "Right, right"
+    },
+    {
+      "start": 1282.4000244140625,
+      "end": 1286.719970703125,
+      "text": "Okay, so what other what other thing what does psychology no, let's search it up. Yeah"
+    },
+    {
+      "start": 1286.719970703125,
+      "end": 1288.8800048828125,
+      "text": "Yeah, let's search it up cuz I think you're wrong"
+    },
+    {
+      "start": 1288.8800048828125,
+      "end": 1293.6400146484375,
+      "text": "And I think there are things that psychology I think saying there are nothing that psychology predicts as more than 5%"
+    },
+    {
+      "start": 1293.7999877929688,
+      "end": 1299.9600219726562,
+      "text": "Correlative is like a silly you're gonna be shocked. No. No, I I'm like, I'm sure there's something that is predicted"
+    },
+    {
+      "start": 1300.280029296875,
+      "end": 1307.6400146484375,
+      "text": "What do I search up? I don't know. Um, what is the most predictive correlation psychology? Sure. What is the most like?"
+    },
+    {
+      "start": 1308.4000244140625,
+      "end": 1310.4000244140625,
+      "text": "the largest"
+    },
+    {
+      "start": 1310,
+      "end": 1315.7600002288818,
+      "text": "perhaps correlation in psychology in popular psychology what is the most what"
+    },
+    {
+      "start": 1315.7600002288818,
+      "end": 1319.1999998092651,
+      "text": "is the most sorry what what is the largest what is the largest correlation"
+    },
+    {
+      "start": 1319.1999998092651,
+      "end": 1325.920000076294,
+      "text": "in popular psychology I feel like it's gonna be like it's gonna be a lot of"
+    },
+    {
+      "start": 1325.920000076294,
+      "end": 1329.8799991607666,
+      "text": "things that we're gonna write off like yeah that makes sense because of this"
+    },
+    {
+      "start": 1329.8799991607666,
+      "end": 1341.2199993133545,
+      "text": "and like that makes sense like I don't know where the lines sorry okay the"
+    },
+    {
+      "start": 1341.2199993133545,
+      "end": 1344.4599990844727,
+      "text": "largest and most robustly I am actually interested large-scale correlations in"
+    },
+    {
+      "start": 1344.4599990844727,
+      "end": 1348.599998474121,
+      "text": "psychology typically involve cognitive ability and job or academic performance"
+    },
+    {
+      "start": 1348.599998474121,
+      "end": 1352.2400016784668,
+      "text": "with the core right that's the highest correlation hovering around 50 to 60"
+    },
+    {
+      "start": 1352.2400016784668,
+      "end": 1357.7400016784668,
+      "text": "percent and by the way this field actually was dead for a while because"
+    },
+    {
+      "start": 1357.7400016784668,
+      "end": 1360.7799987792969,
+      "text": "everyone was asking the same question you were because we killed it yeah you"
+    },
+    {
+      "start": 1360.7799987792969,
+      "end": 1365.5400009155273,
+      "text": "killed you people we don't like positive psychology that's right yeah and then"
+    },
+    {
+      "start": 1365.5400009155273,
+      "end": 1368.2599983215332,
+      "text": "and then and then the other psychologists were thinking wait we will"
+    },
+    {
+      "start": 1368.2599983215332,
+      "end": 1372.2999992370605,
+      "text": "you know it's like literally a large correlation as big as the height between"
+    },
+    {
+      "start": 1372.2999992370605,
+      "end": 1380.9400024414062,
+      "text": "parents and adult children that's insane that's really poor like wow I might be"
+    },
+    {
+      "start": 1380.9400024414062,
+      "end": 1388.379997253418,
+      "text": "the worst like ever it's fine it's fine Wow no but but that's what I mean well"
+    },
+    {
+      "start": 1388.379997253418,
+      "end": 1392.379997253418,
+      "text": "it's only this much um you're surely there's other things in psychology that"
+    },
+    {
+      "start": 1392.379997253418,
+      "end": 1396.7799987792969,
+      "text": "are more predictive and so we should just entirely dismiss that sorry guys no"
+    },
+    {
+      "start": 1396.7799987792969,
+      "end": 1402.2600021362305,
+      "text": "actually as it turns out it's the most predictive thing and so if you're gonna"
+    },
+    {
+      "start": 1402.2600021362305,
+      "end": 1411.379997253418,
+      "text": "and you can't disagree and you can do no no I must this is a really sad for"
+    },
+    {
+      "start": 1411.379997253418,
+      "end": 1418.9400024414062,
+      "text": "those who think that you can grow well it's tough it's no but I do agree if you"
+    },
+    {
+      "start": 1418.9400024414062,
+      "end": 1424.2200012207031,
+      "text": "yeah like I agree if everything you said but people should know that if you're"
+    },
+    {
+      "start": 1424.2200012207031,
+      "end": 1427.4199981689453,
+      "text": "going to dismiss that and you've rightly could and I understand why if you're"
+    },
+    {
+      "start": 1427.4199981689453,
+      "end": 1431.2200012207031,
+      "text": "going to dismiss that you're gonna have to dismiss everything you're literally"
+    },
+    {
+      "start": 1431.2200012207031,
+      "end": 1434.9800033569336,
+      "text": "gonna have to dismiss the entire field of psychology new framework new"
+    },
+    {
+      "start": 1434.9800033569336,
+      "end": 1439.6999969482422,
+      "text": "framework yep not that it doesn't matter but rather that we shouldn't care I"
+    },
+    {
+      "start": 1439.6999969482422,
+      "end": 1444.1000061035156,
+      "text": "agree because I do again I still may actually yeah actually I still think"
+    },
+    {
+      "start": 1444.1000061035156,
+      "end": 1446.979995727539,
+      "text": "most of what I said the spirit of what I said I do agree with that because like"
+    },
+    {
+      "start": 1446.979995727539,
+      "end": 1449.8999938964844,
+      "text": "low-key like it's not that we should hear it obviously but like what I'm"
+    },
+    {
+      "start": 1449.8999938964844,
+      "end": 1454.1000061035156,
+      "text": "saying is like again it's not like we reach our capacity at any point in our"
+    },
+    {
+      "start": 1454.1000061035156,
+      "end": 1456.7799987792969,
+      "text": "real lives you know what I mean like you're never gonna reach your"
+    },
+    {
+      "start": 1456.7799987792969,
+      "end": 1460.1799926757812,
+      "text": "intelligence capacity and like even if you're like getting diminishing returns"
+    },
+    {
+      "start": 1460.1799926757812,
+      "end": 1463.3399963378906,
+      "text": "throughout the rest of your life like you're not gonna notice that transition"
+    },
+    {
+      "start": 1463.3399963378906,
+      "end": 1466.5399932861328,
+      "text": "like that much because it's like you know I mean like when you're old like"
+    },
+    {
+      "start": 1466.5399932861328,
+      "end": 1470.7799987792969,
+      "text": "you didn't realize like when you got old yeah like you just got old like in the"
+    },
+    {
+      "start": 1470.7799987792969,
+      "end": 1474.5800018310547,
+      "text": "phases true and so it's kind of like yeah like you got old but your"
+    },
+    {
+      "start": 1474.5800018310547,
+      "end": 1478.740005493164,
+      "text": "intelligence is increasing slower now like okay right like that's just a phase"
+    },
+    {
+      "start": 1478.740005493164,
+      "end": 1482.1000061035156,
+      "text": "of life right and that's kind of part of the human condition is like accepting"
+    },
+    {
+      "start": 1482.1000061035156,
+      "end": 1485.6199951171875,
+      "text": "that things will move slower as you get older yes and you'll learn less as you"
+    },
+    {
+      "start": 1485.6199951171875,
+      "end": 1489.6999969482422,
+      "text": "get older and like you'll learn less fast as you get older true etc etc so true"
+    },
+    {
+      "start": 1489.6999969482422,
+      "end": 1494.2200012207031,
+      "text": "and so like yeah yeah yeah so so this is why we maintain that it is not okay"
+    },
+    {
+      "start": 1494.2200012207031,
+      "end": 1498.4600067138672,
+      "text": "to use intelligence has to hire people yes because that's right I understand"
+    },
+    {
+      "start": 1498.4600067138672,
+      "end": 1502.6199951171875,
+      "text": "your point more now actually that's right right now I like it I like it I"
+    },
+    {
+      "start": 1502.6199951171875,
+      "end": 1509.5800018310547,
+      "text": "know like yours too okay um let me just add on please which is yeah it does"
+    },
+    {
+      "start": 1509.5800018310547,
+      "end": 1515.9199981689453,
+      "text": "change and this only assumes by the way that everything in your life is going"
+    },
+    {
+      "start": 1515.9199981689453,
+      "end": 1520.1199951171875,
+      "text": "good right so let's say so that's the other 50% right because it's a"
+    },
+    {
+      "start": 1520.1199951171875,
+      "end": 1523.3600006103516,
+      "text": "correlation of like oh I didn't even think of that right right there's like"
+    },
+    {
+      "start": 1523.3600006103516,
+      "end": 1528,
+      "text": "it there's factors but like yeah but even that oh yeah yeah and they're"
+    },
+    {
+      "start": 1528,
+      "end": 1531.3200073242188,
+      "text": "positively correlated yeah right because if you come from a very if you're you"
+    },
+    {
+      "start": 1531.3200073242188,
+      "end": 1534.1600036621094,
+      "text": "know if you're born in a very poor place and you and you're really getting food"
+    },
+    {
+      "start": 1534.1600036621094,
+      "end": 1537.520004272461,
+      "text": "on the table might get cooked yeah I don't think your IQ is gonna go up"
+    },
+    {
+      "start": 1537.520004272461,
+      "end": 1541.8399963378906,
+      "text": "unfortunately yeah you know it'll go up it just perhaps it won't come out in"
+    },
+    {
+      "start": 1541.8399963378906,
+      "end": 1546.0399932861328,
+      "text": "social success or like academic success either you know what I mean okay fair"
+    },
+    {
+      "start": 1546.0399932861328,
+      "end": 1550.3600006103516,
+      "text": "enough like you might still have it but it just does not be like come out"
+    },
+    {
+      "start": 1550.3600006103516,
+      "end": 1554.240005493164,
+      "text": "because you have to work or like yeah it probably won't go up as much yeah yeah"
+    },
+    {
+      "start": 1554.240005493164,
+      "end": 1556.6399993896484,
+      "text": "that's I think it'll still go up I think if you're smart oh yeah you'll probably"
+    },
+    {
+      "start": 1556.6399993896484,
+      "end": 1559.1799926757812,
+      "text": "find ways to make yourself smarter that's true that's like I feel like a"
+    },
+    {
+      "start": 1559.1799926757812,
+      "end": 1562.3999938964844,
+      "text": "lot of which is actually pretty which is actually one of the hallmarks of it by"
+    },
+    {
+      "start": 1562.3999938964844,
+      "end": 1566.3999938964844,
+      "text": "the way I feel like a lot of broke kids read like you know what I mean yeah like"
+    },
+    {
+      "start": 1566.3999938964844,
+      "end": 1570.2799987792969,
+      "text": "yeah the ones that the ones that are smart if they yeah if we want to use"
+    },
+    {
+      "start": 1570.2799987792969,
+      "end": 1575.0799865722656,
+      "text": "yeah it's so funny you say that the former u.s. sorry this is random but on"
+    },
+    {
+      "start": 1575.0799865722656,
+      "end": 1581.7999877929688,
+      "text": "the former u.s. secretary of the United States was the former u.s. let me let me"
+    },
+    {
+      "start": 1581.7999877929688,
+      "end": 1585.4800109863281,
+      "text": "finish wait what is that though uh I don't think that's a real thing no it is"
+    },
+    {
+      "start": 1585.4800109863281,
+      "end": 1592.9200134277344,
+      "text": "it is you mean the interior like like like the secretary of u.s. I sure is a"
+    },
+    {
+      "start": 1592.9200134277344,
+      "end": 1599.8399963378906,
+      "text": "famous secretary of what though there's like 13 secretaries no it's just u.s."
+    },
+    {
+      "start": 1600.3599853515625,
+      "end": 1605.0400085449219,
+      "text": "secretary of state oh sorry sorry sorry my bad anyways former u.s. secretary of"
+    },
+    {
+      "start": 1605.0400085449219,
+      "end": 1610.1199951171875,
+      "text": "state Condoleezza Rice who was good she's black and she under whose"
+    },
+    {
+      "start": 1610.1199951171875,
+      "end": 1620.5199890136719,
+      "text": "administration Bush okay which one the the second one okay yeah and well what's"
+    },
+    {
+      "start": 1620.5199890136719,
+      "end": 1629.7200012207031,
+      "text": "that Herbert Wells yeah and yeah and she's talking about she I she's a"
+    },
+    {
+      "start": 1629.7200012207031,
+      "end": 1637.9200134277344,
+      "text": "Republican but that's fine I do I do tend to be very bipartisan right like I"
+    },
+    {
+      "start": 1637.9200134277344,
+      "end": 1642.6799926757812,
+      "text": "do like to get ideas from both sides yeah and I think everyone should I think"
+    },
+    {
+      "start": 1642.6799926757812,
+      "end": 1648.3599853515625,
+      "text": "we should too you know because first off guys this is for future us in ten years"
+    },
+    {
+      "start": 1648.3599853515625,
+      "end": 1652.5199890136719,
+      "text": "if you're gonna disagree with someone it's cool to disagree it's cool to"
+    },
+    {
+      "start": 1652.5199890136719,
+      "end": 1656.0799865722656,
+      "text": "disagree with someone who's on the same aisle as you so to speak but it's really"
+    },
+    {
+      "start": 1656.0799865722656,
+      "end": 1659.4400024414062,
+      "text": "valuable if you disagree with someone who's completely on the other side wait"
+    },
+    {
+      "start": 1659.4400024414062,
+      "end": 1663.1600036621094,
+      "text": "what do you mean we do that all the time right we're right and we should"
+    },
+    {
+      "start": 1663.1600036621094,
+      "end": 1666.6000061035156,
+      "text": "continue doing that we should continue disagreeing with Republicans if you're"
+    },
+    {
+      "start": 1666.6000061035156,
+      "end": 1670.1199951171875,
+      "text": "done with what like Republicans if you're a Democrat yeah because what else"
+    },
+    {
+      "start": 1670.1199951171875,
+      "end": 1674,
+      "text": "do you have to look obviously if you can't disagree you know we're not gonna"
+    },
+    {
+      "start": 1674,
+      "end": 1678.1199951171875,
+      "text": "listen to you it's like no guys you got to listen to it and this goes for both"
+    },
+    {
+      "start": 1678.1199951171875,
+      "end": 1681.3599853515625,
+      "text": "this goes for everyone you got to listen to people and that's how and that's how"
+    },
+    {
+      "start": 1681.3599853515625,
+      "end": 1687.2799987792969,
+      "text": "we maintain John Stuart Mill I don't know if you've read On Liberty no I have"
+    },
+    {
+      "start": 1687.2799987792969,
+      "end": 1691.3599853515625,
+      "text": "not yeah it's just it's literally that okay congratulations but we should be in"
+    },
+    {
+      "start": 1691.3599853515625,
+      "end": 1696.3999938964844,
+      "text": "continual dialogue right yeah well this happens well we think this we think that"
+    },
+    {
+      "start": 1696.3999938964844,
+      "end": 1700.2799987792969,
+      "text": "well what's the best course of action we don't know yeah let's find out together"
+    },
+    {
+      "start": 1700.2799987792969,
+      "end": 1708.1600036621094,
+      "text": "through mutual disagreement okay what was I say oh yeah Condoleezza Rice former"
+    },
+    {
+      "start": 1708.1600036621094,
+      "end": 1715.3599853515625,
+      "text": "US Secretary of State served under Bush and she served under the the World Trade"
+    },
+    {
+      "start": 1715.3599853515625,
+      "end": 1720.2799987792969,
+      "text": "Tower yeah attacks and anyways she's actually she actually has a PhD in"
+    },
+    {
+      "start": 1720.2799987792969,
+      "end": 1727.3999938964844,
+      "text": "political science focusing on the Soviet on the communist state of Czech of the"
+    },
+    {
+      "start": 1727.3999938964844,
+      "end": 1733,
+      "text": "Czech Republic okay and she speaks fluent Russian okay I think that's insane why"
+    },
+    {
+      "start": 1733,
+      "end": 1738.0799865722656,
+      "text": "is that insane because you know to go up in it's fair to say that no one"
+    },
+    {
+      "start": 1738.0799865722656,
+      "end": 1742.3599853515625,
+      "text": "in I tell me because you're American how much people do you think speak Russian"
+    },
+    {
+      "start": 1742.3599853515625,
+      "end": 1749.2000122070312,
+      "text": "and American South not a lot right in America period in America period I just"
+    },
+    {
+      "start": 1749.2000122070312,
+      "end": 1753.3200073242188,
+      "text": "think it's so cool yeah I think it's awesome you know to do that and it it"
+    },
+    {
+      "start": 1753.3200073242188,
+      "end": 1758.3599853515625,
+      "text": "tells you that no IQ is in every like that that's a good story oh wait I don't"
+    },
+    {
+      "start": 1758.3599853515625,
+      "end": 1764.7200012207031,
+      "text": "care how you connected those maybe my G isn't high enough but I don't know stop"
+    },
+    {
+      "start": 1765.6000061035156,
+      "end": 1772.1199951171875,
+      "text": "stop well because even even then you know intelligence is you could say you"
+    },
+    {
+      "start": 1772.1199951171875,
+      "end": 1778.7200012207031,
+      "text": "could say well you you're very high in G okay cool that means nothing because"
+    },
+    {
+      "start": 1778.7200012207031,
+      "end": 1781.9200134277344,
+      "text": "because maybe it's your circumstances you speak of Russian as an American and"
+    },
+    {
+      "start": 1781.9200134277344,
+      "end": 1790.3999938964844,
+      "text": "suddenly Ryan loves you yes um no I just think it's cool how you how you you know"
+    },
+    {
+      "start": 1790.3999938964844,
+      "end": 1794.5199890136719,
+      "text": "you could define circumstances and she talked about in her interview everyone"
+    },
+    {
+      "start": 1794.5199890136719,
+      "end": 1797.9599914550781,
+      "text": "saying she didn't think she could speak you know Russian because she's black"
+    },
+    {
+      "start": 1797.9599914550781,
+      "end": 1804.7200012207031,
+      "text": "it's like it's insane and so to you know trans let's say transcend your your"
+    },
+    {
+      "start": 1804.7200012207031,
+      "end": 1809.4800109863281,
+      "text": "yeah you're so cool what you beat the stereotypes you beat the stereotypes"
+    },
+    {
+      "start": 1809.4800109863281,
+      "end": 1815.1199951171875,
+      "text": "yeah oh yeah you beat the stereotypes I think it's so cool yeah yeah so I think"
+    },
+    {
+      "start": 1815.1199951171875,
+      "end": 1818.239990234375,
+      "text": "we got the so you're saying the emphasis is that she's black and she speaks"
+    },
+    {
+      "start": 1818.239990234375,
+      "end": 1822.719970703125,
+      "text": "Russian or like like what is your what is your what is what is particularly"
+    },
+    {
+      "start": 1822.719970703125,
+      "end": 1827.760009765625,
+      "text": "telling to you about the story her upbringing it was her upbringing in the"
+    },
+    {
+      "start": 1827.760009765625,
+      "end": 1833.8800048828125,
+      "text": "interview she said um her school her school was good actually her her"
+    },
+    {
+      "start": 1833.8800048828125,
+      "end": 1838.9600219726562,
+      "text": "education was good but the way that they got treated in in Birmingham one of the"
+    },
+    {
+      "start": 1838.9600219726562,
+      "end": 1843.760009765625,
+      "text": "most racist cities over in Alabama Birmingham and so that's really you know"
+    },
+    {
+      "start": 1843.760009765625,
+      "end": 1848.9600219726562,
+      "text": "no that's not fun that's not fun but you know it's really funny because she said"
+    },
+    {
+      "start": 1848.9600219726562,
+      "end": 1853.3599853515625,
+      "text": "something that struck me which is um everyone told her she could be president"
+    },
+    {
+      "start": 1853.3599853515625,
+      "end": 1860.47998046875,
+      "text": "of the United States but she couldn't go to a hamburger hamburger restaurant"
+    },
+    {
+      "start": 1860.47998046875,
+      "end": 1865,
+      "text": "because she was black so you know it's really interesting old is this woman"
+    },
+    {
+      "start": 1865,
+      "end": 1870.47998046875,
+      "text": "watch her she's she's she's she's older oh my gosh oh I guess this is like 20"
+    },
+    {
+      "start": 1870.47998046875,
+      "end": 1874.9600219726562,
+      "text": "years ago already yeah you could have been old back then Wow what a life yeah"
+    },
+    {
+      "start": 1874.9600219726562,
+      "end": 1879.3200073242188,
+      "text": "no it was really interesting really interesting and yeah I don't just"
+    },
+    {
+      "start": 1879.3200073242188,
+      "end": 1882.760009765625,
+      "text": "transcending you know beating the stereotype okay that's cool I like it"
+    },
+    {
+      "start": 1882.760009765625,
+      "end": 1888.4000244140625,
+      "text": "yeah no I was in shock you know and yeah very articulate which is um which is"
+    },
+    {
+      "start": 1888.4000244140625,
+      "end": 1893.7999877929688,
+      "text": "good it's true yeah anyways I don't know why I brought that up I just thought it"
+    },
+    {
+      "start": 1893.7999877929688,
+      "end": 1897.47998046875,
+      "text": "was cool and I had to mention it what are we talking about um until I think we"
+    },
+    {
+      "start": 1897.47998046875,
+      "end": 1901.9199829101562,
+      "text": "got the intelligence thing good I want to switch directions actually I want to"
+    },
+    {
+      "start": 1901.9199829101562,
+      "end": 1905.0399780273438,
+      "text": "talk about the recent elections okay let's talk about the recent like well"
+    },
+    {
+      "start": 1905.0399780273438,
+      "end": 1913.280029296875,
+      "text": "party kevi quoi fuck my life what okay like what just happened bro yeah okay"
+    },
+    {
+      "start": 1913.280029296875,
+      "end": 1918.4199829101562,
+      "text": "but like no go for did you see I forgot what the which district it was okay for"
+    },
+    {
+      "start": 1918.4199829101562,
+      "end": 1923.4400024414062,
+      "text": "context to our audio listeners oh yes we just had elections in Quebec and like"
+    },
+    {
+      "start": 1923.4400024414062,
+      "end": 1927.7999877929688,
+      "text": "the separatist yeah what was I what were you able to vote I'm not so I signed up"
+    },
+    {
+      "start": 1927.7999877929688,
+      "end": 1931.8800048828125,
+      "text": "on the website I completed the form I hit submit I got the confirmation email"
+    },
+    {
+      "start": 1931.8800048828125,
+      "end": 1939.8800048828125,
+      "text": "five days later on Canadian time they call me Enzo am I talking to Enzo yes"
+    },
+    {
+      "start": 1939.8800048828125,
+      "end": 1945.8400268554688,
+      "text": "what's your date of birth what's your address do you live in Canada have you"
+    },
+    {
+      "start": 1945.8400268554688,
+      "end": 1948.6799926757812,
+      "text": "live in Canada for six months have you live in Quebec for six months yes yes"
+    },
+    {
+      "start": 1948.6799926757812,
+      "end": 1954.760009765625,
+      "text": "yes yes are you a Canadian citizen no you can't vote five minutes into the"
+    },
+    {
+      "start": 1954.760009765625,
+      "end": 1960.9600219726562,
+      "text": "call somebody took five minutes out of their day like as in your tax dollars"
+    },
+    {
+      "start": 1960.9600219726562,
+      "end": 1966.3200073242188,
+      "text": "went to pay somebody for five minutes of their time"
+    },
+    {
+      "start": 1965,
+      "end": 1971.159999847412,
+      "text": "call me only to ask me at the very end if I'm a Canadian citizen as in in New"
+    },
+    {
+      "start": 1971.159999847412,
+      "end": 1974.3599996566772,
+      "text": "York City votes to sign up for voting I don't know how it is and other things"
+    },
+    {
+      "start": 1974.3599996566772,
+      "end": 1978.880000114441,
+      "text": "yeah the first question is are you an American citizen right the second one do"
+    },
+    {
+      "start": 1978.880000114441,
+      "end": 1982.4799995422363,
+      "text": "you live in New York the third one blah blah blah and then they ask you for your"
+    },
+    {
+      "start": 1982.4799995422363,
+      "end": 1986.920000076294,
+      "text": "name what do you mean I could submit the form I got a confirmation email before"
+    },
+    {
+      "start": 1986.920000076294,
+      "end": 1991.4400005340576,
+      "text": "you ask me if I'm Canadian that's insane the website literally like the first"
+    },
+    {
+      "start": 1991.4400005340576,
+      "end": 1995.0400009155273,
+      "text": "thing it should say is you must be a Canadian citizen and resident of"
+    },
+    {
+      "start": 1995.0400009155273,
+      "end": 1998.9199981689453,
+      "text": "Montreal Quebec yeah it only says you must be a resident a resident of Quebec"
+    },
+    {
+      "start": 1998.9199981689453,
+      "end": 2002.400001525879,
+      "text": "for six months I am a resident of Quebec for six months but you still can't vote"
+    },
+    {
+      "start": 2002.400001525879,
+      "end": 2009.159999847412,
+      "text": "yeah no that's like I really gave me a I made me very angry yeah like it five"
+    },
+    {
+      "start": 2009.159999847412,
+      "end": 2014.0800018310547,
+      "text": "days of five days to take the call means that there's five days of people like me"
+    },
+    {
+      "start": 2014.0800018310547,
+      "end": 2017.7200012207031,
+      "text": "before that that they had to call you know I mean I spent five days making"
+    },
+    {
+      "start": 2017.7200012207031,
+      "end": 2021.2000007629395,
+      "text": "calls to other people it's incredible the amount of money that's being"
+    },
+    {
+      "start": 2021.2000007629395,
+      "end": 2027.0400009155273,
+      "text": "wasted doing this anyway you know it's insane for context Party Quebecois yep"
+    },
+    {
+      "start": 2027.0400009155273,
+      "end": 2033.8000030517578,
+      "text": "won a very close minority government minority yeah and they only have 59 seat"
+    },
+    {
+      "start": 2033.8000030517578,
+      "end": 2040.599998474121,
+      "text": "63 no no I think it's 59 it's really or I last time I searched when I look when"
+    },
+    {
+      "start": 2040.599998474121,
+      "end": 2044.7600021362305,
+      "text": "was the last time you were projected for 63 I was looking at the night of the"
+    },
+    {
+      "start": 2044.7600021362305,
+      "end": 2049.879997253418,
+      "text": "election when was this yesterday no the day before yeah on Tuesday no I was"
+    },
+    {
+      "start": 2049.879997253418,
+      "end": 2053.400001525879,
+      "text": "looking Monday night I saw it said projected to win 63 so that was a"
+    },
+    {
+      "start": 2053.400001525879,
+      "end": 2057.0400009155273,
+      "text": "projection okay I don't know how many they won but then I checked Tuesday"
+    },
+    {
+      "start": 2057.0400009155273,
+      "end": 2061.6399993896484,
+      "text": "morning and I don't remember the numbers 59 yeah it went down they went down okay"
+    },
+    {
+      "start": 2061.6399993896484,
+      "end": 2065.599998474121,
+      "text": "good that's good news yeah that's right that's right okay so they don't have a"
+    },
+    {
+      "start": 2065.599998474121,
+      "end": 2068.9199981689453,
+      "text": "majority right so Party Quebecois is one of the separatist parties they got 59"
+    },
+    {
+      "start": 2068.9199981689453,
+      "end": 2076.0400009155273,
+      "text": "seats out of what what is it 127 and then the official opposition is the"
+    },
+    {
+      "start": 2076.0400009155273,
+      "end": 2080.1600036621094,
+      "text": "Quebec Liberal Party and the Conservative Party is then the next and then QS is the"
+    },
+    {
+      "start": 2080.1600036621094,
+      "end": 2084.879997253418,
+      "text": "further left separatist party that abysmal it's QS the the further left"
+    },
+    {
+      "start": 2084.879997253418,
+      "end": 2090.400001525879,
+      "text": "separatist party yeah I think so right and then CAC wait I thought CAC had two"
+    },
+    {
+      "start": 2090.400001525879,
+      "end": 2096.4400024414062,
+      "text": "no they got hooked CAC had zero holy freak so CAC had how many like they were"
+    },
+    {
+      "start": 2096.4400024414062,
+      "end": 2100.4400024414062,
+      "text": "the majority they were the majority I think they had 96 seats this isn't the"
+    },
+    {
+      "start": 2100.4400024414062,
+      "end": 2105.6799926757812,
+      "text": "big the biggest thing I want to ask you about is CAC but first of all yeah I was"
+    },
+    {
+      "start": 2106,
+      "end": 2109.1199951171875,
+      "text": "I don't know I tell me about your reactions too I'm glad we're talking"
+    },
+    {
+      "start": 2109.1199951171875,
+      "end": 2113.800003051758,
+      "text": "about this because nobody to talk to us about yes but like I was stunned and"
+    },
+    {
+      "start": 2113.800003051758,
+      "end": 2118.8399963378906,
+      "text": "also I was looking on Tuesday at the map yeah and I saw a district that had like"
+    },
+    {
+      "start": 2118.8399963378906,
+      "end": 2125.6799926757812,
+      "text": "okay well okay I was only the impression that that QQ no not QS which PQ had had"
+    },
+    {
+      "start": 2125.6799926757812,
+      "end": 2130.960006713867,
+      "text": "63 seats so I was like wow this is crazy everything's fragile and then I saw a"
+    },
+    {
+      "start": 2130.960006713867,
+      "end": 2137,
+      "text": "district that had a 14 vote difference between between the Liberals and and PQ"
+    },
+    {
+      "start": 2137,
+      "end": 2141.3600006103516,
+      "text": "where was it hey I think it was it was like around around in the metro yeah yeah"
+    },
+    {
+      "start": 2141.3600006103516,
+      "end": 2148.279998779297,
+      "text": "yeah he had um yo I was crashing I was like yo if these 14 people voted"
+    },
+    {
+      "start": 2148.279998779297,
+      "end": 2152.1600036621094,
+      "text": "differently yeah we would have had a fucking referendum yeah like that's"
+    },
+    {
+      "start": 2152.1600036621094,
+      "end": 2159.3600006103516,
+      "text": "insane yeah it really made me crash out that morning yeah regardless please"
+    },
+    {
+      "start": 2160.960006713867,
+      "end": 2164.8399963378906,
+      "text": "no that's insane that's it doesn't surprise me it's in the metro area yeah"
+    },
+    {
+      "start": 2164.8399963378906,
+      "end": 2169.8800048828125,
+      "text": "right okay the contention is right right well it's weird because you got you got"
+    },
+    {
+      "start": 2169.8800048828125,
+      "end": 2174.8399963378906,
+      "text": "the CAC you got the CAC who who's probably actually gonna just I'm no"
+    },
+    {
+      "start": 2174.8399963378906,
+      "end": 2178.1600036621094,
+      "text": "political analyst but they're probably not gonna they're gonna dissolve you"
+    },
+    {
+      "start": 2178.1600036621094,
+      "end": 2182.520004272461,
+      "text": "think yeah they're wait so what happened what the fuck happened to CAC they just"
+    },
+    {
+      "start": 2182.520004272461,
+      "end": 2188,
+      "text": "everyone just did not vote for them but why did they do so bad last time no they"
+    },
+    {
+      "start": 2188,
+      "end": 2191.5599975585938,
+      "text": "were the majority they had 90 they were the majority 90 something why did we"
+    },
+    {
+      "start": 2191.5599975585938,
+      "end": 2201.759994506836,
+      "text": "lose faith in the CAC I have no yeah no like like do you know why I actually"
+    },
+    {
+      "start": 2201.759994506836,
+      "end": 2206.3200073242188,
+      "text": "haven't I actually have no clue I would say though it does make more sense if"
+    },
+    {
+      "start": 2206.3200073242188,
+      "end": 2209.800003051758,
+      "text": "you think about it in opposition what the other parties are offering what are"
+    },
+    {
+      "start": 2209.800003051758,
+      "end": 2213.720001220703,
+      "text": "the other parties offering that CAC wasn't well okay so a couple things to"
+    },
+    {
+      "start": 2213.720001220703,
+      "end": 2217.8399963378906,
+      "text": "clarify about the Parti Québécois even though the leader who by the way has a"
+    },
+    {
+      "start": 2217.8399963378906,
+      "end": 2221.959991455078,
+      "text": "university degree from Cambridge so he's actually very educated unfortunately"
+    },
+    {
+      "start": 2221.959991455078,
+      "end": 2225.6799926757812,
+      "text": "more educated than most English people I know so no but that's actually saying"
+    },
+    {
+      "start": 2225.6799926757812,
+      "end": 2230.9200134277344,
+      "text": "something right what it's saying is that separation is not a language issue"
+    },
+    {
+      "start": 2230.9200134277344,
+      "end": 2235.1199951171875,
+      "text": "that's what it's saying separation what do you mean Quebec separations"
+    },
+    {
+      "start": 2235.1199951171875,
+      "end": 2239.3599853515625,
+      "text": "separatism sorry I should say it's not a language issue it's not a language issue"
+    },
+    {
+      "start": 2239.3599853515625,
+      "end": 2243.6000061035156,
+      "text": "I actually firmly believe that what do you mean it's not a language issue it's"
+    },
+    {
+      "start": 2243.6000061035156,
+      "end": 2246.3999938964844,
+      "text": "not a language it's not about being French it's all about being French or"
+    },
+    {
+      "start": 2246.3999938964844,
+      "end": 2249.7999877929688,
+      "text": "English in other words it matter that he has a degree from Cambridge about that"
+    },
+    {
+      "start": 2249.7999877929688,
+      "end": 2255.279998779297,
+      "text": "so that it's very educated because I link I think other people think you know"
+    },
+    {
+      "start": 2255.279998779297,
+      "end": 2260.9200134277344,
+      "text": "if you're French you're I think other people like to think you know if you're"
+    },
+    {
+      "start": 2260.9200134277344,
+      "end": 2266.040008544922,
+      "text": "French you're gonna separate and if you're English you want to stay in yeah"
+    },
+    {
+      "start": 2266.040008544922,
+      "end": 2271.3599853515625,
+      "text": "I think that's fair right I will say the English people do tend to stay in yeah"
+    },
+    {
+      "start": 2271.3599853515625,
+      "end": 2276,
+      "text": "but the French people are oh I think only 30% of Quebecers actually won a"
+    },
+    {
+      "start": 2276,
+      "end": 2280.720001220703,
+      "text": "referendum is that true yeah yeah why did PQC such big games see that's so"
+    },
+    {
+      "start": 2280.720001220703,
+      "end": 2285.3200073242188,
+      "text": "interesting now because because that's their whole platform right as far as I"
+    },
+    {
+      "start": 2285.3200073242188,
+      "end": 2290.760009765625,
+      "text": "understand like that's like the point to separate they had other things going for"
+    },
+    {
+      "start": 2290.760009765625,
+      "end": 2295.0799865722656,
+      "text": "them such as you know of the immigrant immigration actually tends to be a very"
+    },
+    {
+      "start": 2295.0799865722656,
+      "end": 2299.8399963378906,
+      "text": "contentious issue so a lot of Quebecers and this actually goes throughout the"
+    },
+    {
+      "start": 2299.8399963378906,
+      "end": 2303.519989013672,
+      "text": "entire language so it doesn't matter if you're English or French both both"
+    },
+    {
+      "start": 2303.519989013672,
+      "end": 2309.3999938964844,
+      "text": "groups think that immigration should be strengthened and tightened and you"
+    },
+    {
+      "start": 2309.3999938964844,
+      "end": 2314.8399963378906,
+      "text": "shouldn't listen that's all fair fine yeah so they do they do agree on that"
+    },
+    {
+      "start": 2314.8399963378906,
+      "end": 2320.3999938964844,
+      "text": "now let's think we have a very interesting perspective because we live"
+    },
+    {
+      "start": 2320.3999938964844,
+      "end": 2325.4400024414062,
+      "text": "in the metro area we live in Montreal the most bilingual city or one of the"
+    },
+    {
+      "start": 2325.4400024414062,
+      "end": 2331.5599975585938,
+      "text": "most bilingual cities in the world you know nowhere else will you hear and I am"
+    },
+    {
+      "start": 2331.5599975585938,
+      "end": 2337.959991455078,
+      "text": "bilingual yeah so you know where else we hear tabernacle man what you're doing"
+    },
+    {
+      "start": 2337.959991455078,
+      "end": 2349.1199951171875,
+      "text": "today yeah hey guy hey guy it's never us it's never hey guys it's a guy yeah no"
+    },
+    {
+      "start": 2349.1199951171875,
+      "end": 2353.6799926757812,
+      "text": "right and then and then I would also say it's very trilingual not only do people"
+    },
+    {
+      "start": 2353.8399963378906,
+      "end": 2357.3999938964844,
+      "text": "speak English or French they also have a native language Spanish tends to be"
+    },
+    {
+      "start": 2357.3999938964844,
+      "end": 2363.0799865722656,
+      "text": "common no no no you guys don't know what a third language looks like why there's"
+    },
+    {
+      "start": 2363.0799865722656,
+      "end": 2368.1600036621094,
+      "text": "no Spanish speakers like here like obviously they're around they exist you"
+    },
+    {
+      "start": 2368.1600036621094,
+      "end": 2372.3200073242188,
+      "text": "will never tell me that Montreal is a trilingual city I like I research it up"
+    },
+    {
+      "start": 2372.3200073242188,
+      "end": 2386.3200073242188,
+      "text": "nah nah I like not even know nah can we search it up yeah like I'm sure it's"
+    },
+    {
+      "start": 2386.3200073242188,
+      "end": 2390.8399963378906,
+      "text": "like relatively common but what I'm saying I'll give you that I'll give you"
+    },
+    {
+      "start": 2390.8399963378906,
+      "end": 2396.040008544922,
+      "text": "that yeah compared to what a bilingual city is yeah saying that Spanish is a"
+    },
+    {
+      "start": 2396.040008544922,
+      "end": 2402.6000061035156,
+      "text": "no I see what you mean nah I see what you mean I see what you mean but I will say it is more"
+    },
+    {
+      "start": 2402.6000061035156,
+      "end": 2406.1600036621094,
+      "text": "trilingual than most other cities I've been to it is quite multicultural right"
+    },
+    {
+      "start": 2406.1600036621094,
+      "end": 2410.019989013672,
+      "text": "because because if you go in Brassard and go to the shopping mall there um my"
+    },
+    {
+      "start": 2410.019989013672,
+      "end": 2414.480010986328,
+      "text": "god you hear anything else other than English or French you hear Arabic you"
+    },
+    {
+      "start": 2414.480010986328,
+      "end": 2418.0799865722656,
+      "text": "hear Indonesian you know and then you hear Eastern European languages well the"
+    },
+    {
+      "start": 2418.0799865722656,
+      "end": 2421.8399963378906,
+      "text": "same thing is true in London I could say it's a polyglot city okay fair enough"
+    },
+    {
+      "start": 2421.8399963378906,
+      "end": 2425.3599853515625,
+      "text": "like like that's not a good argument fair enough I think it's just being a"
+    },
+    {
+      "start": 2425.3599853515625,
+      "end": 2430,
+      "text": "bilingual city means like the city breathes and lives in those languages"
+    },
+    {
+      "start": 2430,
+      "end": 2433.279998779297,
+      "text": "fair enough fair enough which is why it's so rare fair enough because nowhere"
+    },
+    {
+      "start": 2433.279998779297,
+      "end": 2439.040008544922,
+      "text": "has a story like here I'll give you that okay okay so Montreal it's diverse for"
+    },
+    {
+      "start": 2439.040008544922,
+      "end": 2443.6400146484375,
+      "text": "sure yeah in terms of cultures it's a bilingual city yeah I would say this is"
+    },
+    {
+      "start": 2443.6400146484375,
+      "end": 2446.6400146484375,
+      "text": "this is fair enough fair enough well bilingual and and so it's so"
+    },
+    {
+      "start": 2446.6400146484375,
+      "end": 2452.540008544922,
+      "text": "interesting is could the Liberal Party gets most of its votes around and in the"
+    },
+    {
+      "start": 2452.540008544922,
+      "end": 2458.6199951171875,
+      "text": "Montreal area right because because that's just how they are Quebec the"
+    },
+    {
+      "start": 2458.6199951171875,
+      "end": 2462.1799926757812,
+      "text": "Liberal Party you could see how they attract English speakers and there's a"
+    },
+    {
+      "start": 2462.1799926757812,
+      "end": 2466.8599853515625,
+      "text": "lot of English speakers in Montreal how they're saying no what the Quebec"
+    },
+    {
+      "start": 2466.8599853515625,
+      "end": 2471.540008544922,
+      "text": "government's doing to to McGill and Concordia which by the way are the best"
+    },
+    {
+      "start": 2471.540008544922,
+      "end": 2475.6600036621094,
+      "text": "universities in Quebec without a doubt McGill's the best university in Quebec"
+    },
+    {
+      "start": 2475.6600036621094,
+      "end": 2479.4600219726562,
+      "text": "what McGill is probably the best university in Canada and if not well"
+    },
+    {
+      "start": 2479.4600219726562,
+      "end": 2485.1400146484375,
+      "text": "there's a second exactly exactly exactly so so who the fuck cares guys"
+    },
+    {
+      "start": 2485.1400146484375,
+      "end": 2489.9000244140625,
+      "text": "um you should not be oh my god I have something to ask you I actually been"
+    },
+    {
+      "start": 2489.9000244140625,
+      "end": 2494.6599731445312,
+      "text": "thinking about this please you have domestic tuition I know I have I want I"
+    },
+    {
+      "start": 2494.6599731445312,
+      "end": 2499.02001953125,
+      "text": "have out of province tuition oh okay okay never mind okay that changes the"
+    },
+    {
+      "start": 2499.02001953125,
+      "end": 2501.4199829101562,
+      "text": "question no because I'm sorry I thought you had"
+    },
+    {
+      "start": 2501.4199829101562,
+      "end": 2505.8599853515625,
+      "text": "ten years older I would have had domestic tuition they changed it oh"
+    },
+    {
+      "start": 2505.8599853515625,
+      "end": 2512.780029296875,
+      "text": "really if you were 10 years older why like 10 years ago they changed it oh so"
+    },
+    {
+      "start": 2512.780029296875,
+      "end": 2516.4199829101562,
+      "text": "before you you would have had yeah domestic yeah yeah okay you see I think"
+    },
+    {
+      "start": 2516.4199829101562,
+      "end": 2522.3400268554688,
+      "text": "that's crazy right and I don't mean to like say like but I just think it's"
+    },
+    {
+      "start": 2522.3400268554688,
+      "end": 2528.6599731445312,
+      "text": "crazy how you're an American you're an international citizen getting domestic"
+    },
+    {
+      "start": 2528.6599731445312,
+      "end": 2535.0599975585938,
+      "text": "tuition whereas someone from Ontario in our own country has to pay more than you"
+    },
+    {
+      "start": 2535.0599975585938,
+      "end": 2540.739990234375,
+      "text": "yeah well I'm glad that you I I really hate to say this I do I for the"
+    },
+    {
+      "start": 2540.739990234375,
+      "end": 2546.5399780273438,
+      "text": "Canadian citizen I am glad but you know rectified it because I don't think it"
+    },
+    {
+      "start": 2546.5399780273438,
+      "end": 2550.4199829101562,
+      "text": "makes logical sense and tell me what you think of it I mean I mean I agree I"
+    },
+    {
+      "start": 2550.4199829101562,
+      "end": 2554.97998046875,
+      "text": "think like take I mean but I'll take the advantages I don't think it doesn't make"
+    },
+    {
+      "start": 2554.97998046875,
+      "end": 2558.5399780273438,
+      "text": "logical sense that somebody from Ontario and somebody from Waterville Quebec"
+    },
+    {
+      "start": 2558.5399780273438,
+      "end": 2562.0599975585938,
+      "text": "don't speak the same language I think that's not our country"
+    },
+    {
+      "start": 2562.0599975585938,
+      "end": 2567.780029296875,
+      "text": "Leonardo I mean like that's not what a country should be what should a country"
+    },
+    {
+      "start": 2567.780029296875,
+      "end": 2570.5,
+      "text": "be because I'm thinking about they should at least be able to speak to each"
+    },
+    {
+      "start": 2570.5,
+      "end": 2574.97998046875,
+      "text": "other somebody from the same country from any part of a country yeah should"
+    },
+    {
+      "start": 2574.97998046875,
+      "end": 2579.4199829101562,
+      "text": "be able to communicate with somebody anybody else from the country and then"
+    },
+    {
+      "start": 2579.4199829101562,
+      "end": 2583.2999877929688,
+      "text": "you bring the indigenous people into the picture and then it gets interesting but"
+    },
+    {
+      "start": 2583.2999877929688,
+      "end": 2586.739990234375,
+      "text": "in general that's a small proportion of the population I mean like in general"
+    },
+    {
+      "start": 2586.739990234375,
+      "end": 2591.219970703125,
+      "text": "Quebec is huge it makes a large proportion of population much of that"
+    },
+    {
+      "start": 2591.219970703125,
+      "end": 2595.0999755859375,
+      "text": "population does not speak English about 5 million people in Quebec don't speak"
+    },
+    {
+      "start": 2595.0999755859375,
+      "end": 2601.9000244140625,
+      "text": "English and therefore 5 million which is doing quick maths 1 8th of your country"
+    },
+    {
+      "start": 2601.9000244140625,
+      "end": 2607.5399780273438,
+      "text": "cannot speak to the rest of it and that's insane to me pit it against other"
+    },
+    {
+      "start": 2607.5399780273438,
+      "end": 2611.260009765625,
+      "text": "countries South Africa has 17 official languages yeah but they all speak"
+    },
+    {
+      "start": 2611.260009765625,
+      "end": 2615.4199829101562,
+      "text": "English do they I don't know I don't actually I actually don't think they do"
+    },
+    {
+      "start": 2615.4199829101562,
+      "end": 2619.3400268554688,
+      "text": "I actually don't think well I think that's screwed up too like like I'm not"
+    },
+    {
+      "start": 2619.3400268554688,
+      "end": 2622.3400268554688,
+      "text": "asking you about what"
+    },
+    {
+      "start": 2620,
+      "end": 2622.079999923706,
+      "text": "is in the world. I'm saying what should be in the world."
+    },
+    {
+      "start": 2622.079999923706,
+      "end": 2628.840000152588,
+      "text": "No, I do agree. But I think that happens in every country. Even in New York. Is it fair"
+    },
+    {
+      "start": 2628.840000152588,
+      "end": 2634.159999847412,
+      "text": "to say that you could grow up in Spanish, live in Spanish, work in Spanish, and never"
+    },
+    {
+      "start": 2634.159999847412,
+      "end": 2635.5200004577637,
+      "text": "have to use English?"
+    },
+    {
+      "start": 2635.5200004577637,
+      "end": 2636.5200004577637,
+      "text": "You can."
+    },
+    {
+      "start": 2636.5200004577637,
+      "end": 2637.5200004577637,
+      "text": "And are you American?"
+    },
+    {
+      "start": 2637.5200004577637,
+      "end": 2638.5200004577637,
+      "text": "Yes."
+    },
+    {
+      "start": 2638.5200004577637,
+      "end": 2640.840000152588,
+      "text": "Should you communicate in English?"
+    },
+    {
+      "start": 2640.840000152588,
+      "end": 2646.5200004577637,
+      "text": "Sure, it is possible. But it is not one-eighth of the country. My argument is that in Canada"
+    },
+    {
+      "start": 2646.5200004577637,
+      "end": 2651.7999992370605,
+      "text": "it is way too big of a population. It is ridiculous."
+    },
+    {
+      "start": 2651.7999992370605,
+      "end": 2652.7999992370605,
+      "text": "Let's search up Google."
+    },
+    {
+      "start": 2652.7999992370605,
+      "end": 2654.2000007629395,
+      "text": "What are you looking up?"
+    },
+    {
+      "start": 2654.2000007629395,
+      "end": 2656.9199981689453,
+      "text": "Let's look up how much people don't speak English in America."
+    },
+    {
+      "start": 2656.9199981689453,
+      "end": 2659.0800018310547,
+      "text": "How many American citizens don't speak English in America?"
+    },
+    {
+      "start": 2659.0800018310547,
+      "end": 2660.0800018310547,
+      "text": "Okay, fair enough."
+    },
+    {
+      "start": 2660.0800018310547,
+      "end": 2662.759998321533,
+      "text": "Because if you are an immigrant and you are learning English, I don't count you for this"
+    },
+    {
+      "start": 2662.759998321533,
+      "end": 2663.759998321533,
+      "text": "conversation."
+    },
+    {
+      "start": 2663.759998321533,
+      "end": 2666,
+      "text": "I agree, I agree. Wait, so how many?"
+    },
+    {
+      "start": 2666,
+      "end": 2669.400001525879,
+      "text": "American citizens don't speak English."
+    },
+    {
+      "start": 2669.400001525879,
+      "end": 2675.240001678467,
+      "text": "So I'm using this to, like, but it is interesting. How many American citizens?"
+    },
+    {
+      "start": 2675.840000152588,
+      "end": 2680.6399993896484,
+      "text": "I do see why Quebec has given me the tuition that it has, right? Like, it is to keep the"
+    },
+    {
+      "start": 2680.6399993896484,
+      "end": 2684.120002746582,
+      "text": "French language. The idea is not that I'm an American. The idea is that I'm French."
+    },
+    {
+      "start": 2684.120002746582,
+      "end": 2688.199996948242,
+      "text": "I applied to that with my French passport."
+    },
+    {
+      "start": 2688.199996948242,
+      "end": 2689.199996948242,
+      "text": "Because"
+    },
+    {
+      "start": 2689.199996948242,
+      "end": 2690.199996948242,
+      "text": "With your French passport?"
+    },
+    {
+      "start": 2690.199996948242,
+      "end": 2692.720001220703,
+      "text": "That's the only way it works. The point is that I'm French."
+    },
+    {
+      "start": 2692.720001220703,
+      "end": 2694.5199966430664,
+      "text": "Wait, so you didn't use your American passport?"
+    },
+    {
+      "start": 2694.5199966430664,
+      "end": 2695.800003051758,
+      "text": "No, that's the whole point."
+    },
+    {
+      "start": 2695.800003051758,
+      "end": 2697.199996948242,
+      "text": "Wait, you have French citizenship?"
+    },
+    {
+      "start": 2697.199996948242,
+      "end": 2698.9199981689453,
+      "text": "Yes, I'm French, Ryan."
+    },
+    {
+      "start": 2698.9199981689453,
+      "end": 2699.9199981689453,
+      "text": "Oh my God."
+    },
+    {
+      "start": 2699.9199981689453,
+      "end": 2700.9199981689453,
+      "text": "That's the reason I'm paying."
+    },
+    {
+      "start": 2700.9199981689453,
+      "end": 2701.9199981689453,
+      "text": "Sorry."
+    },
+    {
+      "start": 2701.9199981689453,
+      "end": 2703.6399993896484,
+      "text": "That's the reason I'm... Wait, wait, wait. Why did you think I was paying?"
+    },
+    {
+      "start": 2703.6399993896484,
+      "end": 2706.0800018310547,
+      "text": "No, no, no, no. Okay, that makes a bit more sense."
+    },
+    {
+      "start": 2706.0800018310547,
+      "end": 2707.0800018310547,
+      "text": "That's the point."
+    },
+    {
+      "start": 2707.0800018310547,
+      "end": 2708.0800018310547,
+      "text": "That makes a bit more sense."
+    },
+    {
+      "start": 2708.0800018310547,
+      "end": 2712.6399993896484,
+      "text": "The French Belgians also get the same thing, and the French Swiss as well. It's the point"
+    },
+    {
+      "start": 2712.6399993896484,
+      "end": 2718.6399993896484,
+      "text": "that if you speak French, they have vested interest in you coming to Quebec, and so therefore"
+    },
+    {
+      "start": 2718.6399993896484,
+      "end": 2719.9599990844727,
+      "text": "they want you."
+    },
+    {
+      "start": 2719.9599990844727,
+      "end": 2726.279998779297,
+      "text": "But you don't see UCAM bringing in people with domestic tuition if you come from England."
+    },
+    {
+      "start": 2726.279998779297,
+      "end": 2731.400001525879,
+      "text": "But you can't, but Quebec has a vested interest in keeping French, not English."
+    },
+    {
+      "start": 2731.400001525879,
+      "end": 2735.400001525879,
+      "text": "That's a good point. So why doesn't the University of Toronto just bring in domestic tuition"
+    },
+    {
+      "start": 2735.400001525879,
+      "end": 2736.400001525879,
+      "text": "for..."
+    },
+    {
+      "start": 2736.400001525879,
+      "end": 2740.720001220703,
+      "text": "Because they don't have a vested interest in keeping English. It will stay anyway. They're"
+    },
+    {
+      "start": 2740.720001220703,
+      "end": 2741.720001220703,
+      "text": "not protecting anything."
+    },
+    {
+      "start": 2741.720001220703,
+      "end": 2743.319999694824,
+      "text": "Yeah, no, it's weird because it's English, right?"
+    },
+    {
+      "start": 2743.319999694824,
+      "end": 2747.0400009155273,
+      "text": "Yeah, Quebec needs to protect French in its head."
+    },
+    {
+      "start": 2747.0400009155273,
+      "end": 2750.8800048828125,
+      "text": "Well, okay, let's search this up."
+    },
+    {
+      "start": 2750.8800048828125,
+      "end": 2751.8800048828125,
+      "text": "Okay."
+    },
+    {
+      "start": 2751.8800048828125,
+      "end": 2752.8800048828125,
+      "text": "Sorry, did I..."
+    },
+    {
+      "start": 2752.8800048828125,
+      "end": 2753.8800048828125,
+      "text": "What did you look up?"
+    },
+    {
+      "start": 2753.8800048828125,
+      "end": 2757.800003051758,
+      "text": "How many Americans do... Oh my God. Do not speak English."
+    },
+    {
+      "start": 2758.800003051758,
+      "end": 2763.1199951171875,
+      "text": "Oh my God."
+    },
+    {
+      "start": 2763.1199951171875,
+      "end": 2764.1199951171875,
+      "text": "And I must say there's five million..."
+    },
+    {
+      "start": 2764.1199951171875,
+      "end": 2766.6799926757812,
+      "text": "Well, that's debatable. That's a debatable number."
+    },
+    {
+      "start": 2766.6799926757812,
+      "end": 2767.6799926757812,
+      "text": "So if there are..."
+    },
+    {
+      "start": 2767.6799926757812,
+      "end": 2769.6799926757812,
+      "text": "What I'm trying to say is that the numbers are..."
+    },
+    {
+      "start": 2769.6799926757812,
+      "end": 2771.5599975585938,
+      "text": "There are hundreds of millions of US citizens."
+    },
+    {
+      "start": 2771.5599975585938,
+      "end": 2773.0599975585938,
+      "text": "Sure, but you still have..."
+    },
+    {
+      "start": 2773.0599975585938,
+      "end": 2775.960006713867,
+      "text": "Five million people. Right. What proportion of my country is that?"
+    },
+    {
+      "start": 2775.960006713867,
+      "end": 2776.960006713867,
+      "text": "Okay, fair enough."
+    },
+    {
+      "start": 2776.960006713867,
+      "end": 2778.199996948242,
+      "text": "What proportion of your country is this?"
+    },
+    {
+      "start": 2778.199996948242,
+      "end": 2786.279998779297,
+      "text": "Okay, fair enough. I'll give you that. I'll give you that. But what about it? Because..."
+    },
+    {
+      "start": 2786.279998779297,
+      "end": 2787.779998779297,
+      "text": "Yeah, what about it?"
+    },
+    {
+      "start": 2787.779998779297,
+      "end": 2792.740005493164,
+      "text": "You're screwed up. You're a country. How can you claim to be united if one-eighth of your"
+    },
+    {
+      "start": 2792.740005493164,
+      "end": 2798.6199951171875,
+      "text": "country doesn't even understand the freaking language that the rest of the country speaks?"
+    },
+    {
+      "start": 2798.6199951171875,
+      "end": 2799.6199951171875,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 2799.6199951171875,
+      "end": 2800.6199951171875,
+      "text": "Yes."
+    },
+    {
+      "start": 2800.6199951171875,
+      "end": 2801.6199951171875,
+      "text": "Are you serious?"
+    },
+    {
+      "start": 2801.6199951171875,
+      "end": 2802.6199951171875,
+      "text": "Yeah."
+    },
+    {
+      "start": 2802.6199951171875,
+      "end": 2803.6199951171875,
+      "text": "We were talking about the election."
+    },
+    {
+      "start": 2803.6199951171875,
+      "end": 2804.6199951171875,
+      "text": "We were talking about the election."
+    },
+    {
+      "start": 2804.6199951171875,
+      "end": 2809.1000061035156,
+      "text": "But I just think it's interesting to think how much people in South Africa..."
+    },
+    {
+      "start": 2809.1000061035156,
+      "end": 2811.8200073242188,
+      "text": "Okay, there's 17 languages."
+    },
+    {
+      "start": 2811.8200073242188,
+      "end": 2816.3800048828125,
+      "text": "Okay, wait, let's look this up. Pass, pass, pass. I'm going to look up some stats about"
+    },
+    {
+      "start": 2816.3800048828125,
+      "end": 2817.3800048828125,
+      "text": "South Africa."
+    },
+    {
+      "start": 2817.3800048828125,
+      "end": 2818.3800048828125,
+      "text": "Okay."
+    },
+    {
+      "start": 2818.3800048828125,
+      "end": 2820.740005493164,
+      "text": "But go on."
+    },
+    {
+      "start": 2820.740005493164,
+      "end": 2825.699996948242,
+      "text": "So in South Africa, you have 17 official languages. Are you fluent in all of them?"
+    },
+    {
+      "start": 2825.699996948242,
+      "end": 2826.699996948242,
+      "text": "No, you don't have to be, though."
+    },
+    {
+      "start": 2826.699996948242,
+      "end": 2827.699996948242,
+      "text": "Okay, but they're official."
+    },
+    {
+      "start": 2827.699996948242,
+      "end": 2828.699996948242,
+      "text": "Maybe I have 23."
+    },
+    {
+      "start": 2828.699996948242,
+      "end": 2834.6600036621094,
+      "text": "But they're official. See, I think it'd be... See, I think it's interesting because you"
+    },
+    {
+      "start": 2834.6600036621094,
+      "end": 2839.779998779297,
+      "text": "have two or 17. Let's say you have two official languages, like Canada. Should you be fluent"
+    },
+    {
+      "start": 2839.779998779297,
+      "end": 2841.779998779297,
+      "text": "in both as a citizen?"
+    },
+    {
+      "start": 2841.779998779297,
+      "end": 2842.779998779297,
+      "text": "Not necessarily."
+    },
+    {
+      "start": 2842.779998779297,
+      "end": 2843.779998779297,
+      "text": "Okay."
+    },
+    {
+      "start": 2843.779998779297,
+      "end": 2844.779998779297,
+      "text": "Maybe."
+    },
+    {
+      "start": 2844.779998779297,
+      "end": 2845.779998779297,
+      "text": "Okay."
+    },
+    {
+      "start": 2845.779998779297,
+      "end": 2846.779998779297,
+      "text": "Maybe."
+    },
+    {
+      "start": 2847.1799926757812,
+      "end": 2851.6600036621094,
+      "text": "No matter what you decide about that, I think the most important thing is that everybody"
+    },
+    {
+      "start": 2851.6600036621094,
+      "end": 2856.9400024414062,
+      "text": "can communicate with each other. Or at least a very large... There's not one-eighth of"
+    },
+    {
+      "start": 2856.9400024414062,
+      "end": 2860.779998779297,
+      "text": "the country that can't. You know what I mean?"
+    },
+    {
+      "start": 2860.779998779297,
+      "end": 2861.779998779297,
+      "text": "Yeah."
+    },
+    {
+      "start": 2861.779998779297,
+      "end": 2866.779998779297,
+      "text": "Okay, yeah, search up the stats."
+    },
+    {
+      "start": 2866.779998779297,
+      "end": 2869.259994506836,
+      "text": "Yeah."
+    },
+    {
+      "start": 2869.259994506836,
+      "end": 2870.259994506836,
+      "text": "But also..."
+    },
+    {
+      "start": 2870.259994506836,
+      "end": 2871.259994506836,
+      "text": "No, but it depends."
+    },
+    {
+      "start": 2871.259994506836,
+      "end": 2875.5,
+      "text": "They have these languages because they're trying to do like... It's like if I made all"
+    },
+    {
+      "start": 2875.5,
+      "end": 2878.980010986328,
+      "text": "the indigenous languages official languages of Canada, you know what I mean? It's more"
+    },
+    {
+      "start": 2878.980010986328,
+      "end": 2882.6600036621094,
+      "text": "of a ceremonial thing than because they're actually widely used. Like, for example, South"
+    },
+    {
+      "start": 2882.6600036621094,
+      "end": 2884.5,
+      "text": "African sign language is an official language."
+    },
+    {
+      "start": 2884.5,
+      "end": 2885.5,
+      "text": "That's crazy."
+    },
+    {
+      "start": 2885.5,
+      "end": 2890.5,
+      "text": "And that's... How many South Africans know or want to talk in that?"
+    },
+    {
+      "start": 2890.5,
+      "end": 2893.5,
+      "text": "I wonder how close it is to American Sign Language. I really do."
+    },
+    {
+      "start": 2893.5,
+      "end": 2898.779998779297,
+      "text": "How many... Yeah, me too. How many... What do I look up? How many South Africans..."
+    },
+    {
+      "start": 2898.779998779297,
+      "end": 2900.980010986328,
+      "text": "Speak English."
+    },
+    {
+      "start": 2900.980010986328,
+      "end": 2903.0599975585938,
+      "text": "Speak English."
+    },
+    {
+      "start": 2903.0599975585938,
+      "end": 2905.3800048828125,
+      "text": "I bet more speak Afrikaans, but..."
+    },
+    {
+      "start": 2905.3800048828125,
+      "end": 2912.3800048828125,
+      "text": "Let's see. More than half the total population, how many speak Afrikaans?"
+    },
+    {
+      "start": 2917.3800048828125,
+      "end": 2919.3800048828125,
+      "text": "And Afrikaans..."
+    },
+    {
+      "start": 2919.3800048828125,
+      "end": 2920.3800048828125,
+      "text": "Tell me the numbers."
+    },
+    {
+      "start": 2920.3800048828125,
+      "end": 2923.3800048828125,
+      "text": "17 million people. So less than..."
+    },
+    {
+      "start": 2923.3800048828125,
+      "end": 2924.3800048828125,
+      "text": "English."
+    },
+    {
+      "start": 2924.3800048828125,
+      "end": 2928.3800048828125,
+      "text": "Yeah. What is the largest..."
+    },
+    {
+      "start": 2928.3800048828125,
+      "end": 2929.3800048828125,
+      "text": "How much people speak English?"
+    },
+    {
+      "start": 2929.3800048828125,
+      "end": 2930.3800048828125,
+      "text": "Language. 31."
+    },
+    {
+      "start": 2930.3800048828125,
+      "end": 2933.3800048828125,
+      "text": "Oh, yeah? Okay. Huh."
+    },
+    {
+      "start": 2936.3800048828125,
+      "end": 2948.3800048828125,
+      "text": "Okay. Whoa. Wow. Okay. So, by home language, Izizulu is the largest language in South Africa."
+    },
+    {
+      "start": 2948.3800048828125,
+      "end": 2949.3800048828125,
+      "text": "25%."
+    },
+    {
+      "start": 2949.3800048828125,
+      "end": 2951.3800048828125,
+      "text": "That's 25%."
+    },
+    {
+      "start": 2951.3800048828125,
+      "end": 2952.3800048828125,
+      "text": "By total speakers..."
+    },
+    {
+      "start": 2952.3800048828125,
+      "end": 2953.3800048828125,
+      "text": "Fuck, that's not 1.8."
+    },
+    {
+      "start": 2953.3800048828125,
+      "end": 2959.3800048828125,
+      "text": "English. While only 8% speak it as a first language at home, roughly half of the population"
+    },
+    {
+      "start": 2959.3800048828125,
+      "end": 2963.3800048828125,
+      "text": "speak it fluently as a second or third language, making it the country's primary lingua franca"
+    },
+    {
+      "start": 2963.3800048828125,
+      "end": 2967.3800048828125,
+      "text": "for business, media, and public everyday life."
+    },
+    {
+      "start": 2967.3800048828125,
+      "end": 2972.3800048828125,
+      "text": "What I'm seeing is that I'm going to make the same judgment about South Africa that I made about Canada."
+    },
+    {
+      "start": 2972.3800048828125,
+      "end": 2973.3800048828125,
+      "text": "Okay, fair enough. You have to."
+    },
+    {
+      "start": 2973.3800048828125,
+      "end": 2976.3800048828125,
+      "text": "It's even worse in South Africa. I'm not saying that Canada is the worst thing in the world."
+    },
+    {
+      "start": 2976.3800048828125,
+      "end": 2977.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 2977.3800048828125,
+      "end": 2980.3800048828125,
+      "text": "I'm saying Canada crosses the line for me. It is unacceptable in Canada."
+    },
+    {
+      "start": 2980.3800048828125,
+      "end": 2984.3800048828125,
+      "text": "Especially for a first world country. That is a difference, right?"
+    },
+    {
+      "start": 2984.3800048828125,
+      "end": 2987.3800048828125,
+      "text": "They have other problems to worry about before they fix that."
+    },
+    {
+      "start": 2987.3800048828125,
+      "end": 2991.3800048828125,
+      "text": "Actually, well, it's probably part of their problems, but like, you know what I mean?"
+    },
+    {
+      "start": 2991.3800048828125,
+      "end": 2995.3800048828125,
+      "text": "This is also not the most important thing here. Obviously, it's fine, but like..."
+    },
+    {
+      "start": 2995.3800048828125,
+      "end": 2996.3800048828125,
+      "text": "What about Belgium?"
+    },
+    {
+      "start": 2996.3800048828125,
+      "end": 2997.3800048828125,
+      "text": "What about Belgium?"
+    },
+    {
+      "start": 2997.3800048828125,
+      "end": 2999.3800048828125,
+      "text": "How many official languages do they have there?"
+    },
+    {
+      "start": 2999.3800048828125,
+      "end": 3000.3800048828125,
+      "text": "Probably three."
+    },
+    {
+      "start": 3000.3800048828125,
+      "end": 3001.3800048828125,
+      "text": "Yep."
+    },
+    {
+      "start": 3001.3800048828125,
+      "end": 3002.3800048828125,
+      "text": "Okay."
+    },
+    {
+      "start": 3002.3800048828125,
+      "end": 3003.3800048828125,
+      "text": "French."
+    },
+    {
+      "start": 3003.3800048828125,
+      "end": 3004.3800048828125,
+      "text": "They all speak English, though."
+    },
+    {
+      "start": 3004.3800048828125,
+      "end": 3005.3800048828125,
+      "text": "As a lingua franca."
+    },
+    {
+      "start": 3005.3800048828125,
+      "end": 3006.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3006.3800048828125,
+      "end": 3007.3800048828125,
+      "text": "But can you get away in Belgium?"
+    },
+    {
+      "start": 3007.3800048828125,
+      "end": 3009.3800048828125,
+      "text": "You can get away without language in general in the world."
+    },
+    {
+      "start": 3009.3800048828125,
+      "end": 3010.3800048828125,
+      "text": "Yes."
+    },
+    {
+      "start": 3010.3800048828125,
+      "end": 3012.3800048828125,
+      "text": "So that's not a good thing to decide for."
+    },
+    {
+      "start": 3012.3800048828125,
+      "end": 3013.3800048828125,
+      "text": "Okay, fair enough."
+    },
+    {
+      "start": 3014.3800048828125,
+      "end": 3016.3800048828125,
+      "text": "I guess you're doing statistics."
+    },
+    {
+      "start": 3016.3800048828125,
+      "end": 3020.3800048828125,
+      "text": "Like, one-eighth of the population can't speak to the rest of the population."
+    },
+    {
+      "start": 3020.3800048828125,
+      "end": 3023.3800048828125,
+      "text": "That doesn't exist in Belgium, because they all speak English."
+    },
+    {
+      "start": 3023.3800048828125,
+      "end": 3024.3800048828125,
+      "text": "Yeah, no, I get it."
+    },
+    {
+      "start": 3024.3800048828125,
+      "end": 3026.3800048828125,
+      "text": "I thought they all spoke French, but..."
+    },
+    {
+      "start": 3026.3800048828125,
+      "end": 3028.3800048828125,
+      "text": "I mean, maybe. I just don't know."
+    },
+    {
+      "start": 3028.3800048828125,
+      "end": 3030.3800048828125,
+      "text": "But what I do know is that they all speak English."
+    },
+    {
+      "start": 3030.3800048828125,
+      "end": 3031.3800048828125,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 3031.3800048828125,
+      "end": 3032.3800048828125,
+      "text": "Yeah, fair enough."
+    },
+    {
+      "start": 3032.3800048828125,
+      "end": 3034.3800048828125,
+      "text": "And if they don't speak English, they probably either both speak French,"
+    },
+    {
+      "start": 3034.3800048828125,
+      "end": 3038.3800048828125,
+      "text": "or they probably both speak Dutch, or they probably speak some shit."
+    },
+    {
+      "start": 3038.3800048828125,
+      "end": 3039.3800048828125,
+      "text": "Like, you know what I mean?"
+    },
+    {
+      "start": 3039.3800048828125,
+      "end": 3040.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3040.3800048828125,
+      "end": 3041.3800048828125,
+      "text": "Like, you know what I mean?"
+    },
+    {
+      "start": 3041.3800048828125,
+      "end": 3042.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3042.3800048828125,
+      "end": 3045.3800048828125,
+      "text": "I'm sure, I'm just sure that I can, on average,"
+    },
+    {
+      "start": 3045.3800048828125,
+      "end": 3052.3800048828125,
+      "text": "take 99.9% of Belgians, and they can talk to each other just fine."
+    },
+    {
+      "start": 3052.3800048828125,
+      "end": 3053.3800048828125,
+      "text": "Yeah, yeah, fair enough."
+    },
+    {
+      "start": 3053.3800048828125,
+      "end": 3054.3800048828125,
+      "text": "Fluently."
+    },
+    {
+      "start": 3054.3800048828125,
+      "end": 3055.3800048828125,
+      "text": "Fair enough."
+    },
+    {
+      "start": 3055.3800048828125,
+      "end": 3056.3800048828125,
+      "text": "But I don't think that's what defines a country, right?"
+    },
+    {
+      "start": 3056.3800048828125,
+      "end": 3057.3800048828125,
+      "text": "I'm not sure it does."
+    },
+    {
+      "start": 3057.3800048828125,
+      "end": 3058.3800048828125,
+      "text": "But I think this is a problem."
+    },
+    {
+      "start": 3058.3800048828125,
+      "end": 3059.3800048828125,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 3059.3800048828125,
+      "end": 3060.3800048828125,
+      "text": "I think..."
+    },
+    {
+      "start": 3060.3800048828125,
+      "end": 3061.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3061.3800048828125,
+      "end": 3062.3800048828125,
+      "text": "Yeah, go on."
+    },
+    {
+      "start": 3062.3800048828125,
+      "end": 3063.3800048828125,
+      "text": "Mm-hmm, mm-hmm, mm-hmm."
+    },
+    {
+      "start": 3063.3800048828125,
+      "end": 3064.3800048828125,
+      "text": "No, I'm just thinking..."
+    },
+    {
+      "start": 3064.3800048828125,
+      "end": 3066.3800048828125,
+      "text": "It's not that it makes you not a country, but I think..."
+    },
+    {
+      "start": 3066.3800048828125,
+      "end": 3067.3800048828125,
+      "text": "It's interesting."
+    },
+    {
+      "start": 3067.3800048828125,
+      "end": 3070.3800048828125,
+      "text": "I think you are definitely a much stronger one,"
+    },
+    {
+      "start": 3070.3800048828125,
+      "end": 3072.3800048828125,
+      "text": "if your people can communicate with each other."
+    },
+    {
+      "start": 3072.3800048828125,
+      "end": 3073.3800048828125,
+      "text": "Like, I don't think that's crazy."
+    },
+    {
+      "start": 3073.3800048828125,
+      "end": 3074.3800048828125,
+      "text": "I do, too."
+    },
+    {
+      "start": 3074.3800048828125,
+      "end": 3075.3800048828125,
+      "text": "I do, too."
+    },
+    {
+      "start": 3075.3800048828125,
+      "end": 3076.3800048828125,
+      "text": "I do, too."
+    },
+    {
+      "start": 3076.3800048828125,
+      "end": 3077.3800048828125,
+      "text": "I do, too."
+    },
+    {
+      "start": 3077.3800048828125,
+      "end": 3081.3800048828125,
+      "text": "Well, it's fair to say English is the lingua franca of Canada."
+    },
+    {
+      "start": 3081.3800048828125,
+      "end": 3082.3800048828125,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 3082.3800048828125,
+      "end": 3083.3800048828125,
+      "text": "You know, if..."
+    },
+    {
+      "start": 3083.3800048828125,
+      "end": 3084.3800048828125,
+      "text": "By far."
+    },
+    {
+      "start": 3084.3800048828125,
+      "end": 3085.3800048828125,
+      "text": "Well, obviously."
+    },
+    {
+      "start": 3085.3800048828125,
+      "end": 3086.3800048828125,
+      "text": "Right."
+    },
+    {
+      "start": 3086.3800048828125,
+      "end": 3089.3800048828125,
+      "text": "And you see that, because if my English is better than someone else's French..."
+    },
+    {
+      "start": 3089.3800048828125,
+      "end": 3091.3800048828125,
+      "text": "Wait."
+    },
+    {
+      "start": 3091.3800048828125,
+      "end": 3094.3800048828125,
+      "text": "Yeah, if my French is worse than someone else's English,"
+    },
+    {
+      "start": 3094.3800048828125,
+      "end": 3096.3800048828125,
+      "text": "they're going to talk to me in English."
+    },
+    {
+      "start": 3096.3800048828125,
+      "end": 3097.3800048828125,
+      "text": "So you do see that."
+    },
+    {
+      "start": 3097.3800048828125,
+      "end": 3098.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3098.3800048828125,
+      "end": 3099.3800048828125,
+      "text": "So that's interesting."
+    },
+    {
+      "start": 3099.3800048828125,
+      "end": 3102.3800048828125,
+      "text": "Well, that also defines why Montreal is liberal."
+    },
+    {
+      "start": 3102.3800048828125,
+      "end": 3103.3800048828125,
+      "text": "Why?"
+    },
+    {
+      "start": 3103.3800048828125,
+      "end": 3105.3800048828125,
+      "text": "You think it's a language thing and not an education thing,"
+    },
+    {
+      "start": 3105.3800048828125,
+      "end": 3107.3800048828125,
+      "text": "like it is in America?"
+    },
+    {
+      "start": 3109.3800048828125,
+      "end": 3110.3800048828125,
+      "text": "I think..."
+    },
+    {
+      "start": 3110.3800048828125,
+      "end": 3111.3800048828125,
+      "text": "Here's what's so interesting."
+    },
+    {
+      "start": 3111.3800048828125,
+      "end": 3112.3800048828125,
+      "text": "Go for it."
+    },
+    {
+      "start": 3112.3800048828125,
+      "end": 3115.3800048828125,
+      "text": "I think for the Liberal Party, I do think it's a language issue."
+    },
+    {
+      "start": 3115.3800048828125,
+      "end": 3119.3800048828125,
+      "text": "Most Anglophones do vote Liberal."
+    },
+    {
+      "start": 3119.3800048828125,
+      "end": 3120.3800048828125,
+      "text": "Well, why?"
+    },
+    {
+      "start": 3120.3800048828125,
+      "end": 3121.3800048828125,
+      "text": "Well, because..."
+    },
+    {
+      "start": 3121.3800048828125,
+      "end": 3122.3800048828125,
+      "text": "And I actually voted, by the way."
+    },
+    {
+      "start": 3122.3800048828125,
+      "end": 3124.3800048828125,
+      "text": "Who did you vote for?"
+    },
+    {
+      "start": 3124.3800048828125,
+      "end": 3125.3800048828125,
+      "text": "I..."
+    },
+    {
+      "start": 3126.3800048828125,
+      "end": 3127.3800048828125,
+      "text": "I voted Liberal."
+    },
+    {
+      "start": 3127.3800048828125,
+      "end": 3128.3800048828125,
+      "text": "Okay."
+    },
+    {
+      "start": 3128.3800048828125,
+      "end": 3129.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3129.3800048828125,
+      "end": 3131.3800048828125,
+      "text": "But what's funny is that the Liberal..."
+    },
+    {
+      "start": 3131.3800048828125,
+      "end": 3132.3800048828125,
+      "text": "Who won in your district?"
+    },
+    {
+      "start": 3132.3800048828125,
+      "end": 3133.3800048828125,
+      "text": "The Liberals."
+    },
+    {
+      "start": 3133.3800048828125,
+      "end": 3138.3800048828125,
+      "text": "But what's funny is that the Liberal Party in Quebec is actually pretty center-right."
+    },
+    {
+      "start": 3138.3800048828125,
+      "end": 3139.3800048828125,
+      "text": "Really?"
+    },
+    {
+      "start": 3139.3800048828125,
+      "end": 3141.3800048828125,
+      "text": "So it's completely different from what you might..."
+    },
+    {
+      "start": 3141.3800048828125,
+      "end": 3144.3800048828125,
+      "text": "Is it different than the Ontario one?"
+    },
+    {
+      "start": 3144.3800048828125,
+      "end": 3145.3800048828125,
+      "text": "I don't know."
+    },
+    {
+      "start": 3145.3800048828125,
+      "end": 3146.3800048828125,
+      "text": "I don't know."
+    },
+    {
+      "start": 3146.3800048828125,
+      "end": 3148.3800048828125,
+      "text": "It's definitely way different from the American one."
+    },
+    {
+      "start": 3148.3800048828125,
+      "end": 3149.3800048828125,
+      "text": "Whereas you think Liberal Party..."
+    },
+    {
+      "start": 3149.3800048828125,
+      "end": 3150.3800048828125,
+      "text": "Well, yeah, of course."
+    },
+    {
+      "start": 3150.3800048828125,
+      "end": 3151.3800048828125,
+      "text": "Yeah, yeah, yeah."
+    },
+    {
+      "start": 3151.3800048828125,
+      "end": 3152.3800048828125,
+      "text": "So center-right."
+    },
+    {
+      "start": 3152.3800048828125,
+      "end": 3156.3800048828125,
+      "text": "So still pretty strict on, you know, some things."
+    },
+    {
+      "start": 3156.3800048828125,
+      "end": 3157.3800048828125,
+      "text": "Anyways."
+    },
+    {
+      "start": 3157.3800048828125,
+      "end": 3161.3800048828125,
+      "text": "But that is, like, primarily a language issue."
+    },
+    {
+      "start": 3161.3800048828125,
+      "end": 3164.3800048828125,
+      "text": "Most Anglophones do vote Liberal."
+    },
+    {
+      "start": 3164.3800048828125,
+      "end": 3166.3800048828125,
+      "text": "And most Anglophones live in Montreal."
+    },
+    {
+      "start": 3166.3800048828125,
+      "end": 3168.3800048828125,
+      "text": "Hence why most of the seats that the Liberals get..."
+    },
+    {
+      "start": 3168.3800048828125,
+      "end": 3173.3800048828125,
+      "text": "Actually, I think all but, like, a tiny minority came from the Montreal..."
+    },
+    {
+      "start": 3173.3800048828125,
+      "end": 3174.3800048828125,
+      "text": "Greater Montreal area."
+    },
+    {
+      "start": 3174.3800048828125,
+      "end": 3175.3800048828125,
+      "text": "Yeah, probably."
+    },
+    {
+      "start": 3175.3800048828125,
+      "end": 3176.3800048828125,
+      "text": "That makes sense."
+    },
+    {
+      "start": 3176.3800048828125,
+      "end": 3178.3800048828125,
+      "text": "Okay, now you live in Quebec City."
+    },
+    {
+      "start": 3178.3800048828125,
+      "end": 3182.3800048828125,
+      "text": "Well, now with the other parties, it's not a language issue."
+    },
+    {
+      "start": 3182.3800048828125,
+      "end": 3183.3800048828125,
+      "text": "Right?"
+    },
+    {
+      "start": 3183.3800048828125,
+      "end": 3184.3800048828125,
+      "text": "Because then there wouldn't be four..."
+    },
+    {
+      "start": 3184.3800048828125,
+      "end": 3186.3800048828125,
+      "text": "Then there wouldn't be three other parties."
+    },
+    {
+      "start": 3186.3800048828125,
+      "end": 3189.3800048828125,
+      "text": "They all want to preserve French."
+    },
+    {
+      "start": 3189.3800048828125,
+      "end": 3192.3800048828125,
+      "text": "Well, yeah, they won't win anything without that."
+    },
+    {
+      "start": 3192.3800048828125,
+      "end": 3193.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3193.3800048828125,
+      "end": 3194.3800048828125,
+      "text": "Good point."
+    },
+    {
+      "start": 3194.3800048828125,
+      "end": 3195.3800048828125,
+      "text": "They all want to preserve the French."
+    },
+    {
+      "start": 3195.3800048828125,
+      "end": 3198.3800048828125,
+      "text": "But it's how they react in opposition to English."
+    },
+    {
+      "start": 3198.3800048828125,
+      "end": 3201.3800048828125,
+      "text": "The Liberal Party say, well, no, we should lack some things."
+    },
+    {
+      "start": 3201.3800048828125,
+      "end": 3203.3800048828125,
+      "text": "Especially with the education."
+    },
+    {
+      "start": 3203.3800048828125,
+      "end": 3205.3800048828125,
+      "text": "Because the Liberal Party is actually pretty smart here."
+    },
+    {
+      "start": 3205.3800048828125,
+      "end": 3210.3800048828125,
+      "text": "And they're thinking, well, why are we making ourselves less competitive?"
+    },
+    {
+      "start": 3210.3800048828125,
+      "end": 3214.3800048828125,
+      "text": "Even if Concordia and McGill are English universities."
+    },
+    {
+      "start": 3214.3800048828125,
+      "end": 3219.3800048828125,
+      "text": "Why are we making ourselves less competitive in comparison to Ontario with the University of Toronto?"
+    },
+    {
+      "start": 3219.3800048828125,
+      "end": 3222.3800048828125,
+      "text": "Just because we're hijacking the price because they don't speak French."
+    },
+    {
+      "start": 3222.3800048828125,
+      "end": 3223.3800048828125,
+      "text": "It's like, no."
+    },
+    {
+      "start": 3223.3800048828125,
+      "end": 3224.3800048828125,
+      "text": "You know?"
+    },
+    {
+      "start": 3224.3800048828125,
+      "end": 3225.3800048828125,
+      "text": "Like, I do..."
+    },
+    {
+      "start": 3225.3800048828125,
+      "end": 3227.3800048828125,
+      "text": "They're getting that you are Quebec."
+    },
+    {
+      "start": 3227.3800048828125,
+      "end": 3228.3800048828125,
+      "text": "You are Quebec first."
+    },
+    {
+      "start": 3228.3800048828125,
+      "end": 3232.3800048828125,
+      "text": "But under that, you're Quebec in Canada."
+    },
+    {
+      "start": 3232.3800048828125,
+      "end": 3233.3800048828125,
+      "text": "That's their mindset."
+    },
+    {
+      "start": 3233.3800048828125,
+      "end": 3234.3800048828125,
+      "text": "Especially when it comes to education."
+    },
+    {
+      "start": 3234.3800048828125,
+      "end": 3235.3800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 3235.3800048828125,
+      "end": 3237.3800048828125,
+      "text": "They're trying to make them competitive."
+    },
+    {
+      "start": 3237.3800048828125,
+      "end": 3239.3800048828125,
+      "text": "And so, you know, it just happens that it's in English."
+    },
+    {
+      "start": 3239.3800048828125,
+      "end": 3241.3800048828125,
+      "text": "It just happens that it's in English."
+    },
+    {
+      "start": 3241.3800048828125,
+      "end": 3243.3800048828125,
+      "text": "And it just happens that Ontario speaks English."
+    },
+    {
+      "start": 3243.3800048828125,
+      "end": 3244.3800048828125,
+      "text": "Well, cool."
+    },
+    {
+      "start": 3244.3800048828125,
+      "end": 3246.3800048828125,
+      "text": "But you still want to attract them."
+    },
+    {
+      "start": 3246.3800048828125,
+      "end": 3247.3800048828125,
+      "text": "You know?"
+    },
+    {
+      "start": 3247.3800048828125,
+      "end": 3248.3800048828125,
+      "text": "And you might say..."
+    },
+    {
+      "start": 3248.3800048828125,
+      "end": 3251.3800048828125,
+      "text": "And this is what the CAC was thinking of."
+    },
+    {
+      "start": 3251.3800048828125,
+      "end": 3253.3800048828125,
+      "text": "And it's twisted, actually."
+    },
+    {
+      "start": 3253.3800048828125,
+      "end": 3256.3800048828125,
+      "text": "Because if you logically think it through, it doesn't make any sense."
+    },
+    {
+      "start": 3256.3800048828125,
+      "end": 3257.3800048828125,
+      "text": "What does the CAC think?"
+    },
+    {
+      "start": 3257.3800048828125,
+      "end": 3260.3800048828125,
+      "text": "Well, no, you all learn French."
+    },
+    {
+      "start": 3260.3800048828125,
+      "end": 3262.3800048828125,
+      "text": "And if you don't, we'll hijack your price."
+    },
+    {
+      "start": 3262.3800048828125,
+      "end": 3264.3800048828125,
+      "text": "Let's just hijack the price anyways."
+    },
+    {
+      "start": 3264.3800048828125,
+      "end": 3265.3800048828125,
+      "text": "Which they did."
+    },
+    {
+      "start": 3265.3800048828125,
+      "end": 3266.3800048828125,
+      "text": "So they hijacked the price."
+    },
+    {
+      "start": 3266.3800048828125,
+      "end": 3268.3800048828125,
+      "text": "I don't think that was their thought process."
+    },
+    {
+      "start": 3268.3800048828125,
+      "end": 3270.3800048828125,
+      "text": "Well, something along..."
+    },
+    {
+      "start": 3270.3800048828125,
+      "end": 3271.3800048828125,
+      "text": "No, I really mean that."
+    },
+    {
+      "start": 3271.3800048828125,
+      "end": 3272.3800048828125,
+      "text": "But I get the point."
+    },
+    {
+      "start": 3272.3800048828125,
+      "end": 3274.3800048828125,
+      "text": "Yeah, you get the point."
+    },
+    {
+      "start": 3275,
+      "end": 3277,
+      "text": "Really something along those lines"
+    },
+    {
+      "start": 3277.7200000286102,
+      "end": 3284.079999923706,
+      "text": "Hijack the price. Well, these people are just gonna leave Quebec. Anyways, it's like fair enough, but it's like true. It's true"
+    },
+    {
+      "start": 3284.920000076294,
+      "end": 3286.3599996566772,
+      "text": "true"
+    },
+    {
+      "start": 3286.3599996566772,
+      "end": 3287.3999996185303,
+      "text": "so"
+    },
+    {
+      "start": 3287.3999996185303,
+      "end": 3292.6399993896484,
+      "text": "They're coming in in the first place and that's still gonna give the university more money"
+    },
+    {
+      "start": 3292.6399993896484,
+      "end": 3297.239999771118,
+      "text": "Let's say and and and that trickles down back to the government somewhat like tiny"
+    },
+    {
+      "start": 3297.760000228882,
+      "end": 3300.420000076294,
+      "text": "So you so you still are creating revenue?"
+    },
+    {
+      "start": 3300.9799995422363,
+      "end": 3306.5400009155273,
+      "text": "See if you hijack the price what you're betting on is that the people who do come"
+    },
+    {
+      "start": 3307.259998321533,
+      "end": 3310.220001220703,
+      "text": "You're betting you're betting that you're not losing anything. So you're betting"
+    },
+    {
+      "start": 3311.180000305176,
+      "end": 3313.340000152588,
+      "text": "Fewer people but same amount of money"
+    },
+    {
+      "start": 3314.259998321533,
+      "end": 3316.259998321533,
+      "text": "It's like okay"
+    },
+    {
+      "start": 3316.259998321533,
+      "end": 3322.5800018310547,
+      "text": "Interesting, but I think they up the price so much that they're actually losing revenue"
+    },
+    {
+      "start": 3322.5800018310547,
+      "end": 3327.680000305176,
+      "text": "I think McGill right now is isn't isn't McGill and like pretty dire straits by no idea"
+    },
+    {
+      "start": 3328.319999694824,
+      "end": 3335.599998474121,
+      "text": "Like they're losing 18 million every year or something. Okay. Anyways, anyways, it wouldn't have been the it definitely"
+    },
+    {
+      "start": 3336.9199981689453,
+      "end": 3338.680000305176,
+      "text": "wouldn't have"
+    },
+    {
+      "start": 3338.680000305176,
+      "end": 3345.7600021362305,
+      "text": "Part of the reason is that right a lot of people come in generate more revenue and lower cost for everyone"
+    },
+    {
+      "start": 3345.7600021362305,
+      "end": 3349.5199966430664,
+      "text": "So that means a lot more people want to come. I think they cross the line where I"
+    },
+    {
+      "start": 3350,
+      "end": 3352,
+      "text": "really do think they cross the line where"
+    },
+    {
+      "start": 3352.6399993896484,
+      "end": 3354.720001220703,
+      "text": "they hijack the price so much that"
+    },
+    {
+      "start": 3354.720001220703,
+      "end": 3360.720001220703,
+      "text": "Quebec isn't competitive anymore in the education domain. Why are they gonna pay and think about it?"
+    },
+    {
+      "start": 3360.720001220703,
+      "end": 3363.9199981689453,
+      "text": "If you're from Ontario you go to McGill why it's cheaper"
+    },
+    {
+      "start": 3364.6399993896484,
+      "end": 3366.1600036621094,
+      "text": "comparatively speaking"
+    },
+    {
+      "start": 3366.1600036621094,
+      "end": 3372.2399978637695,
+      "text": "Then University of British Columbia, it's cheaper. Oh, but then you have to learn French. Well, I'm not going to use French in"
+    },
+    {
+      "start": 3373.120002746582,
+      "end": 3375.3600006103516,
+      "text": "Five years if they French requirement"
+    },
+    {
+      "start": 3376.319999694824,
+      "end": 3381.120002746582,
+      "text": "Yeah, you used to need a b2 by the time you graduated and I don't which is which is yeah"
+    },
+    {
+      "start": 3381.120002746582,
+      "end": 3383.120002746582,
+      "text": "Right, so explain that"
+    },
+    {
+      "start": 3383.7600021362305,
+      "end": 3388.879997253418,
+      "text": "No, it's good. They dropped it right but like really talk to that happen. They went it went to court. That's how oh, right"
+    },
+    {
+      "start": 3388.879997253418,
+      "end": 3396.1600036621094,
+      "text": "Oh, yeah, the Supreme Court and thankfully they said well, no, it's illegal and maybe they're actually thinking we should still make McGill competitive"
+    },
+    {
+      "start": 3396.1600036621094,
+      "end": 3400.400001525879,
+      "text": "And Concordia competitive, you know, that's maybe what they're thinking bishops see"
+    },
+    {
+      "start": 3401.4400024414062,
+      "end": 3403.4400024414062,
+      "text": "here here here"
+    },
+    {
+      "start": 3403.6799926757812,
+      "end": 3407.520004272461,
+      "text": "Shows a reflection of their thinking where they're not doing it for Bishop's University out in Sherbrooke"
+    },
+    {
+      "start": 3407.520004272461,
+      "end": 3409.759994506836,
+      "text": "Why bishops only has 3,000 students?"
+    },
+    {
+      "start": 3410.5599975585938,
+      "end": 3413.279998779297,
+      "text": "So so they're they're assuming no one's going to bishops"
+    },
+    {
+      "start": 3413.3600006103516,
+      "end": 3418.8800048828125,
+      "text": "They're assuming all the people in bishops probably came from like the eastern the anglophones from the eastern townships"
+    },
+    {
+      "start": 3419.039993286133,
+      "end": 3421.520004272461,
+      "text": "It means it's like it's like two high schools put together"
+    },
+    {
+      "start": 3422.1600036621094,
+      "end": 3424.1600036621094,
+      "text": "So they so they exempted bishops"
+    },
+    {
+      "start": 3424.960006713867,
+      "end": 3428.240005493164,
+      "text": "But you know concordia concordia is massive"
+    },
+    {
+      "start": 3429.1000061035156,
+      "end": 3434.3200073242188,
+      "text": "60,000 students. Yeah, it's big. It's it's an insanely big. Yeah, and and so"
+    },
+    {
+      "start": 3434.3999938964844,
+      "end": 3440.720001220703,
+      "text": "It's it's insanely big. Yeah, and and so you're trying to bring in a lot of people anyways, where was I going with this?"
+    },
+    {
+      "start": 3441.1199951171875,
+      "end": 3445.1199951171875,
+      "text": "This is why it appeals. This is why the liberal party appeals to the anglophone. Why?"
+    },
+    {
+      "start": 3446.1600036621094,
+      "end": 3450.240005493164,
+      "text": "The education issue. Okay, which I just yeah, what's so funny though?"
+    },
+    {
+      "start": 3450.3200073242188,
+      "end": 3455.6000061035156,
+      "text": "I'm, not sure if you know, but quebec the quebec conservatives have made like a stunning leap"
+    },
+    {
+      "start": 3455.9199981689453,
+      "end": 3459.199996948242,
+      "text": "What do you mean? Like they they've got more seats than expected. Okay"
+    },
+    {
+      "start": 3460.3200073242188,
+      "end": 3462.960006713867,
+      "text": "And they're they're centered around quebec city"
+    },
+    {
+      "start": 3463.3600006103516,
+      "end": 3466,
+      "text": "Really so montreal is liberal. Yeah"
+    },
+    {
+      "start": 3466.720001220703,
+      "end": 3472.720001220703,
+      "text": "Quebec city is conservative and the rest and the rest is picked up by the part and the rest is picked up by the party"
+    },
+    {
+      "start": 3472.779998779297,
+      "end": 3476.960006713867,
+      "text": "Quebecois bro now what's funny? I think if you actually do it in terms of"
+    },
+    {
+      "start": 3477.6000061035156,
+      "end": 3480.479995727539,
+      "text": "Like how much people live where?"
+    },
+    {
+      "start": 3482.960006713867,
+      "end": 3486.720001220703,
+      "text": "Because not a lot of people live in those regions, yeah, that's the same thing in new york"
+    },
+    {
+      "start": 3486.800003051758,
+      "end": 3489.199996948242,
+      "text": "You see a big map. It's all red and the new york is blue"
+    },
+    {
+      "start": 3489.8399963378906,
+      "end": 3495.6199951171875,
+      "text": "Right, but yet but yet new york is democratic. What's the point? Well, that's the red red being republican"
+    },
+    {
+      "start": 3496.0800018310547,
+      "end": 3501.279998779297,
+      "text": "Right, but your entire but your state but new york is a democratic. I'm saying you look at the map. It's all"
+    },
+    {
+      "start": 3501.8399963378906,
+      "end": 3503.8399963378906,
+      "text": "Yeah"
+    },
+    {
+      "start": 3504.720001220703,
+      "end": 3508.3999938964844,
+      "text": "Right what i'm trying to right but what i'm trying to say here is that"
+    },
+    {
+      "start": 3509.6799926757812,
+      "end": 3516.5599975585938,
+      "text": "Um, it doesn't work in quebec like that where if montreal is all and and quebec city the two major cities"
+    },
+    {
+      "start": 3517.039993286133,
+      "end": 3522.8800048828125,
+      "text": "They're not party. Quebec. They're not party. Quebecois yet party. Quebecois still is still a minority"
+    },
+    {
+      "start": 3523.9199981689453,
+      "end": 3528.6399993896484,
+      "text": "Right because because what they're doing is seats per region instead of total number of votes"
+    },
+    {
+      "start": 3530.3999938964844,
+      "end": 3532.3999938964844,
+      "text": "So imagine it feels like in new york"
+    },
+    {
+      "start": 3533.760009765625,
+      "end": 3540.0799865722656,
+      "text": "It instead of how much actual votes you have it's how much regions could you pick up in which case the republican party would win"
+    },
+    {
+      "start": 3540.3999938964844,
+      "end": 3542.0799865722656,
+      "text": "But that isn't fair"
+    },
+    {
+      "start": 3542.0799865722656,
+      "end": 3547.040008544922,
+      "text": "Yeah, because because a lot more people voted democrat democratic, um"
+    },
+    {
+      "start": 3547.8399963378906,
+      "end": 3548.959991455078,
+      "text": "for the"
+    },
+    {
+      "start": 3548.959991455078,
+      "end": 3553.9200134277344,
+      "text": "Yeah democratic. Well, it's just that the more densely populated regions also have more regions"
+    },
+    {
+      "start": 3554.7999877929688,
+      "end": 3557.6799926757812,
+      "text": "Like there's more districts in new york than there are upstate"
+    },
+    {
+      "start": 3558.3200073242188,
+      "end": 3561.2000122070312,
+      "text": "You know what? I mean? Oh fair enough fair enough. I mean i'm sure is that true?"
+    },
+    {
+      "start": 3561.279998779297,
+      "end": 3567.2000122070312,
+      "text": "It's also true in here like huh? Maybe west mount san luis is not at all the same size as"
+    },
+    {
+      "start": 3568.0799865722656,
+      "end": 3570.239990234375,
+      "text": "Yeah, west mount isn't even montreal, eh"
+    },
+    {
+      "start": 3570.7999877929688,
+      "end": 3575.6799926757812,
+      "text": "It's a town city, but we're in right now west mount san luis. That's what the district is called. Oh, really?"
+    },
+    {
+      "start": 3575.760009765625,
+      "end": 3580.1600036621094,
+      "text": "I don't know why I haven't figured that. Well, I thought that was oh saint louis. Yeah, I thought that was in west mount"
+    },
+    {
+      "start": 3580.1600036621094,
+      "end": 3584.0799865722656,
+      "text": "Two of course, so it's west mount and saint louis. Okay. I didn't know that. Yeah, but obviously"
+    },
+    {
+      "start": 3584.0799865722656,
+      "end": 3585.2000122070312,
+      "text": "I really don't know"
+    },
+    {
+      "start": 3585.2000122070312,
+      "end": 3591.040008544922,
+      "text": "Right, right, right, right. I'm not surprised. This is english. Wait, actually it might not"
+    },
+    {
+      "start": 3591.6799926757812,
+      "end": 3595.4400024414062,
+      "text": "Cut out west. I don't know. I forgot. I forgot. I forgot. Okay, I forgot. Yeah, but yeah"
+    },
+    {
+      "start": 3595.4400024414062,
+      "end": 3599.760009765625,
+      "text": "Yeah, but yeah, yeah. Yeah. No. Anyways, really weird stuff. Quebec"
+    },
+    {
+      "start": 3600.7999877929688,
+      "end": 3602.7999877929688,
+      "text": "Quebec city conservative"
+    },
+    {
+      "start": 3602.9400024414062,
+      "end": 3609.760009765625,
+      "text": "Montreal liberal everywhere else party cabicois really insane. Actually, I think I think west mount saint louis went qs"
+    },
+    {
+      "start": 3610.720001220703,
+      "end": 3614.0799865722656,
+      "text": "No, I think a lot of montreal. I think a lot of downtown montreal went qs"
+    },
+    {
+      "start": 3615.6000061035156,
+      "end": 3616.959991455078,
+      "text": "um"
+    },
+    {
+      "start": 3616.959991455078,
+      "end": 3618.480010986328,
+      "text": "I know east"
+    },
+    {
+      "start": 3618.480010986328,
+      "end": 3621.8399963378906,
+      "text": "I know east montreal that appalling place is all french. Um"
+    },
+    {
+      "start": 3622.7999877929688,
+      "end": 3626.5599975585938,
+      "text": "Um, which is interesting it's interesting it's interesting"
+    },
+    {
+      "start": 3628.8800048828125,
+      "end": 3630.0799865722656,
+      "text": "Um"
+    },
+    {
+      "start": 3630.0799865722656,
+      "end": 3634.6400146484375,
+      "text": "But you definitely cannot get by in english there. It's really and and but for me I don't care"
+    },
+    {
+      "start": 3634.8800048828125,
+      "end": 3639.2000122070312,
+      "text": "Fuck for me. I don't care because I could still manage a french. Yeah, you could just tell them more"
+    },
+    {
+      "start": 3640.720001220703,
+      "end": 3642.720001220703,
+      "text": "Unless at ease unless"
+    },
+    {
+      "start": 3645.6799926757812,
+      "end": 3648.8800048828125,
+      "text": "Right, right, right. Okay. Okay. So here here's the number of seats"
+    },
+    {
+      "start": 3649.8399963378906,
+      "end": 3651.8399963378906,
+      "text": "Okay, nine"
+    },
+    {
+      "start": 3652.720001220703,
+      "end": 3659.279998779297,
+      "text": "I wonder how much people actually voted. I think the stat said 66 of all quebecers voted. Oh, yeah"
+    },
+    {
+      "start": 3660.0799865722656,
+      "end": 3661.519989013672,
+      "text": "Okay, this is good"
+    },
+    {
+      "start": 3661.519989013672,
+      "end": 3665.519989013672,
+      "text": "So east montreal, so where are we? No, we're not there. Where what is this?"
+    },
+    {
+      "start": 3666.5599975585938,
+      "end": 3667.9200134277344,
+      "text": "that's"
+    },
+    {
+      "start": 3667.9200134277344,
+      "end": 3669.9200134277344,
+      "text": "montreal west"
+    },
+    {
+      "start": 3672.720001220703,
+      "end": 3674.720001220703,
+      "text": "Yo, no, we're not there"
+    },
+    {
+      "start": 3674.7999877929688,
+      "end": 3676,
+      "text": "Where are we?"
+    },
+    {
+      "start": 3676,
+      "end": 3682.239990234375,
+      "text": "Dude, I like want to see where the where are we this west montreal. Okay, we voted. Never mind. We voted. Um, yeah, we"
+    },
+    {
+      "start": 3685.040008544922,
+      "end": 3690.959991455078,
+      "text": "My people voted liberal but like again surrounded by qs that's interesting surrounded. Yeah the more well"
+    },
+    {
+      "start": 3691.040008544922,
+      "end": 3693.3599853515625,
+      "text": "You know why like how many is that? One two, three"
+    },
+    {
+      "start": 3693.6000061035156,
+      "end": 3698.3200073242188,
+      "text": "Yeah, they're all they're literally five of the majority of the qs seats are like right here"
+    },
+    {
+      "start": 3698.3999938964844,
+      "end": 3700.3999938964844,
+      "text": "And you know why because you have ukma"
+    },
+    {
+      "start": 3701.040008544922,
+      "end": 3702.480010986328,
+      "text": "Is that qs?"
+    },
+    {
+      "start": 3702.480010986328,
+      "end": 3705.519989013672,
+      "text": "Particular well, no, it's french. It's french, you know, but like"
+    },
+    {
+      "start": 3706.3200073242188,
+      "end": 3708.3200073242188,
+      "text": "There's a lot of french universities, you know"
+    },
+    {
+      "start": 3708.8800048828125,
+      "end": 3710.8800048828125,
+      "text": "well, yeah, uh"
+    },
+    {
+      "start": 3710.8800048828125,
+      "end": 3712.8800048828125,
+      "text": "Well, you got university de mayal"
+    },
+    {
+      "start": 3713.9200134277344,
+      "end": 3717.279998779297,
+      "text": "You cam. All right. Can I see what else do you have? I'm curious about sherbrooke"
+    },
+    {
+      "start": 3719.1199951171875,
+      "end": 3724.0799865722656,
+      "text": "Eastern challenges i'm sure voted liberal. This is sherbrooke, right? Oh, yeah. Yep. You have two more"
+    },
+    {
+      "start": 3724.1600036621094,
+      "end": 3727.6799926757812,
+      "text": "You have two more qs's in sherbrooke. Yeah, but you got one liberal and this is"
+    },
+    {
+      "start": 3728.959991455078,
+      "end": 3730.959991455078,
+      "text": "Okay"
+    },
+    {
+      "start": 3732.8800048828125,
+      "end": 3734.8800048828125,
+      "text": "And then you get into a sea of"
+    },
+    {
+      "start": 3735.279998779297,
+      "end": 3737.279998779297,
+      "text": "Yeah, there it goes. Wow"
+    },
+    {
+      "start": 3738.3999938964844,
+      "end": 3745.4400024414062,
+      "text": "But mind you and this is all one district. I love that. Wait, how many votes in 8 000 in this area?"
+    },
+    {
+      "start": 3747.040008544922,
+      "end": 3749.279998779297,
+      "text": "It's all the it's all the hydro quebec workers, it's all the hydro"
+    },
+    {
+      "start": 3751.279998779297,
+      "end": 3756.3200073242188,
+      "text": "Would be hilarious if like all of all of this and then this district because of the hydro quebec workers"
+    },
+    {
+      "start": 3756.3200073242188,
+      "end": 3758.480010986328,
+      "text": "It was like something else. Could you imagine that would be hilarious?"
+    },
+    {
+      "start": 3759.040008544922,
+      "end": 3763.9200134277344,
+      "text": "Could you imagine actually no, it's funny what they actually fucked up the map what uh"
+    },
+    {
+      "start": 3764.959991455078,
+      "end": 3767.6799926757812,
+      "text": "They included part of newfoundland in here. What do you mean?"
+    },
+    {
+      "start": 3768.239990234375,
+      "end": 3770.239990234375,
+      "text": "They like it's it's a controversy"
+    },
+    {
+      "start": 3771.040008544922,
+      "end": 3775.040008544922,
+      "text": "Is there like a a like if you actually look at the map wait?"
+    },
+    {
+      "start": 3776.959991455078,
+      "end": 3778.959991455078,
+      "text": "You see how it's a straight line"
+    },
+    {
+      "start": 3778.959991455078,
+      "end": 3780.959991455078,
+      "text": "Yeah, okay. Look look closely"
+    },
+    {
+      "start": 3781.6799926757812,
+      "end": 3783.8399963378906,
+      "text": "It's not a straight line. Oh, that's not a straight line"
+    },
+    {
+      "start": 3784.720001220703,
+      "end": 3789.9199829101562,
+      "text": "Part of this is newfoundland. Wait, wait, why is they fucked up the map? Why is it so?"
+    },
+    {
+      "start": 3791.0399780273438,
+      "end": 3796.0800170898438,
+      "text": "Look, yeah, I I I concur. Yeah, I mean like this is pretty clear"
+    },
+    {
+      "start": 3796.47998046875,
+      "end": 3799.280029296875,
+      "text": "Here's the island and then if you go that's right the island should be a straight line"
+    },
+    {
+      "start": 3799.760009765625,
+      "end": 3803.280029296875,
+      "text": "Here's the island if you go up from the island, it is a straight line. You're bullshitting"
+    },
+    {
+      "start": 3803.9199829101562,
+      "end": 3808.239990234375,
+      "text": "No, it isn't. Yeah, it is. You're looking at the wrong line. This is this is more or less a straight line"
+    },
+    {
+      "start": 3808.4000244140625,
+      "end": 3813.52001953125,
+      "text": "This is the line wait unless it's what no, that's the sea. Oh, that is the sea. I'm, sorry"
+    },
+    {
+      "start": 3814.5599975585938,
+      "end": 3817.9199829101562,
+      "text": "I'm bugging. No, you're good. You're good. You're good. Yeah, it is. Wait, why do they do that?"
+    },
+    {
+      "start": 3818,
+      "end": 3821.280029296875,
+      "text": "They included part and so and so cbc newfoundland is saying"
+    },
+    {
+      "start": 3821.760009765625,
+      "end": 3826.9600219726562,
+      "text": "When you when you showed the electoral map, could you please get rid of the newfoundland territories out of there?"
+    },
+    {
+      "start": 3827.9199829101562,
+      "end": 3831.1199951171875,
+      "text": "Wait, why do they do that? I have no clue. I think it's a mistake. Like, do you know?"
+    },
+    {
+      "start": 3831.4400024414062,
+      "end": 3836.47998046875,
+      "text": "No, there's not a dispute there shouldn't be I think they just fucked. I hope not like quebec is a big exception of canada"
+    },
+    {
+      "start": 3836.5599975585938,
+      "end": 3842.1599731445312,
+      "text": "Yeah, I think they just fucked up. Yeah, isn't that crazy? And it's it's crazy how they didn't even fix it yet"
+    },
+    {
+      "start": 3842.239990234375,
+      "end": 3845.280029296875,
+      "text": "Yeah, the line is up. Wait. No, there should be one more up there"
+    },
+    {
+      "start": 3847.2000122070312,
+      "end": 3849.2000122070312,
+      "text": "No, look"
+    },
+    {
+      "start": 3850,
+      "end": 3852.9600219726562,
+      "text": "Yeah, that is insane, yeah, it's kind of crazy"
+    },
+    {
+      "start": 3854.6400146484375,
+      "end": 3856.6400146484375,
+      "text": "Yeah, so what they did was they added like"
+    },
+    {
+      "start": 3859.0399780273438,
+      "end": 3862.1599731445312,
+      "text": "Labrador it's kind of funny in there. I hope they didn't count votes from there"
+    },
+    {
+      "start": 3862.719970703125,
+      "end": 3864.719970703125,
+      "text": "Like I hope they didn't send the balance"
+    },
+    {
+      "start": 3864.7999877929688,
+      "end": 3869.5999755859375,
+      "text": "I really hope not either. No, I doubt it. I but I think when they because in the government you need like an address"
+    },
+    {
+      "start": 3869.8400268554688,
+      "end": 3874.719970703125,
+      "text": "Yeah, yeah, yeah, yeah, but I think in the map when they show they do include it, okay, but then yeah"
+    },
+    {
+      "start": 3875.3599853515625,
+      "end": 3877.9400024414062,
+      "text": "Look at quebec. Look at quebec solidae"
+    },
+    {
+      "start": 3879.2000122070312,
+      "end": 3884.3200073242188,
+      "text": "Wait, is that sherbrooke or quebec? That's quebec city. Okay. Can you show me sherbrooke? So I thought that was sherbrooke"
+    },
+    {
+      "start": 3887.280029296875,
+      "end": 3891.280029296875,
+      "text": "Is is this sherbrooke? Yeah, that's just oh they have one more seat for qs. Okay. Yeah. Yeah"
+    },
+    {
+      "start": 3891.9199829101562,
+      "end": 3894.6400146484375,
+      "text": "Okay, interesting and then that's liberals. Okay"
+    },
+    {
+      "start": 3895.6799926757812,
+      "end": 3898.6400146484375,
+      "text": "Yeah, i'm not surprised eastern townships are yeah"
+    },
+    {
+      "start": 3900.3200073242188,
+      "end": 3902.9600219726562,
+      "text": "Liberal no really interesting stuff. Um"
+    },
+    {
+      "start": 3903.5999755859375,
+      "end": 3905.5999755859375,
+      "text": "But again, they're they are the minority"
+    },
+    {
+      "start": 3905.8400268554688,
+      "end": 3908.5599975585938,
+      "text": "So that means they can't get they can't get the referendum"
+    },
+    {
+      "start": 3908.9600219726562,
+      "end": 3913.8400268554688,
+      "text": "They actually can't because if they want to pass laws, they it has they have to find an allying. Yeah"
+    },
+    {
+      "start": 3914.5599975585938,
+      "end": 3919.2000122070312,
+      "text": "They have to find an allying party, which the best one to do would probably be qs"
+    },
+    {
+      "start": 3919.280029296875,
+      "end": 3924,
+      "text": "But they're right, but they only have nine seats, right? But but that's enough. That's enough. Is it? Oh, yeah, I guess"
+    },
+    {
+      "start": 3924.7999877929688,
+      "end": 3926.7999877929688,
+      "text": "They need any five"
+    },
+    {
+      "start": 3926.7999877929688,
+      "end": 3929.52001953125,
+      "text": "But what i'm what i'm saying is yeah, maybe yeah"
+    },
+    {
+      "start": 3930,
+      "end": 3934.2199997901917,
+      "text": "What I'm saying is QS is never gonna go with them because QS wants their own demands as well"
+    },
+    {
+      "start": 3934.2199997901917,
+      "end": 3938.840000152588,
+      "text": "No, but QS wants to separate too. I know but not in the same way. Okay, fair enough"
+    },
+    {
+      "start": 3938.840000152588,
+      "end": 3941.6400003433228,
+      "text": "Like at least this is what I read obviously, I'm I'm very yeah"
+    },
+    {
+      "start": 3941.6400003433228,
+      "end": 3948.159999847412,
+      "text": "No, that's interesting. But from what I read like it's they would yeah, apparently their vibe is that they would never collaborate on that"
+    },
+    {
+      "start": 3949.4400005340576,
+      "end": 3955.159999847412,
+      "text": "Because QS would only do it on their terms. That's interesting, which is like, yeah, really interesting. That's really French thinking"
+    },
+    {
+      "start": 3955.159999847412,
+      "end": 3956.2000007629395,
+      "text": "I'm sorry"
+    },
+    {
+      "start": 3956.680000305176,
+      "end": 3961.920000076294,
+      "text": "You know what I just say something real quick where I thought hmm, is there such thing as French thinking I thought yes"
+    },
+    {
+      "start": 3962.159999847412,
+      "end": 3964.159999847412,
+      "text": "Okay, so imagine we're"
+    },
+    {
+      "start": 3964.159999847412,
+      "end": 3965.9599990844727,
+      "text": "Imagine you're talking to someone in Spanish"
+    },
+    {
+      "start": 3965.9599990844727,
+      "end": 3972.279998779297,
+      "text": "You have a great 30-minute conversation and then 30 minutes in you ask the guy they speak Spanish this happened to me in French"
+    },
+    {
+      "start": 3972.279998779297,
+      "end": 3974.279998779297,
+      "text": "I was talking to the guy in French"
+    },
+    {
+      "start": 3974.6399993896484,
+      "end": 3976.4799995422363,
+      "text": "great conversation"
+    },
+    {
+      "start": 3976.4799995422363,
+      "end": 3978.4799995422363,
+      "text": "Talking about what I was doing"
+    },
+    {
+      "start": 3978.9199981689453,
+      "end": 3985.340000152588,
+      "text": "Like I understood everything he was saying great conversation in French. He actually asks me 30 minutes in so do you speak French?"
+    },
+    {
+      "start": 3986.680000305176,
+      "end": 3992.1199989318848,
+      "text": "And I said, I'd actually told him this in French. What language do you think I'm talking to you in right now?"
+    },
+    {
+      "start": 3992.1199989318848,
+      "end": 3994.319999694824,
+      "text": "Mm-hmm. He said I don't know. I"
+    },
+    {
+      "start": 3994.879997253418,
+      "end": 4000.680000305176,
+      "text": "said well, I'm talking French to you aren't I and he says yeah, and I said I"
+    },
+    {
+      "start": 4001.800003051758,
+      "end": 4003.800003051758,
+      "text": "Was stunned I was done. I"
+    },
+    {
+      "start": 4004.800003051758,
+      "end": 4006.800003051758,
+      "text": "was stunned"
+    },
+    {
+      "start": 4011.4400024414062,
+      "end": 4015.6399993896484,
+      "text": "It's a really bizarre interaction, but I'm not surprised that it's a French speaker"
+    },
+    {
+      "start": 4015.680000305176,
+      "end": 4018.879997253418,
+      "text": "Yeah, right. You would not have to do that in English. You wouldn't do that in English"
+    },
+    {
+      "start": 4018.879997253418,
+      "end": 4022.5199966430664,
+      "text": "Actually, if you do that in English, you know, I I you'd be racist"
+    },
+    {
+      "start": 4026.8399963378906,
+      "end": 4028.8399963378906,
+      "text": "That's funny no, but like"
+    },
+    {
+      "start": 4029.1600036621094,
+      "end": 4033.4800033569336,
+      "text": "What the fuck? Yeah, but the actual fuck like that's weird. That is weird"
+    },
+    {
+      "start": 4033.720001220703,
+      "end": 4040.400001525879,
+      "text": "That is weird. Unless he's thinking he's speaking Quebecois and I speak French. No, that's the only explanation I could actually"
+    },
+    {
+      "start": 4041.279998779297,
+      "end": 4043.279998779297,
+      "text": "Yeah, yeah"
+    },
+    {
+      "start": 4043.5599975585938,
+      "end": 4050.3600006103516,
+      "text": "Yeah, will we get a referendum 30% of Quebecers say they do they want one the other 70% say no"
+    },
+    {
+      "start": 4050.4800033569336,
+      "end": 4056.0800018310547,
+      "text": "So right, but the difference is who right because that doesn't equate to the votes of the referendum. That's right"
+    },
+    {
+      "start": 4056.0800018310547,
+      "end": 4058.039993286133,
+      "text": "So it's interesting because I think"
+    },
+    {
+      "start": 4058.039993286133,
+      "end": 4061.300003051758,
+      "text": "Party, Quebec will offer something new they offer something new"
+    },
+    {
+      "start": 4064.8800048828125,
+      "end": 4071.3999938964844,
+      "text": "Tight so tightening on a lot of things and Quebecers seem to be in favor of that immigration"
+    },
+    {
+      "start": 4073.3600006103516,
+      "end": 4079.8399963378906,
+      "text": "What's interesting is that they are actually if party kept me I really hate to say this but part I could see why party can"
+    },
+    {
+      "start": 4079.8399963378906,
+      "end": 4084.699996948242,
+      "text": "Be caught is attractive. They're actually planning to lack some of the English laws"
+    },
+    {
+      "start": 4085.3200073242188,
+      "end": 4087.3200073242188,
+      "text": "French French English law. So for example"
+    },
+    {
+      "start": 4088.199996948242,
+      "end": 4093.6799926757812,
+      "text": "Right now if you were to send an email to let's say you're an owner of a business and you were to send an email"
+    },
+    {
+      "start": 4094.1199951171875,
+      "end": 4099.639999389648,
+      "text": "With more than five people to be in French. Mm-hmm. Well the party can be caught what if it's in Spanish?"
+    },
+    {
+      "start": 4100.360000610352,
+      "end": 4107.3800048828125,
+      "text": "Well, then you broke the law, okay, no you broke the law what if I have like a Latin store you broke the law"
+    },
+    {
+      "start": 4108.279998779297,
+      "end": 4110.199996948242,
+      "text": "Are you sure?"
+    },
+    {
+      "start": 4110.199996948242,
+      "end": 4114.279998779297,
+      "text": "You have to have French. You have to have French. Okay, it has to be translated"
+    },
+    {
+      "start": 4114.279998779297,
+      "end": 4121.399993896484,
+      "text": "And so it's so funny because if you're oh my god, maybe you're a language professor at McGill"
+    },
+    {
+      "start": 4121.399993896484,
+      "end": 4127.279998779297,
+      "text": "Yeah, and you have fellow Italian professors. Yeah, you can't actually speak in Italian to them. Yeah"
+    },
+    {
+      "start": 4128.240005493164,
+      "end": 4131.559997558594,
+      "text": "Actually the English professors can't even speak to each other in English"
+    },
+    {
+      "start": 4132.080001831055,
+      "end": 4136.639999389648,
+      "text": "Technically speaking. Mm-hmm. Officially speaking. They can't it's against the law. I got you"
+    },
+    {
+      "start": 4137.600006103516,
+      "end": 4138.960006713867,
+      "text": "insane"
+    },
+    {
+      "start": 4138.960006713867,
+      "end": 4145.360000610352,
+      "text": "Totalitarian is what I call it and I and people laugh when I say that but when you think they did in Soviet Russia in Soviet"
+    },
+    {
+      "start": 4145.360000610352,
+      "end": 4150,
+      "text": "Union if you didn't speak and you could have spoken fluent Russian, by the way"
+    },
+    {
+      "start": 4150,
+      "end": 4156.919998168945,
+      "text": "I remember reading the Gulag Archipelago and it's it's this fat. It's this Mongolian guy. It's this Kazakh"
+    },
+    {
+      "start": 4157.399993896484,
+      "end": 4161.559997558594,
+      "text": "No, no Mongolian guy. He speaks fluent Russian. By the way, he's calling his family"
+    },
+    {
+      "start": 4162,
+      "end": 4164.360000610352,
+      "text": "he's calling his family in Mongolian and"
+    },
+    {
+      "start": 4164.720001220703,
+      "end": 4172.440002441406,
+      "text": "the the agents picked up on the phone call and because he spoke Mongolian that was viewed as enough evidence to conspire against the state and"
+    },
+    {
+      "start": 4172.440002441406,
+      "end": 4174.440002441406,
+      "text": "Send have been to the Gulag for 10 years"
+    },
+    {
+      "start": 4175.520004272461,
+      "end": 4177.8800048828125,
+      "text": "Insane considering he actually spoke fluent"
+    },
+    {
+      "start": 4178.639999389648,
+      "end": 4180.639999389648,
+      "text": "fluent Russian and"
+    },
+    {
+      "start": 4180.919998168945,
+      "end": 4184.199996948242,
+      "text": "And so and so the Soviet Union has done this before"
+    },
+    {
+      "start": 4184.919998168945,
+      "end": 4191.1199951171875,
+      "text": "You had to speak Russian actually you had to only speak Russian I should say that you had to only speak Russian, um"
+    },
+    {
+      "start": 4192.440002441406,
+      "end": 4195.320007324219,
+      "text": "Insane. Yeah, I'm seeing the point"
+    },
+    {
+      "start": 4196.279998779297,
+      "end": 4198.279998779297,
+      "text": "Sorry, so I feel like I've been talking"
+    },
+    {
+      "start": 4199.600006103516,
+      "end": 4203.980010986328,
+      "text": "Like I I've just we've we've heard this before and what I'm saying is like right"
+    },
+    {
+      "start": 4203.980010986328,
+      "end": 4209.600006103516,
+      "text": "Yeah, I don't know if it's quite totalitarian yet. I can see how you're seeing the beginnings of it"
+    },
+    {
+      "start": 4209.600006103516,
+      "end": 4213.320007324219,
+      "text": "I don't think this has been a thing for a while. Good point"
+    },
+    {
+      "start": 4213.440002441406,
+      "end": 4216.3599853515625,
+      "text": "I don't think it back is like the same thing as Soviet Russia"
+    },
+    {
+      "start": 4217.519989013672,
+      "end": 4223.320007324219,
+      "text": "Right now don't get too ahead of yourself. Yeah. Yeah, I'll give you that. I'll give you that but I but I get the point"
+    },
+    {
+      "start": 4223.320007324219,
+      "end": 4230.279998779297,
+      "text": "I sympathize with it, but it's really interesting. Yeah for just in the language just talking about language. There might be some similarities, you know"
+    },
+    {
+      "start": 4231.079986572266,
+      "end": 4235.679992675781,
+      "text": "Yeah, so we'll see how it evolves. We'll see. Hopefully when does the government start I"
+    },
+    {
+      "start": 4236.440002441406,
+      "end": 4241.3599853515625,
+      "text": "Think now I think now. Yeah, um the part of poor poor khak"
+    },
+    {
+      "start": 4241.3599853515625,
+      "end": 4246.079986572266,
+      "text": "I mean, yeah poor khak bro zero. Oh my god. Why would it down to zero downfall?"
+    },
+    {
+      "start": 4247.3599853515625,
+      "end": 4249.3599853515625,
+      "text": "That's crazy Christian for shed"
+    },
+    {
+      "start": 4249.760009765625,
+      "end": 4251.760009765625,
+      "text": "Did it did a speech?"
+    },
+    {
+      "start": 4251.799987792969,
+      "end": 4258.720001220703,
+      "text": "Commemorating that wasn't expected right? No, it was it was wait. Why was it? Why would you like how can you expect the downfall of a majority?"
+    },
+    {
+      "start": 4258.720001220703,
+      "end": 4260.1199951171875,
+      "text": "Oh"
+    },
+    {
+      "start": 4260.1199951171875,
+      "end": 4262.399993896484,
+      "text": "Actually, it was projected but like how"
+    },
+    {
+      "start": 4263.079986572266,
+      "end": 4267.040008544922,
+      "text": "Like how can you predict like such a big are people do like what they vote for?"
+    },
+    {
+      "start": 4267.040008544922,
+      "end": 4272.6400146484375,
+      "text": "They did they do polls on you know, but beforehand like before the voting. Yeah before polls started"
+    },
+    {
+      "start": 4272.6400146484375,
+      "end": 4277.1199951171875,
+      "text": "I have no clue. I honestly I'm gonna have to search into this. Yeah, I have no clue insane"
+    },
+    {
+      "start": 4277.399993896484,
+      "end": 4283.320007324219,
+      "text": "Yeah, Christian for a shirt did like a 20-minute speech. I mean by by five minutes. I felt bad for her. She's ended now"
+    },
+    {
+      "start": 4283.700012207031,
+      "end": 4285.700012207031,
+      "text": "She kept saying thank you. Thank you. Um"
+    },
+    {
+      "start": 4286.399993896484,
+      "end": 4291.079986572266,
+      "text": "Quebecers have their prey tried we tried we tried fuck for 20 minutes"
+    },
+    {
+      "start": 4292.040008544922,
+      "end": 4296.920013427734,
+      "text": "She tried hard she really tried hard she wanted her last minutes of fame"
+    },
+    {
+      "start": 4297.160003662109,
+      "end": 4300.239990234375,
+      "text": "It's actually really funny because I saw this thing. We're oh, yeah"
+    },
+    {
+      "start": 4302.720001220703,
+      "end": 4305.519989013672,
+      "text": "Who oh my god, who was the former premier what's his name?"
+    },
+    {
+      "start": 4306.799987792969,
+      "end": 4310.299987792969,
+      "text": "What's his name? I should know this but not me"
+    },
+    {
+      "start": 4311.760009765625,
+      "end": 4313.760009765625,
+      "text": "Wrong guy the guy"
+    },
+    {
+      "start": 4313.799987792969,
+      "end": 4320.320007324219,
+      "text": "I know his face. Yeah. Yeah. Anyway, it's funny because it's set up resigned in January 2026"
+    },
+    {
+      "start": 4320.799987792969,
+      "end": 4322.799987792969,
+      "text": "for Chet resign"
+    },
+    {
+      "start": 4324.799987792969,
+      "end": 4329.839996337891,
+      "text": "That was funny because she fucked up the entire party it's six months"
+    },
+    {
+      "start": 4332.480010986328,
+      "end": 4335.760009765625,
+      "text": "It's on the brink of collapse, yeah, this feels like Liz Truss I"
+    },
+    {
+      "start": 4337.679992675781,
+      "end": 4343.1199951171875,
+      "text": "Don't actually know who that is. She was the the British Prime Minister who lasted like a month"
+    },
+    {
+      "start": 4343.1199951171875,
+      "end": 4345.1199951171875,
+      "text": "Oh, no, like there was a point"
+    },
+    {
+      "start": 4345.1199951171875,
+      "end": 4351.559997558594,
+      "text": "I don't know if you remember but like not that long ago like they had. Yeah, they had um eight prime ministers in two years"
+    },
+    {
+      "start": 4351.559997558594,
+      "end": 4353.559997558594,
+      "text": "I want to say it was something like that"
+    },
+    {
+      "start": 4353.559997558594,
+      "end": 4355.160003662109,
+      "text": "It was like like they're doing a little better now"
+    },
+    {
+      "start": 4355.160003662109,
+      "end": 4356.480010986328,
+      "text": "but like it just kept being like"
+    },
+    {
+      "start": 4356.480010986328,
+      "end": 4363,
+      "text": "Collapse after collapse of government like over and over and over and they kept electing literally like just different different parties"
+    },
+    {
+      "start": 4363,
+      "end": 4365,
+      "text": "And like I remember one list"
+    },
+    {
+      "start": 4365,
+      "end": 4371.079986572266,
+      "text": "so when this trust that the famous part is that when this trust took office and guys started live streaming a head of lettuce on"
+    },
+    {
+      "start": 4371.079986572266,
+      "end": 4372.559997558594,
+      "text": "YouTube and"
+    },
+    {
+      "start": 4372.559997558594,
+      "end": 4375.799987792969,
+      "text": "She went out of office before the head of lettuce started going home"
+    },
+    {
+      "start": 4376.440002441406,
+      "end": 4380.440002441406,
+      "text": "And it was live stream 24-7. It was literally made like for that"
+    },
+    {
+      "start": 4380.440002441406,
+      "end": 4386.1199951171875,
+      "text": "It was let's see how long she lasts in government and they lost faith and called the vote way too early in the she literally did"
+    },
+    {
+      "start": 4386.1199951171875,
+      "end": 4388.1199951171875,
+      "text": "Not outlast a lettuce"
+    },
+    {
+      "start": 4389.679992675781,
+      "end": 4391.679992675781,
+      "text": "That's crazy"
+    },
+    {
+      "start": 4392.040008544922,
+      "end": 4396.040008544922,
+      "text": "Yeah, this trust I think it's a good place to end. Yeah. Yeah"
+    }
+  ]
+}
