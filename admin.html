@@ -32,7 +32,6 @@
   <!-- LOCK SCREEN: shown when a passphrase IS configured but not yet unlocked this session -->
   <section id="lockScreen" class="card" style="display:none;">
     <h2>Enter passphrase</h2>
-    <p class="hint">Light UI lock only — see the banner above for what actually protects this repo.</p>
     <label for="passphraseInput">Passphrase</label>
     <input type="password" id="passphraseInput" placeholder="Passphrase" />
     <button id="unlockBtn">Unlock</button>
@@ -142,6 +141,8 @@
         index from the original transcript — useful if timestamps look off, or after
         improving the summarizer. Regenerating never touches the audio file.
       </p>
+      <button type="button" id="downloadAllTranscriptsBtn" class="secondary">Download all transcripts (.txt)</button>
+      <p id="downloadAllTranscriptsStatus" class="hint" aria-live="polite"></p>
       <div id="manageList"><p class="hint">Loading…</p></div>
     </section>
 
@@ -165,8 +166,8 @@
 <script>
   (function () {
     var v = Date.now();
-    ["js/config.js", "js/util.js", "js/store.js", "js/auth.js", "js/openai.js", "js/github.js", "js/filename.js", "js/chunker.js", "js/media.js", "js/admin.js"].forEach(function (src) {
-      document.write('<script src="' + src + '?v=' + v + '"><\/script>');
+    ["js/config.js", "js/util.js", "js/store.js", "js/auth.js", "js/openai.js", "js/github.js", "js/filename.js", "js/chunker.js", "js/media.js", "js/admin.js", "js/admin-transcripts.js"].forEach(function (src) {
+      document.write('<script src="' + src + '?v=' + v + '"><\\/script>');
     });
   })();
 </script>
