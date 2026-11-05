@@ -120,12 +120,14 @@ function majorPointsHtml() {
 
 function audioBarHtml() {
   const parts = audioPartPaths(CONV);
-  if (!parts.length) return "";
+  const hasTranscript = (CONV.segments || []).length > 0;
+  if (!parts.length && !hasTranscript) return "";
   return `
     <div class="audio-bar">
-      <audio id="audioPlayer" controls preload="metadata"></audio>
+      ${parts.length ? '<audio id="audioPlayer" controls preload="metadata"></audio>' : ""}
       <div class="row-actions" style="margin-top:8px; align-items:center;">
-        <button type="button" id="downloadBtn" class="secondary">Download original file</button>
+        ${parts.length ? '<button type="button" id="downloadBtn" class="secondary">Download original file</button>' : ""}
+        ${hasTranscript ? '<button type="button" id="downloadTranscriptBtn" class="secondary">Download transcript (.txt)</button>' : ""}
         <span id="audioStatus" class="hint"></span>
       </div>
     </div>
@@ -206,6 +208,32 @@ function wireDownloadButton() {
   });
 }
 
+function wireTranscriptDownloadButton() {
+  const btn = document.getElementById("downloadTranscriptBtn");
+  const statusEl = document.getElementById("audioStatus");
+  if (!btn) return;
+
+  btn.addEventListener("click", () => {
+    btn.disabled = true;
+    try {
+      const transcript = (CONV.segments || [])
+        .map((segment) => `[${formatTime(segment.start)}] ${segment.text || ""}`)
+        .join("\n");
+      const filenameBase = String(CONV.title || CONV.id || "conversation")
+        .replace(/[\\/:*?"<>|]+/g, "-")
+        .trim() || "conversation";
+      const url = URL.createObjectURL(new Blob([transcript], { type: "text/plain;charset=utf-8" }));
+      triggerBrowserDownload(url, `${filenameBase}-transcript.txt`);
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      if (statusEl) statusEl.textContent = "";
+    } catch (e) {
+      if (statusEl) statusEl.textContent = `Couldn't download transcript: ${e.message}`;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}
+
 function render() {
   const main = document.getElementById("mainArea");
   main.innerHTML = `
@@ -241,6 +269,7 @@ function render() {
   wireActiveSegmentTracking();
   wireClickToSeek();
   wireDownloadButton();
+  wireTranscriptDownloadButton();
   document.getElementById("transcriptSearch").addEventListener("input", debounce(applyTranscriptSearch, 100));
   setupAudioPlayer();
 }
