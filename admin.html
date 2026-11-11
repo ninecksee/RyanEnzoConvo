@@ -23,12 +23,6 @@
 
 <main class="container">
 
-  <div class="banner">
-    This page runs entirely in your browser and talks directly to OpenAI and GitHub's APIs.
-    Nothing is stored on a server. Your API key and GitHub token stay in this browser's
-    local storage — they are never written into the repo. See the README for details.
-  </div>
-
   <!-- LOCK SCREEN: shown when a passphrase IS configured but not yet unlocked this session -->
   <section id="lockScreen" class="card" style="display:none;">
     <h2>Enter passphrase</h2>
@@ -167,7 +161,7 @@
   (function () {
     var v = Date.now();
     ["js/config.js", "js/util.js", "js/store.js", "js/auth.js", "js/openai.js", "js/github.js", "js/filename.js", "js/chunker.js", "js/media.js", "js/admin.js", "js/admin-transcripts.js"].forEach(function (src) {
-      document.write('<script src="' + src + '?v=' + v + '"><\\/script>');
+      document.write('<script src="' + src + '?v=' + v + '"><\/script>');
     });
   })();
 </script>
