@@ -1,0 +1,6542 @@
+{
+  "id": "2026-11-30-merit-871fcb",
+  "title": "Merit",
+  "date": "2026-11-30",
+  "duration": 4006.656,
+  "audio": [
+    "audio/2026-11-30-merit-871fcb.part0.mp3",
+    "audio/2026-11-30-merit-871fcb.part1.mp3",
+    "audio/2026-11-30-merit-871fcb.part2.mp3",
+    "audio/2026-11-30-merit-871fcb.part3.mp3",
+    "audio/2026-11-30-merit-871fcb.part4.mp3",
+    "audio/2026-11-30-merit-871fcb.part5.mp3"
+  ],
+  "audioFilename": "merit-2026-11-30.mp3",
+  "summary": "The friends explore the complexities of knowledge acquisition and the varying capacities individuals have for understanding and engaging in intellectual conversations. They discuss how cognitive abilities and personal interests can affect one's ability to grasp certain subjects, such as philosophy or aerodynamics. The conversation delves into the implications of using tools like AI for research and how that intersects with the concept of merit. They also touch on the fairness of educational evaluations and the impact of personal circumstances on academic performance. Ultimately, they reflect on the nature of meritocracy and the challenges of defining what is fair in academic settings.",
+  "majorPoints": [],
+  "topics": [
+    {
+      "name": "difficulty of knowing something",
+      "timestamps": [
+        38,
+        66
+      ]
+    },
+    {
+      "name": "capacity for knowledge",
+      "timestamps": [
+        61,
+        130
+      ]
+    },
+    {
+      "name": "role of memory in learning",
+      "timestamps": [
+        132,
+        149
+      ]
+    },
+    {
+      "name": "using AI for research",
+      "timestamps": [
+        300,
+        370
+      ]
+    },
+    {
+      "name": "meritocracy in education",
+      "timestamps": [
+        420,
+        520
+      ]
+    },
+    {
+      "name": "personal convictions and learning",
+      "timestamps": [
+        600,
+        661
+      ]
+    },
+    {
+      "name": "fairness in academic evaluations",
+      "timestamps": [
+        722,
+        809
+      ]
+    },
+    {
+      "name": "nature of merit",
+      "timestamps": [
+        838,
+        902
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "Today is November 30th. It's the last day of the month."
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "text": "Already? We just started."
+    },
+    {
+      "start": 6,
+      "end": 10,
+      "text": "Anyway, it's raining again and we still have no snow."
+    },
+    {
+      "start": 10,
+      "end": 11,
+      "text": "It's raining again, no snow."
+    },
+    {
+      "start": 11,
+      "end": 13,
+      "text": "We've gotten like edgings of snow."
+    },
+    {
+      "start": 13,
+      "end": 14,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "text": "Yeah."
+    },
+    {
+      "start": 15,
+      "end": 19,
+      "text": "We have like a little, like I had like one degree like rain."
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "text": "Yeah, that's right, that's right."
+    },
+    {
+      "start": 20,
+      "end": 23,
+      "text": "That like goes down really slowly and still says rain on the app."
+    },
+    {
+      "start": 23,
+      "end": 25,
+      "text": "But we know it's kind of snow."
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "text": "That's right, that's right, that's right."
+    },
+    {
+      "start": 26,
+      "end": 29,
+      "text": "But then when it hits the ground it just dissipates."
+    },
+    {
+      "start": 29,
+      "end": 31,
+      "text": "Yeah, that's right, that's right."
+    },
+    {
+      "start": 31,
+      "end": 34,
+      "text": "Okay, so that goes back to cognitive ability."
+    },
+    {
+      "start": 34,
+      "end": 38,
+      "text": "I'll tell my thesis again for those listening at home."
+    },
+    {
+      "start": 38,
+      "end": 45,
+      "text": "But I was just, we were just talking about how I think knowledge is very,"
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "text": "so much harder to come by than most people."
+    },
+    {
+      "start": 48,
+      "end": 51,
+      "text": "Then we like kind of are taught to assume it's kind of like in elementary school"
+    },
+    {
+      "start": 51,
+      "end": 54,
+      "text": "you like learn stuff and you just like know it."
+    },
+    {
+      "start": 54,
+      "end": 59,
+      "text": "But like knowing something is very difficult."
+    },
+    {
+      "start": 59,
+      "end": 61,
+      "text": "It's very difficult."
+    },
+    {
+      "start": 61,
+      "end": 66,
+      "text": "And it requires like a lot of understanding and connection to your life that,"
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "text": "yeah, yeah."
+    },
+    {
+      "start": 68,
+      "end": 69,
+      "text": "I guess we'll start there."
+    },
+    {
+      "start": 69,
+      "end": 70,
+      "text": "It's true."
+    },
+    {
+      "start": 70,
+      "end": 71,
+      "text": "No, it's so true, right?"
+    },
+    {
+      "start": 71,
+      "end": 76,
+      "text": "And the idea that, see some people are really interested but don't have the"
+    },
+    {
+      "start": 76,
+      "end": 78,
+      "text": "capacity for it and that's a bummer."
+    },
+    {
+      "start": 78,
+      "end": 79,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 79,
+      "end": 81,
+      "text": "Well, I actually think so, right?"
+    },
+    {
+      "start": 81,
+      "end": 83,
+      "text": "Because, well, let me give you an example."
+    },
+    {
+      "start": 83,
+      "end": 88,
+      "text": "No matter how much I try to be interested in aerodynamics,"
+    },
+    {
+      "start": 88,
+      "end": 94,
+      "text": "I could get pretty ahead but I'll never be anywhere as good as people who,"
+    },
+    {
+      "start": 94,
+      "end": 97,
+      "text": "you know, are somehow talented in that."
+    },
+    {
+      "start": 97,
+      "end": 98,
+      "text": "Okay, so?"
+    },
+    {
+      "start": 98,
+      "end": 102,
+      "text": "Well, I don't have the capacity for top level aerodynamic thinking."
+    },
+    {
+      "start": 102,
+      "end": 103,
+      "text": "Okay."
+    },
+    {
+      "start": 103,
+      "end": 104,
+      "text": "No, but that's what I mean."
+    },
+    {
+      "start": 104,
+      "end": 106,
+      "text": "But I'm still interested in it."
+    },
+    {
+      "start": 106,
+      "end": 110,
+      "text": "Okay, well, so you could be interested but then at some point it's going to be,"
+    },
+    {
+      "start": 110,
+      "end": 113,
+      "text": "there's going to be a disconnect from what you're actually able to do."
+    },
+    {
+      "start": 113,
+      "end": 114,
+      "text": "Sure."
+    },
+    {
+      "start": 114,
+      "end": 119,
+      "text": "Okay, well, but there's varying degrees for a whole bunch of, for everything,"
+    },
+    {
+      "start": 119,
+      "end": 120,
+      "text": "literally everything."
+    },
+    {
+      "start": 120,
+      "end": 121,
+      "text": "Yeah."
+    },
+    {
+      "start": 121,
+      "end": 124,
+      "text": "There's a whole bunch of varying degrees as to what people can or can't do,"
+    },
+    {
+      "start": 124,
+      "end": 125,
+      "text": "obviously."
+    },
+    {
+      "start": 125,
+      "end": 126,
+      "text": "Sure."
+    },
+    {
+      "start": 126,
+      "end": 130,
+      "text": "And one of them is, I think, the capacity for knowledge at a very basic level,"
+    },
+    {
+      "start": 130,
+      "end": 132,
+      "text": "right?"
+    },
+    {
+      "start": 132,
+      "end": 139,
+      "text": "Because, you know, if, well, not everyone's memory works the same way."
+    },
+    {
+      "start": 139,
+      "end": 140,
+      "text": "Yeah."
+    },
+    {
+      "start": 140,
+      "end": 141,
+      "text": "And that's beautiful."
+    },
+    {
+      "start": 141,
+      "end": 144,
+      "text": "Everyone's memory works in a different way."
+    },
+    {
+      "start": 144,
+      "end": 148,
+      "text": "But I guarantee there are some people's memories who are, I'm just going to say,"
+    },
+    {
+      "start": 148,
+      "end": 149,
+      "text": "shot."
+    },
+    {
+      "start": 149,
+      "end": 152,
+      "text": "Like it's maybe because of, you know,"
+    },
+    {
+      "start": 152,
+      "end": 156,
+      "text": "something tragic that happened to them in their lives, something unfortunate."
+    },
+    {
+      "start": 156,
+      "end": 159,
+      "text": "So not everyone has the capacity for that."
+    },
+    {
+      "start": 159,
+      "end": 161,
+      "text": "It's a brutal thing to think about but it's true."
+    },
+    {
+      "start": 161,
+      "end": 164,
+      "text": "And I actually think you have to realize that because once you realize that,"
+    },
+    {
+      "start": 164,
+      "end": 168,
+      "text": "you just appreciate so much more what a conversation like this might actually"
+    },
+    {
+      "start": 169,
+      "end": 170,
+      "text": "entail, you know?"
+    },
+    {
+      "start": 170,
+      "end": 173,
+      "text": "Because you think how much people are able to have a conversation like this?"
+    },
+    {
+      "start": 173,
+      "end": 175,
+      "text": "And everyone likes to think everyone can."
+    },
+    {
+      "start": 175,
+      "end": 177,
+      "text": "It's like, no, guys, no."
+    },
+    {
+      "start": 177,
+      "end": 179,
+      "text": "I think we got to, and I think it's just kind of."
+    },
+    {
+      "start": 179,
+      "end": 182,
+      "text": "I don't think anyone thinks everyone can."
+    },
+    {
+      "start": 182,
+      "end": 184,
+      "text": "I think."
+    },
+    {
+      "start": 184,
+      "end": 187,
+      "text": "I think most people don't have the patience for it."
+    },
+    {
+      "start": 187,
+      "end": 189,
+      "text": "You don't think so?"
+    },
+    {
+      "start": 189,
+      "end": 190,
+      "text": "And I think that's okay."
+    },
+    {
+      "start": 190,
+      "end": 192,
+      "text": "Like I don't think it's about, I don't even think it's about capacity."
+    },
+    {
+      "start": 192,
+      "end": 193,
+      "text": "Like I don't think a lot of,"
+    },
+    {
+      "start": 193,
+      "end": 196,
+      "text": "I don't think most people want to have conversations like this, right?"
+    },
+    {
+      "start": 196,
+      "end": 197,
+      "text": "Right, right."
+    },
+    {
+      "start": 197,
+      "end": 198,
+      "text": "Right, right."
+    },
+    {
+      "start": 198,
+      "end": 199,
+      "text": "Okay, well, that's the interest part."
+    },
+    {
+      "start": 199,
+      "end": 200,
+      "text": "Right."
+    },
+    {
+      "start": 200,
+      "end": 203,
+      "text": "Because if you're not interested, I mean, then it's already stopped right there."
+    },
+    {
+      "start": 203,
+      "end": 204,
+      "text": "Right."
+    },
+    {
+      "start": 204,
+      "end": 207,
+      "text": "I'm talking about the people who are interested but then they kind of hit"
+    },
+    {
+      "start": 207,
+      "end": 209,
+      "text": "their limit in some way."
+    },
+    {
+      "start": 209,
+      "end": 211,
+      "text": "We all hit our limits in some way."
+    },
+    {
+      "start": 211,
+      "end": 212,
+      "text": "Well, right."
+    },
+    {
+      "start": 212,
+      "end": 213,
+      "text": "Well, right."
+    },
+    {
+      "start": 213,
+      "end": 215,
+      "text": "To varying degrees."
+    },
+    {
+      "start": 215,
+      "end": 218,
+      "text": "And sometimes a varying degree might be very basic."
+    },
+    {
+      "start": 218,
+      "end": 220,
+      "text": "That's all I'm trying to say."
+    },
+    {
+      "start": 220,
+      "end": 222,
+      "text": "I mean, sure."
+    },
+    {
+      "start": 222,
+      "end": 224,
+      "text": "I don't really get why that matters for anything though."
+    },
+    {
+      "start": 224,
+      "end": 226,
+      "text": "Because, well, okay."
+    },
+    {
+      "start": 226,
+      "end": 228,
+      "text": "Okay, well, so you remember a whole bunch of things."
+    },
+    {
+      "start": 228,
+      "end": 229,
+      "text": "Sure."
+    },
+    {
+      "start": 229,
+      "end": 230,
+      "text": "Okay."
+    },
+    {
+      "start": 230,
+      "end": 234,
+      "text": "What if I say, Enzo, starting tomorrow,"
+    },
+    {
+      "start": 234,
+      "end": 240,
+      "text": "I decrease the competency of your brain memory by 50%."
+    },
+    {
+      "start": 240,
+      "end": 241,
+      "text": "Yeah."
+    },
+    {
+      "start": 241,
+      "end": 242,
+      "text": "It's like you're going to feel way more."
+    },
+    {
+      "start": 242,
+      "end": 244,
+      "text": "You're going to give me Alzheimer's."
+    },
+    {
+      "start": 244,
+      "end": 245,
+      "text": "I'm not sure."
+    },
+    {
+      "start": 245,
+      "end": 246,
+      "text": "Like, yeah."
+    },
+    {
+      "start": 246,
+      "end": 247,
+      "text": "Depending on how well."
+    },
+    {
+      "start": 247,
+      "end": 249,
+      "text": "Like, yeah, like imagine you give me Alzheimer's."
+    },
+    {
+      "start": 249,
+      "end": 250,
+      "text": "Like, yeah."
+    },
+    {
+      "start": 250,
+      "end": 251,
+      "text": "Okay, well, fine."
+    },
+    {
+      "start": 251,
+      "end": 252,
+      "text": "Okay."
+    },
+    {
+      "start": 252,
+      "end": 254,
+      "text": "You're going to start appreciating a whole bunch more."
+    },
+    {
+      "start": 254,
+      "end": 255,
+      "text": "Yeah."
+    },
+    {
+      "start": 255,
+      "end": 256,
+      "text": "What you're actually able to do."
+    },
+    {
+      "start": 256,
+      "end": 257,
+      "text": "Yeah."
+    },
+    {
+      "start": 257,
+      "end": 260,
+      "text": "Because not everyone, there's some people who are unfortunate."
+    },
+    {
+      "start": 260,
+      "end": 261,
+      "text": "Yeah."
+    },
+    {
+      "start": 261,
+      "end": 264,
+      "text": "For unfortunate reasons who don't have that."
+    },
+    {
+      "start": 264,
+      "end": 266,
+      "text": "And that's something I think we should all realize."
+    },
+    {
+      "start": 266,
+      "end": 267,
+      "text": "Right?"
+    },
+    {
+      "start": 267,
+      "end": 270,
+      "text": "The McGill students or any other university student,"
+    },
+    {
+      "start": 270,
+      "end": 273,
+      "text": "which is actually quite a privileged place to be, by the way,"
+    },
+    {
+      "start": 273,
+      "end": 280,
+      "text": "you know, just take the finer moments of life and appreciate where you actually are."
+    },
+    {
+      "start": 280,
+      "end": 281,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 281,
+      "end": 283,
+      "text": "I don't know."
+    },
+    {
+      "start": 283,
+      "end": 284,
+      "text": "I don't know."
+    },
+    {
+      "start": 284,
+      "end": 285,
+      "text": "Yeah."
+    },
+    {
+      "start": 285,
+      "end": 289,
+      "text": "But, like, why do we care about, like, assigning ourselves, like, a capacity?"
+    },
+    {
+      "start": 289,
+      "end": 293,
+      "text": "Like, why don't we just work on getting as close to ours as we can?"
+    },
+    {
+      "start": 293,
+      "end": 296,
+      "text": "That's a good thing."
+    },
+    {
+      "start": 296,
+      "end": 298,
+      "text": "Honestly, I just don't care."
+    },
+    {
+      "start": 298,
+      "end": 299,
+      "text": "Okay, well, fair enough."
+    },
+    {
+      "start": 299,
+      "end": 300,
+      "text": "Well, fair enough."
+    },
+    {
+      "start": 300,
+      "end": 301,
+      "text": "Well, fair enough."
+    },
+    {
+      "start": 301,
+      "end": 303,
+      "text": "You say you don't care, but you act as if you do."
+    },
+    {
+      "start": 303,
+      "end": 304,
+      "text": "Right?"
+    },
+    {
+      "start": 304,
+      "end": 306,
+      "text": "Because if you're going to talk to someone,"
+    },
+    {
+      "start": 307,
+      "end": 313,
+      "text": "you're automatically assuming what you're gauging what they're interested in"
+    },
+    {
+      "start": 313,
+      "end": 314,
+      "text": "and what they're not interested in."
+    },
+    {
+      "start": 314,
+      "end": 318,
+      "text": "And so assuming they might be interested in something like that,"
+    },
+    {
+      "start": 318,
+      "end": 321,
+      "text": "assuming they share a common interest with you, let's say pandas."
+    },
+    {
+      "start": 321,
+      "end": 322,
+      "text": "I don't know why that came up."
+    },
+    {
+      "start": 322,
+      "end": 324,
+      "text": "You both share a mutual interest for pandas."
+    },
+    {
+      "start": 324,
+      "end": 325,
+      "text": "Yeah."
+    },
+    {
+      "start": 325,
+      "end": 326,
+      "text": "Okay, well, fine."
+    },
+    {
+      "start": 326,
+      "end": 327,
+      "text": "Actually, let me pick something more abstract."
+    },
+    {
+      "start": 327,
+      "end": 328,
+      "text": "Okay."
+    },
+    {
+      "start": 328,
+      "end": 329,
+      "text": "Let me say, hey, philosophy."
+    },
+    {
+      "start": 329,
+      "end": 330,
+      "text": "Okay."
+    },
+    {
+      "start": 330,
+      "end": 331,
+      "text": "Okay."
+    },
+    {
+      "start": 331,
+      "end": 333,
+      "text": "And then you think, oh, you're so interested in philosophy."
+    },
+    {
+      "start": 333,
+      "end": 334,
+      "text": "Hey, me too."
+    },
+    {
+      "start": 334,
+      "end": 335,
+      "text": "And then you start communicating with them."
+    },
+    {
+      "start": 335,
+      "end": 343,
+      "text": "And then you think, hmm, you're encouraging them to keep going,"
+    },
+    {
+      "start": 343,
+      "end": 348,
+      "text": "but you realize that they actually don't have, you know,"
+    },
+    {
+      "start": 348,
+      "end": 350,
+      "text": "they're very interested in philosophy,"
+    },
+    {
+      "start": 350,
+      "end": 354,
+      "text": "but the knowledge sometimes doesn't always equate."
+    },
+    {
+      "start": 354,
+      "end": 355,
+      "text": "And it can be tiny knowledge."
+    },
+    {
+      "start": 355,
+      "end": 357,
+      "text": "I'm not saying that tiny knowledge is insignificant,"
+    },
+    {
+      "start": 357,
+      "end": 358,
+      "text": "because that still matters."
+    },
+    {
+      "start": 358,
+      "end": 359,
+      "text": "Right?"
+    },
+    {
+      "start": 359,
+      "end": 363,
+      "text": "Like, we need everyone we can get our hands on to think about things."
+    },
+    {
+      "start": 363,
+      "end": 365,
+      "text": "So even one thing is, like, amazing."
+    },
+    {
+      "start": 365,
+      "end": 366,
+      "text": "Yeah."
+    },
+    {
+      "start": 366,
+      "end": 370,
+      "text": "But, well, it won't sustain you long-term"
+    },
+    {
+      "start": 370,
+      "end": 375,
+      "text": "for if you want to have a conversation about philosophy with that person"
+    },
+    {
+      "start": 375,
+      "end": 377,
+      "text": "if their knowledge is too small."
+    },
+    {
+      "start": 377,
+      "end": 380,
+      "text": "So it depends on your interest, a very particular interest."
+    },
+    {
+      "start": 380,
+      "end": 382,
+      "text": "Sure, but so what?"
+    },
+    {
+      "start": 382,
+      "end": 384,
+      "text": "Well, so what?"
+    },
+    {
+      "start": 384,
+      "end": 386,
+      "text": "It's effective communication is so what?"
+    },
+    {
+      "start": 386,
+      "end": 387,
+      "text": "Right."
+    },
+    {
+      "start": 387,
+      "end": 389,
+      "text": "So then you guys stop being able to communicate with each other"
+    },
+    {
+      "start": 389,
+      "end": 391,
+      "text": "and you find other people that are more fit for you."
+    },
+    {
+      "start": 391,
+      "end": 392,
+      "text": "Like, I don't get the problem."
+    },
+    {
+      "start": 392,
+      "end": 393,
+      "text": "Right."
+    },
+    {
+      "start": 393,
+      "end": 394,
+      "text": "Right."
+    },
+    {
+      "start": 394,
+      "end": 395,
+      "text": "Like, why do we care?"
+    },
+    {
+      "start": 395,
+      "end": 396,
+      "text": "No, no, no."
+    },
+    {
+      "start": 396,
+      "end": 397,
+      "text": "What is it?"
+    },
+    {
+      "start": 397,
+      "end": 398,
+      "text": "What does anything have to do with anything?"
+    },
+    {
+      "start": 398,
+      "end": 400,
+      "text": "Because the only, okay, here's really what I'm getting at."
+    },
+    {
+      "start": 400,
+      "end": 401,
+      "text": "Yeah."
+    },
+    {
+      "start": 401,
+      "end": 407,
+      "text": "Is assigning, like, limits to people only helps if, okay, okay,"
+    },
+    {
+      "start": 407,
+      "end": 409,
+      "text": "let's agree on a premise."
+    },
+    {
+      "start": 409,
+      "end": 413,
+      "text": "Limits are conceptual, as in it is possible they are real."
+    },
+    {
+      "start": 413,
+      "end": 414,
+      "text": "Right?"
+    },
+    {
+      "start": 414,
+      "end": 415,
+      "text": "I'm not saying they aren't."
+    },
+    {
+      "start": 415,
+      "end": 420,
+      "text": "But what I am saying is that if you tell me that my limit is, like,"
+    },
+    {
+      "start": 420,
+      "end": 424,
+      "text": "40 philosophy out of 100, right,"
+    },
+    {
+      "start": 424,
+      "end": 428,
+      "text": "then, like, my whole life I'll work to get close to that 40, whatever."
+    },
+    {
+      "start": 428,
+      "end": 431,
+      "text": "I'll never get there because you never get to your limits, whatever, whatever, whatever."
+    },
+    {
+      "start": 431,
+      "end": 437,
+      "text": "But ultimately what I'm saying is if I speak to somebody who has a limit of 100,"
+    },
+    {
+      "start": 437,
+      "end": 443,
+      "text": "they're just going to swipe right by me because I'm a dumb noob with a limit of 40."
+    },
+    {
+      "start": 443,
+      "end": 444,
+      "text": "Right?"
+    },
+    {
+      "start": 444,
+      "end": 446,
+      "text": "My point is that that's silly,"
+    },
+    {
+      "start": 446,
+      "end": 452,
+      "text": "and that attributing quantitative values to the qualitative nature that is philosophy"
+    },
+    {
+      "start": 452,
+      "end": 457,
+      "text": "rather than assigning limits as if it's, like, a game with, like, a capacity or not is silly."
+    },
+    {
+      "start": 457,
+      "end": 461,
+      "text": "And what we should do is use each other for the things that we can,"
+    },
+    {
+      "start": 461,
+      "end": 466,
+      "text": "and then when you find that you run out of use for someone, you go on to the next."
+    },
+    {
+      "start": 466,
+      "end": 467,
+      "text": "And that's kind of it."
+    },
+    {
+      "start": 467,
+      "end": 469,
+      "text": "That's my whole thesis."
+    },
+    {
+      "start": 469,
+      "end": 472,
+      "text": "So I don't really care about what you predict,"
+    },
+    {
+      "start": 472,
+      "end": 476,
+      "text": "and also we're really bad at predicting as humans, like, in a general way."
+    },
+    {
+      "start": 476,
+      "end": 477,
+      "text": "That's true."
+    },
+    {
+      "start": 477,
+      "end": 481,
+      "text": "We cannot predict people's limits well kind of at all."
+    },
+    {
+      "start": 481,
+      "end": 488,
+      "text": "And so when you tell them when we develop any type of criteria to establish a limit for anybody,"
+    },
+    {
+      "start": 488,
+      "end": 496,
+      "text": "then you end up just making people feel bad and other people feel good with some reason to it but not much."
+    },
+    {
+      "start": 496,
+      "end": 503,
+      "text": "And also you're just going to foster less connection and more, like, more shit."
+    },
+    {
+      "start": 503,
+      "end": 506,
+      "text": "Like, honestly, I don't see how it helps, like, the world."
+    },
+    {
+      "start": 506,
+      "end": 508,
+      "text": "I agree. I agree at the end."
+    },
+    {
+      "start": 508,
+      "end": 511,
+      "text": "I think I've thought about this, right?"
+    },
+    {
+      "start": 511,
+      "end": 514,
+      "text": "And I actually thought the same thing you did."
+    },
+    {
+      "start": 514,
+      "end": 516,
+      "text": "And then I thought, no, wait a minute."
+    },
+    {
+      "start": 516,
+      "end": 520,
+      "text": "We like to say this, but we really act in a different way."
+    },
+    {
+      "start": 520,
+      "end": 523,
+      "text": "Well, everyone has, you know, they've run out of philosophy, let's say,"
+    },
+    {
+      "start": 523,
+      "end": 525,
+      "text": "and then you move on to the next."
+    },
+    {
+      "start": 525,
+      "end": 527,
+      "text": "And you're like, well, why?"
+    },
+    {
+      "start": 527,
+      "end": 530,
+      "text": "Well, why did they run out of philosophy?"
+    },
+    {
+      "start": 530,
+      "end": 531,
+      "text": "And then you think about it."
+    },
+    {
+      "start": 531,
+      "end": 535,
+      "text": "And then you think, well, maybe they're not, assuming that it's not an interest part, you know,"
+    },
+    {
+      "start": 535,
+      "end": 538,
+      "text": "they're exuding with interest and philosophy, it's something else."
+    },
+    {
+      "start": 538,
+      "end": 545,
+      "text": "Maybe it's, let's say it's, well, it's whatever you deem fit to say they ran out of philosophy."
+    },
+    {
+      "start": 545,
+      "end": 549,
+      "text": "Well, just as they ran out of philosophy, you ran out of philosophy."
+    },
+    {
+      "start": 549,
+      "end": 554,
+      "text": "If you both had infinite interest, you would still find a way to keep going."
+    },
+    {
+      "start": 555,
+      "end": 557,
+      "text": "Okay. Oh, wait, wait, wait. Yeah."
+    },
+    {
+      "start": 557,
+      "end": 562,
+      "text": "Every time people get tired of each other, it is, there is a component, somewhat big, somewhat small,"
+    },
+    {
+      "start": 562,
+      "end": 565,
+      "text": "whatever it may be, of people that have lost interest, right?"
+    },
+    {
+      "start": 565,
+      "end": 571,
+      "text": "They've lost interest in continuing to find ways to still be together."
+    },
+    {
+      "start": 571,
+      "end": 575,
+      "text": "Like, of course, they're having increased challenges because of other factors, right?"
+    },
+    {
+      "start": 575,
+      "end": 578,
+      "text": "Maybe they did, quote, run out of philosophy."
+    },
+    {
+      "start": 578,
+      "end": 583,
+      "text": "But ultimately, they've decided, like, if there were only two humans left on earth,"
+    },
+    {
+      "start": 583,
+      "end": 584,
+      "text": "That's a good point."
+    },
+    {
+      "start": 584,
+      "end": 588,
+      "text": "and they wanted to philosophize, they would never run out of philosophy"
+    },
+    {
+      "start": 588,
+      "end": 589,
+      "text": "because they would keep trying forever."
+    },
+    {
+      "start": 589,
+      "end": 590,
+      "text": "Oh, God."
+    },
+    {
+      "start": 590,
+      "end": 592,
+      "text": "They would keep trying forever. Right?"
+    },
+    {
+      "start": 592,
+      "end": 595,
+      "text": "So my point is, something in their brains,"
+    },
+    {
+      "start": 595,
+      "end": 596,
+      "text": "Think until you die."
+    },
+    {
+      "start": 596,
+      "end": 600,
+      "text": "Right. Something in their brains is going, I can find a better epistemic peer."
+    },
+    {
+      "start": 600,
+      "end": 603,
+      "text": "So they leave, and that's okay. Right?"
+    },
+    {
+      "start": 603,
+      "end": 605,
+      "text": "They might be wrong, they might be right, whatever, that's their bet."
+    },
+    {
+      "start": 605,
+      "end": 609,
+      "text": "When you say somebody's run out of philosophy, the other person's also run out of philosophy."
+    },
+    {
+      "start": 609,
+      "end": 610,
+      "text": "Because guess what?"
+    },
+    {
+      "start": 610,
+      "end": 611,
+      "text": "Okay, that's true."
+    },
+    {
+      "start": 611,
+      "end": 614,
+      "text": "If it's true that person A is still exuding with interest,"
+    },
+    {
+      "start": 614,
+      "end": 618,
+      "text": "and wants to philosophize, and person B just thinks that person A's run out of philosophy,"
+    },
+    {
+      "start": 618,
+      "end": 619,
+      "text": "Good point."
+    },
+    {
+      "start": 619,
+      "end": 620,
+      "text": "person B just ran out of interest."
+    },
+    {
+      "start": 620,
+      "end": 621,
+      "text": "Good point."
+    },
+    {
+      "start": 621,
+      "end": 622,
+      "text": "That's how I see it."
+    },
+    {
+      "start": 622,
+      "end": 623,
+      "text": "Good point."
+    },
+    {
+      "start": 623,
+      "end": 624,
+      "text": "Right?"
+    },
+    {
+      "start": 624,
+      "end": 625,
+      "text": "Good point."
+    },
+    {
+      "start": 625,
+      "end": 626,
+      "text": "Right."
+    },
+    {
+      "start": 626,
+      "end": 628,
+      "text": "I agree. For the majority of time, let's say 95% of time."
+    },
+    {
+      "start": 628,
+      "end": 631,
+      "text": "But again, once you, if you're going to, I'm just going to say it,"
+    },
+    {
+      "start": 631,
+      "end": 637,
+      "text": "if you're going to talk to someone about philosophy with a cognitive disease,"
+    },
+    {
+      "start": 637,
+      "end": 638,
+      "text": "Yeah."
+    },
+    {
+      "start": 639,
+      "end": 640,
+      "text": "Good luck."
+    },
+    {
+      "start": 640,
+      "end": 641,
+      "text": "Well, you're not going to get far."
+    },
+    {
+      "start": 641,
+      "end": 642,
+      "text": "Yeah."
+    },
+    {
+      "start": 642,
+      "end": 646,
+      "text": "And so it's not, so when I'm talking, so that's what I wanted to hone in on."
+    },
+    {
+      "start": 646,
+      "end": 647,
+      "text": "Yeah."
+    },
+    {
+      "start": 647,
+      "end": 649,
+      "text": "Not the majority, which I actually, I agree with you."
+    },
+    {
+      "start": 649,
+      "end": 654,
+      "text": "But for the tiny percentage of people who you really can't, and when I say you can't, I mean,"
+    },
+    {
+      "start": 655,
+      "end": 659.7600002288818,
+      "text": "You virtually can't and so I think understanding that just"
+    },
+    {
+      "start": 660.5199999809265,
+      "end": 662.5199999809265,
+      "text": "When you can't but somebody else can"
+    },
+    {
+      "start": 664.5600004196167,
+      "end": 666.039999961853,
+      "text": "Sure"
+    },
+    {
+      "start": 666.039999961853,
+      "end": 669.1999998092651,
+      "text": "Sure, but you know, I I just I just keep thinking about"
+    },
+    {
+      "start": 670,
+      "end": 672,
+      "text": "These people who can't you know?"
+    },
+    {
+      "start": 672.7199993133545,
+      "end": 676.1200008392334,
+      "text": "Take take take a conversation like this and and you know"
+    },
+    {
+      "start": 676.1200008392334,
+      "end": 681.3199996948242,
+      "text": "Really appreciate it for what it's able to do because some other people can't do that"
+    },
+    {
+      "start": 681.3199996948242,
+      "end": 684.3199996948242,
+      "text": "Yeah in a very tiny percentage that goes for everything in your life"
+    },
+    {
+      "start": 686,
+      "end": 688.3600006103516,
+      "text": "Sure, but I yes, but"
+    },
+    {
+      "start": 689.1599998474121,
+      "end": 692,
+      "text": "Do you think tell me what you think? I mean, I don't think every day"
+    },
+    {
+      "start": 692,
+      "end": 698.1199989318848,
+      "text": "I don't think it's every day that a person thinks hmm, you know having a conversation. This is"
+    },
+    {
+      "start": 698.9199981689453,
+      "end": 700.9199981689453,
+      "text": "an abstract conversation this is"
+    },
+    {
+      "start": 705.4799995422363,
+      "end": 707.560001373291,
+      "text": "Having an abstract conversation is"
+    },
+    {
+      "start": 708.560001373291,
+      "end": 714.560001373291,
+      "text": "It's not it's not something everyone can do. I mean sure you sure everyone knows that implicitly"
+    },
+    {
+      "start": 714.9599990844727,
+      "end": 720.3399963378906,
+      "text": "Obviously, but I think explicitly it's it's it's a bit more pushed down and I'm trying to bring it back up"
+    },
+    {
+      "start": 721.5999984741211,
+      "end": 724.1999969482422,
+      "text": "Yeah, I guess that's it. I mean, I think like"
+    },
+    {
+      "start": 725.2399978637695,
+      "end": 727.4400024414062,
+      "text": "But I do agree. It's very it's"
+    },
+    {
+      "start": 728.2799987792969,
+      "end": 733.7600021362305,
+      "text": "Exceedingly difficult to like actually feel that that is true. Even if you tell yourself it every day"
+    },
+    {
+      "start": 733.7600021362305,
+      "end": 735.7600021362305,
+      "text": "It's very hard to feel like that's true"
+    },
+    {
+      "start": 736.4400024414062,
+      "end": 740.9199981689453,
+      "text": "When it's a normal in your life, right event about event about anything, right?"
+    },
+    {
+      "start": 740.9199981689453,
+      "end": 745.9599990844727,
+      "text": "If I lived in a very poor country and then I moved for 20 years and then I moved here"
+    },
+    {
+      "start": 746.1600036621094,
+      "end": 750.6399993896484,
+      "text": "For like the first like that's right maybe for the rest of my life. I would feel appreciative about that"
+    },
+    {
+      "start": 750.6399993896484,
+      "end": 756.5999984741211,
+      "text": "That's right. But because I was born in the high developed whatever that means in a high HDI country"
+    },
+    {
+      "start": 758.4800033569336,
+      "end": 760.4800033569336,
+      "text": "Like I"
+    },
+    {
+      "start": 761.1999969482422,
+      "end": 764.6399993896484,
+      "text": "Just don't appreciate it as much you don't move to Tibet man"
+    },
+    {
+      "start": 766.0800018310547,
+      "end": 768.0800018310547,
+      "text": "like like but"
+    },
+    {
+      "start": 768.6399993896484,
+      "end": 775.0800018310547,
+      "text": "There's not much I can do about that while still being here apart from acknowledging it rationally, you know what I mean?"
+    },
+    {
+      "start": 775.3199996948242,
+      "end": 779.8199996948242,
+      "text": "You really think that I think I mean that because it's all around me like it is a place where I live"
+    },
+    {
+      "start": 781.1999969482422,
+      "end": 786.6799926757812,
+      "text": "apart from like like of course my plan is to know what I think apart from my plan is to like travel and see the"
+    },
+    {
+      "start": 786.6799926757812,
+      "end": 789.3999938964844,
+      "text": "World and see whatever and then come back and appreciate"
+    },
+    {
+      "start": 790.0800018310547,
+      "end": 793.6799926757812,
+      "text": "But at the same time, I really think that"
+    },
+    {
+      "start": 794.6399993896484,
+      "end": 799.7200012207031,
+      "text": "It's like really difficult to like appreciate the things that are all around you right like I am at a university"
+    },
+    {
+      "start": 799.7200012207031,
+      "end": 803.6399993896484,
+      "text": "That's right. More importantly. I have like warmth in my life like literal physical warmth"
+    },
+    {
+      "start": 803.6399993896484,
+      "end": 807.2799987792969,
+      "text": "Like there are people who don't have that. That's right, and that sucks. That's right"
+    },
+    {
+      "start": 808.2799987792969,
+      "end": 809.4799957275391,
+      "text": "That's right. That's right"
+    },
+    {
+      "start": 809.4799957275391,
+      "end": 815.4799957275391,
+      "text": "But like what when do you appreciate your warmth like only when you were cold outside and you appreciate for five minutes"
+    },
+    {
+      "start": 815.4799957275391,
+      "end": 817.4799957275391,
+      "text": "Mm-hmm, like it's kind of it. Mm-hmm"
+    },
+    {
+      "start": 818.2799987792969,
+      "end": 819.4799957275391,
+      "text": "Mm-hmm"
+    },
+    {
+      "start": 819.4799957275391,
+      "end": 823.7599945068359,
+      "text": "And like I don't really know what I'm supposed to do about that apart from acknowledge it"
+    },
+    {
+      "start": 823.7599945068359,
+      "end": 829.5599975585938,
+      "text": "Yeah, acknowledge it like eventually I will put myself in situations where I will be an extreme"
+    },
+    {
+      "start": 831.6799926757812,
+      "end": 837.5800018310547,
+      "text": "Like the plan is to travel to see the world to see the cold to see the poor to see that whatever but like"
+    },
+    {
+      "start": 838.1999969482422,
+      "end": 844.0399932861328,
+      "text": "As it takes me right like I think it would also be unreasonable to ask every person here to go"
+    },
+    {
+      "start": 845.1999969482422,
+      "end": 847.1999969482422,
+      "text": "To go to Tibet"
+    },
+    {
+      "start": 848.0800018310547,
+      "end": 853.3999938964844,
+      "text": "It might serve them well, right but like it would be unreasonable also because it just also"
+    },
+    {
+      "start": 854.0399932861328,
+      "end": 860.8000030517578,
+      "text": "The cost to be in touch with the rest of the world is high it costs money like really actual money"
+    },
+    {
+      "start": 860.8000030517578,
+      "end": 863.0399932861328,
+      "text": "That's kind of a lot not an insignificant price"
+    },
+    {
+      "start": 863.2400054931641,
+      "end": 869.3200073242188,
+      "text": "You know, I mean I would go to the Pitcairn Islands in the middle of the Pacific where 35 people live if it didn't cost"
+    },
+    {
+      "start": 869.3200073242188,
+      "end": 871.3200073242188,
+      "text": "me $4,000"
+    },
+    {
+      "start": 871.3200073242188,
+      "end": 877.1999969482422,
+      "text": "Because I have to take a 36 hour or 72 hour ferry that runs once a week from Tahiti from an island that I have to"
+    },
+    {
+      "start": 877.1999969482422,
+      "end": 882.3999938964844,
+      "text": "Take a ferry from Tahiti, which is already like a 22-hour flight. It's impressive. You know that like how to get there. Yeah"
+    },
+    {
+      "start": 882.9600067138672,
+      "end": 884.9600067138672,
+      "text": "Yeah"
+    },
+    {
+      "start": 885.8800048828125,
+      "end": 887.8800048828125,
+      "text": "That's so Enzo"
+    },
+    {
+      "start": 888.8800048828125,
+      "end": 891.5599975585938,
+      "text": "But you know what I mean like yeah, I would love to do that"
+    },
+    {
+      "start": 891.5599975585938,
+      "end": 895.7400054931641,
+      "text": "That would be an unforgettable experience for me, but the cost is just really high sure"
+    },
+    {
+      "start": 896.7400054931641,
+      "end": 901.2200012207031,
+      "text": "Yes, yes, let me add on I've been thinking about this how how can you like"
+    },
+    {
+      "start": 901.8999938964844,
+      "end": 906.9400024414062,
+      "text": "Sure, you acknowledge it. But what does that really do? You know, then I keep thinking. Hmm. Maybe you could actually"
+    },
+    {
+      "start": 908.2599945068359,
+      "end": 911.0599975585938,
+      "text": "See, what can you do but acknowledge it and I thought"
+    },
+    {
+      "start": 912.260009765625,
+      "end": 916.5,
+      "text": "It depends on how you look at things. Let's think about a McGill exam. You didn't do well. Mm-hmm"
+    },
+    {
+      "start": 916.5,
+      "end": 920.2999877929688,
+      "text": "Oh, oh my god, I didn't do well and I've I've have I actually have this"
+    },
+    {
+      "start": 922.739990234375,
+      "end": 924.1000061035156,
+      "text": "Prediction"
+    },
+    {
+      "start": 924.1000061035156,
+      "end": 926.1000061035156,
+      "text": "Sorry, not prediction"
+    },
+    {
+      "start": 926.3399963378906,
+      "end": 931.7000122070312,
+      "text": "Observation. Mm-hmm that a lot of people who are I'm just gonna say this out, right?"
+    },
+    {
+      "start": 932.0599975585938,
+      "end": 933.1799926757812,
+      "text": "This is an idea"
+    },
+    {
+      "start": 933.1799926757812,
+      "end": 934.6199951171875,
+      "text": "It might be a very stupid idea"
+    },
+    {
+      "start": 934.6199951171875,
+      "end": 939.5599975585938,
+      "text": "But I'm gonna throw it out there because these ideas deserve to be shot down by Enzo. Okay, okay"
+    },
+    {
+      "start": 940.8599853515625,
+      "end": 942.739990234375,
+      "text": "Okay"
+    },
+    {
+      "start": 942.739990234375,
+      "end": 949.0599975585938,
+      "text": "I've noticed that people who are very honed in on their grades tend to have I'm just gonna say a family troubles"
+    },
+    {
+      "start": 949.2200012207031,
+      "end": 955.3800048828125,
+      "text": "You think I but I've observed it I don't like I was it's just an observation really yeah"
+    },
+    {
+      "start": 955.3800048828125,
+      "end": 960.6199951171875,
+      "text": "We're um, you know, they tell me that there it's either that they have a really strict"
+    },
+    {
+      "start": 961.1400146484375,
+      "end": 965.1000061035156,
+      "text": "Overbearing mom that just like it's hover like when I say overbearing"
+    },
+    {
+      "start": 965.1000061035156,
+      "end": 970.3399963378906,
+      "text": "I mean they have a watch so that the mom knows where they are at all times, which is advantageous"
+    },
+    {
+      "start": 970.3399963378906,
+      "end": 972.3399963378906,
+      "text": "But it's also disadvantageous in some ways"
+    },
+    {
+      "start": 972.3399963378906,
+      "end": 977.260009765625,
+      "text": "So overbearing in the sense of I need to know where you are at all times and I need to know exactly what you're doing"
+    },
+    {
+      "start": 977.260009765625,
+      "end": 978.6600036621094,
+      "text": "your school work"
+    },
+    {
+      "start": 978.6600036621094,
+      "end": 980.6600036621094,
+      "text": "I've noticed that those types of"
+    },
+    {
+      "start": 981.3800048828125,
+      "end": 988.5,
+      "text": "Students usually female but not always from what I observed. They tend to really, you know obsess about the grades"
+    },
+    {
+      "start": 988.5,
+      "end": 990.5,
+      "text": "the other type are"
+    },
+    {
+      "start": 991.739990234375,
+      "end": 996.3399963378906,
+      "text": "Like just family troubles like they have a missing parent I've noticed I it's just an observation"
+    },
+    {
+      "start": 997.4599914550781,
+      "end": 1002.2200012207031,
+      "text": "Maybe I'll do some research into it. Yeah, where is I going with this? Yeah, where were you going? Right?"
+    },
+    {
+      "start": 1002.5400085449219,
+      "end": 1007.0599975585938,
+      "text": "Well, you know the obsession of all I need a good grade. I just think"
+    },
+    {
+      "start": 1008.1000061035156,
+      "end": 1011.739990234375,
+      "text": "Okay, right. So I don't think that's actually you acknowledging it"
+    },
+    {
+      "start": 1012.4599914550781,
+      "end": 1016.739990234375,
+      "text": "Right, like I think I think you actually have to go back. Mm-hmm. Okay. Well, how do you go back?"
+    },
+    {
+      "start": 1017.4599914550781,
+      "end": 1023.7000122070312,
+      "text": "You acknowledge that some people aren't as privileged as you what does that mean when you get the mark?"
+    },
+    {
+      "start": 1023.7000122070312,
+      "end": 1028.2999877929688,
+      "text": "You don't desire for an exam, right? Because I don't think it means"
+    },
+    {
+      "start": 1029.1799926757812,
+      "end": 1030.3800048828125,
+      "text": "you"
+    },
+    {
+      "start": 1030.3800048828125,
+      "end": 1034.6600036621094,
+      "text": "That's all you think about now and and you and you beat yourself up at least not the majority"
+    },
+    {
+      "start": 1034.9400024414062,
+      "end": 1040.739990234375,
+      "text": "Of your time should be doing that, you know, because then I would say well then you're still in kind of you're not acknowledging"
+    },
+    {
+      "start": 1040.739990234375,
+      "end": 1045.9800109863281,
+      "text": "but you know, I I think I'm more like you acknowledge it in action not just in words in action is"
+    },
+    {
+      "start": 1046.7799987792969,
+      "end": 1054.0599975585938,
+      "text": "Yeah, you did you did your best and and so what you know, like it has to be a different attitude from oh my god"
+    },
+    {
+      "start": 1054.0599975585938,
+      "end": 1059.0199890136719,
+      "text": "I'm so I'm I'm so depressed. I got I got like and oftentimes by the way"
+    },
+    {
+      "start": 1059.0199890136719,
+      "end": 1064.3800048828125,
+      "text": "I've I've heard from Gilson and said it's like I did bad and and then and then it's like well, what'd you get?"
+    },
+    {
+      "start": 1064.3800048828125,
+      "end": 1068.739990234375,
+      "text": "I gotta be it's like, oh, please. Oh, please. I'm sorry. I'm sorry. Oh"
+    },
+    {
+      "start": 1071.3399963378906,
+      "end": 1075.1799926757812,
+      "text": "You can live with that very Ryan you could live with that man"
+    },
+    {
+      "start": 1075.4599914550781,
+      "end": 1081.4200134277344,
+      "text": "See, so but what I think when they say that sure they acknowledge it, but but do they acknowledge it in action?"
+    },
+    {
+      "start": 1081.7000122070312,
+      "end": 1083.9400024414062,
+      "text": "It's you know what? I mean, do you does that make sense?"
+    },
+    {
+      "start": 1084.7799987792969,
+      "end": 1090.8599853515625,
+      "text": "Yeah, then are there like actions here? Their actions are also words, but do their actions align with their words?"
+    },
+    {
+      "start": 1090.8599853515625,
+      "end": 1092.8599853515625,
+      "text": "yeah, and I don't think if they say"
+    },
+    {
+      "start": 1092.9800109863281,
+      "end": 1098.8200073242188,
+      "text": "Oh my god, I gotta be in and life's depressing. I don't think that's thumb acknowledging in action. I"
+    },
+    {
+      "start": 1100.1799926757812,
+      "end": 1104.5400085449219,
+      "text": "Get that. I think I agree. I think in general also like it's I"
+    },
+    {
+      "start": 1105.2200012207031,
+      "end": 1110.739990234375,
+      "text": "Think there's a lot of different types of complaining because I think there is a space to still feel bad about your B"
+    },
+    {
+      "start": 1111.0599975585938,
+      "end": 1113.6199951171875,
+      "text": "But it just it shouldn't be that it defines your life"
+    },
+    {
+      "start": 1113.6199951171875,
+      "end": 1114.4599914550781,
+      "text": "Like you know what?"
+    },
+    {
+      "start": 1114.4599914550781,
+      "end": 1120.1799926757812,
+      "text": "I mean like it should be it should be still like you should remind yourself your of your gratitude and it should not affect you"
+    },
+    {
+      "start": 1120.2200012207031,
+      "end": 1124.1000061035156,
+      "text": "Deeply but still like there is a place to be disappointed in yourself"
+    },
+    {
+      "start": 1124.7799987792969,
+      "end": 1131.1000061035156,
+      "text": "And that's okay. I think that goes back to one of our other conversations in the winter semester about I think so about"
+    },
+    {
+      "start": 1132.5799865722656,
+      "end": 1139.5799865722656,
+      "text": "About perception something like perception of time and so and so imagine this I don't think we actually stated"
+    },
+    {
+      "start": 1139.5799865722656,
+      "end": 1141.8999938964844,
+      "text": "It was perception of time, but it's just let me just"
+    },
+    {
+      "start": 1142.7000122070312,
+      "end": 1144.1000061035156,
+      "text": "well"
+    },
+    {
+      "start": 1144.1000061035156,
+      "end": 1149.0599975585938,
+      "text": "Just like time in general and how you perceive time, which is really interesting, right? Because"
+    },
+    {
+      "start": 1150.2200012207031,
+      "end": 1151.9400024414062,
+      "text": "because"
+    },
+    {
+      "start": 1151.9400024414062,
+      "end": 1155.2200012207031,
+      "text": "You lived your past, but you don't remember everything about your past"
+    },
+    {
+      "start": 1155.5400085449219,
+      "end": 1161.6000061035156,
+      "text": "Well, how is that but it all affects you still it all affects you still and it's really weird because sometimes I say"
+    },
+    {
+      "start": 1162.3399963378906,
+      "end": 1168.0599975585938,
+      "text": "Recount your past and you're going to remember some things and now other things and the next time I ask you that you're gonna remember"
+    },
+    {
+      "start": 1168.0599975585938,
+      "end": 1172.5399780273438,
+      "text": "Different things. Yeah, so it's like why yeah, you know really interesting our perception of time"
+    },
+    {
+      "start": 1172.5399780273438,
+      "end": 1178.6199951171875,
+      "text": "I agree with that and if you just take if you just zoom out holistically your world as a whole"
+    },
+    {
+      "start": 1179.3800048828125,
+      "end": 1181.3400268554688,
+      "text": "There is a time and place for complaining"
+    },
+    {
+      "start": 1181.3400268554688,
+      "end": 1187.0800170898438,
+      "text": "But it should take up and we agree very tiny amount as opposed to other things you might do in life"
+    },
+    {
+      "start": 1187.219970703125,
+      "end": 1194.1400146484375,
+      "text": "You know the expression of life. Haha, and that's another reason I'm gonna use this expression of life. It's my turn now. Yeah"
+    },
+    {
+      "start": 1197.5,
+      "end": 1199.9400024414062,
+      "text": "See I think when most students"
+    },
+    {
+      "start": 1200.8599853515625,
+      "end": 1202.4600219726562,
+      "text": "among I"
+    },
+    {
+      "start": 1202.4600219726562,
+      "end": 1207.6199951171875,
+      "text": "Think most students when they go to go back to the note-taking. Yeah, I think most students when they take notes are"
+    },
+    {
+      "start": 1208.219970703125,
+      "end": 1210.219970703125,
+      "text": "Actually defeating their expression of life"
+    },
+    {
+      "start": 1210.9000244140625,
+      "end": 1215.3800048828125,
+      "text": "In that in that, you know, it's not because they're generally interested. Mm-hmm"
+    },
+    {
+      "start": 1215.3800048828125,
+      "end": 1220.5399780273438,
+      "text": "It's not because you know, they they realize they forget things. It's just because they want to do good on a test. Mm-hmm"
+    },
+    {
+      "start": 1220.97998046875,
+      "end": 1227.3800048828125,
+      "text": "It's like if that's your expression and maybe it's some people's expressions of life. Yeah, but but I mean that's"
+    },
+    {
+      "start": 1228.0599975585938,
+      "end": 1230.3400268554688,
+      "text": "I'm not judging people's expressions of life"
+    },
+    {
+      "start": 1230.3400268554688,
+      "end": 1235.6599731445312,
+      "text": "But I guarantee you most students do not have like if you ask a student, what's your expression of life?"
+    },
+    {
+      "start": 1235.6599731445312,
+      "end": 1237.7000122070312,
+      "text": "What do you live life for and they say?"
+    },
+    {
+      "start": 1238.3400268554688,
+      "end": 1240.3400268554688,
+      "text": "to get good grades"
+    },
+    {
+      "start": 1241.260009765625,
+      "end": 1246.9000244140625,
+      "text": "It's like well you could say that but your actions might show otherwise. Mm-hmm. You know what I mean? Yeah"
+    },
+    {
+      "start": 1248.6199951171875,
+      "end": 1251.219970703125,
+      "text": "So that's why I hate note-taking in general an expression"
+    },
+    {
+      "start": 1251.219970703125,
+      "end": 1255.760009765625,
+      "text": "Maybe it's different hate note-taking in general because you think most people know take for the wrong reasons"
+    },
+    {
+      "start": 1256.3800048828125,
+      "end": 1261.3800048828125,
+      "text": "Yes, is that a good reason to hate note-taking in general? Sure. Uh, no"
+    },
+    {
+      "start": 1261.739990234375,
+      "end": 1267.219970703125,
+      "text": "Okay, no because it can be useful if you're interested yeah, if you tend to forget do you ever know take I"
+    },
+    {
+      "start": 1267.8200073242188,
+      "end": 1270.739990234375,
+      "text": "Try to but I'll be honest with you Enzo"
+    },
+    {
+      "start": 1271.5800170898438,
+      "end": 1274.0800170898438,
+      "text": "Like when I'm there and I'm taking notes"
+    },
+    {
+      "start": 1275.260009765625,
+      "end": 1278.0999755859375,
+      "text": "I'm like, I'm not gonna need this. Yeah"
+    },
+    {
+      "start": 1279.739990234375,
+      "end": 1281.739990234375,
+      "text": "So so I'm writing and"
+    },
+    {
+      "start": 1282.260009765625,
+      "end": 1290.02001953125,
+      "text": "Then I think you feel disillusioned. I feel disillusioned. I feel disillusioned and I think well, I'm not gonna need this anyways"
+    },
+    {
+      "start": 1290.8200073242188,
+      "end": 1295.219970703125,
+      "text": "You know, my notes are bad as it is like it's it's simple so actually you I"
+    },
+    {
+      "start": 1295.739990234375,
+      "end": 1301.219970703125,
+      "text": "Perf I perform it. I'm a performative note-taker. So so what does that mean if the professor looks at me?"
+    },
+    {
+      "start": 1301.9000244140625,
+      "end": 1308.02001953125,
+      "text": "My pens writing. Yeah, but but I'm writing nothing essentially and you think well Ryan, how could you do that? Um,"
+    },
+    {
+      "start": 1308.5399780273438,
+      "end": 1310.5399780273438,
+      "text": "Well, I've done it before"
+    },
+    {
+      "start": 1310,
+      "end": 1311.960000038147,
+      "text": "for CEGEP, English Literature."
+    },
+    {
+      "start": 1311.960000038147,
+      "end": 1313.960000038147,
+      "text": "I never had to take notes."
+    },
+    {
+      "start": 1313.960000038147,
+      "end": 1315.039999961853,
+      "text": "That's not true."
+    },
+    {
+      "start": 1315.039999961853,
+      "end": 1315.960000038147,
+      "text": "That's not true."
+    },
+    {
+      "start": 1315.960000038147,
+      "end": 1318.880000114441,
+      "text": "Depending on the way the lecture is,"
+    },
+    {
+      "start": 1318.880000114441,
+      "end": 1320.2799997329712,
+      "text": "I never had to take notes."
+    },
+    {
+      "start": 1320.2799997329712,
+      "end": 1321.659999847412,
+      "text": "Because I actually think there's a difference"
+    },
+    {
+      "start": 1321.659999847412,
+      "end": 1324.960000038147,
+      "text": "between taking notes and just writing something down."
+    },
+    {
+      "start": 1324.960000038147,
+      "end": 1327.2800006866455,
+      "text": "Like to me, that's, sorry, I'm really."
+    },
+    {
+      "start": 1327.2800006866455,
+      "end": 1329.0400009155273,
+      "text": "No, go on, go on, go on, let's hear it."
+    },
+    {
+      "start": 1329.0400009155273,
+      "end": 1330.8799991607666,
+      "text": "There's actually a difference between note taking"
+    },
+    {
+      "start": 1330.8799991607666,
+      "end": 1333.7999992370605,
+      "text": "and just writing something that could be useful."
+    },
+    {
+      "start": 1333.7999992370605,
+      "end": 1336.6000003814697,
+      "text": "Aha, because that's something that could be useful,"
+    },
+    {
+      "start": 1336.6000003814697,
+      "end": 1338.840000152588,
+      "text": "as the name implies, it's not just useful for the class,"
+    },
+    {
+      "start": 1338.840000152588,
+      "end": 1340.4799995422363,
+      "text": "it's useful for life."
+    },
+    {
+      "start": 1340.4799995422363,
+      "end": 1343.1199989318848,
+      "text": "And I think that's what English literature,"
+    },
+    {
+      "start": 1343.1199989318848,
+      "end": 1344.7599983215332,
+      "text": "if I'm gonna make a case for English literature,"
+    },
+    {
+      "start": 1344.7599983215332,
+      "end": 1346.9599990844727,
+      "text": "which is really hard to do now,"
+    },
+    {
+      "start": 1346.9599990844727,
+      "end": 1349.8800010681152,
+      "text": "it's you read, not for a grade,"
+    },
+    {
+      "start": 1349.8800010681152,
+      "end": 1352.400001525879,
+      "text": "not so that you could become an English professor,"
+    },
+    {
+      "start": 1352.400001525879,
+      "end": 1355.0800018310547,
+      "text": "because most of the people here aren't."
+    },
+    {
+      "start": 1355.0800018310547,
+      "end": 1356.1800003051758,
+      "text": "I'm just gonna say it."
+    },
+    {
+      "start": 1357.400001525879,
+      "end": 1360.599998474121,
+      "text": "They're not, but it's so that you understand"
+    },
+    {
+      "start": 1360.599998474121,
+      "end": 1363.2000007629395,
+      "text": "the intricacies and the vicissitudes of life."
+    },
+    {
+      "start": 1363.2000007629395,
+      "end": 1365.9599990844727,
+      "text": "And something useful is something that you could use,"
+    },
+    {
+      "start": 1366.2000007629395,
+      "end": 1371.2000007629395,
+      "text": "it's a shield against, let's say, the badness of life,"
+    },
+    {
+      "start": 1371.3600006103516,
+      "end": 1375.7200012207031,
+      "text": "because life becomes bad, really bad sometimes."
+    },
+    {
+      "start": 1375.7200012207031,
+      "end": 1378.2799987792969,
+      "text": "So you use that as an armor, that's what's useful."
+    },
+    {
+      "start": 1378.2799987792969,
+      "end": 1380.900001525879,
+      "text": "So you write something down for something that's useful,"
+    },
+    {
+      "start": 1380.900001525879,
+      "end": 1382.9599990844727,
+      "text": "as opposed to note taking, which is,"
+    },
+    {
+      "start": 1383.9199981689453,
+      "end": 1386.3600006103516,
+      "text": "I mean, I hate the word itself, you know what I mean?"
+    },
+    {
+      "start": 1386.3600006103516,
+      "end": 1390.8399963378906,
+      "text": "Like, no, really, really, are you taking notes?"
+    },
+    {
+      "start": 1391.8199996948242,
+      "end": 1394.9599990844727,
+      "text": "No, no, fuck you, you can't get my notes"
+    },
+    {
+      "start": 1395,
+      "end": 1397.3199996948242,
+      "text": "because I don't even have any, okay?"
+    },
+    {
+      "start": 1397.3199996948242,
+      "end": 1400.8000030517578,
+      "text": "So just grab, sorry, I'm really, I'm really,"
+    },
+    {
+      "start": 1400.8000030517578,
+      "end": 1403.1600036621094,
+      "text": "I'm so upset with this, and I'll tell you what."
+    },
+    {
+      "start": 1404.1600036621094,
+      "end": 1406.7200012207031,
+      "text": "Sorry, I'm sorry, but, so like,"
+    },
+    {
+      "start": 1406.7200012207031,
+      "end": 1410.3199996948242,
+      "text": "I look around in the English literature classroom,"
+    },
+    {
+      "start": 1410.3199996948242,
+      "end": 1413.6800003051758,
+      "text": "and I'm trying to see how the people are thinking"
+    },
+    {
+      "start": 1413.6800003051758,
+      "end": 1415.1999969482422,
+      "text": "just by looking at their eyes,"
+    },
+    {
+      "start": 1415.1999969482422,
+      "end": 1419.8000030517578,
+      "text": "but like, not, you know, not rudely,"
+    },
+    {
+      "start": 1419.8000030517578,
+      "end": 1421.7200012207031,
+      "text": "but like, I'm making observations,"
+    },
+    {
+      "start": 1421.7200012207031,
+      "end": 1424.9199981689453,
+      "text": "and literally, you could tell"
+    },
+    {
+      "start": 1424.9199981689453,
+      "end": 1426.9199981689453,
+      "text": "they're not even processing what they're thinking."
+    },
+    {
+      "start": 1426.9199981689453,
+      "end": 1431.9199981689453,
+      "text": "They've literally automized listening and writing,"
+    },
+    {
+      "start": 1433.7600021362305,
+      "end": 1436.0800018310547,
+      "text": "which is an impressive skill to have, I'm not gonna lie,"
+    },
+    {
+      "start": 1436.0800018310547,
+      "end": 1439.6799926757812,
+      "text": "but you're not really, you're literally not thinking."
+    },
+    {
+      "start": 1439.6799926757812,
+      "end": 1441,
+      "text": "You're literally not thinking."
+    },
+    {
+      "start": 1441,
+      "end": 1443.8399963378906,
+      "text": "Well, yeah, but that's poor note taking."
+    },
+    {
+      "start": 1443.8399963378906,
+      "end": 1447,
+      "text": "That's not a good reason to hate note taking, though,"
+    },
+    {
+      "start": 1447,
+      "end": 1448.2799987792969,
+      "text": "just because most people do it wrong."
+    },
+    {
+      "start": 1448.2799987792969,
+      "end": 1450.1600036621094,
+      "text": "Well, I've differentiated between note taking"
+    },
+    {
+      "start": 1450.1999969482422,
+      "end": 1452,
+      "text": "and writing something that's useful."
+    },
+    {
+      "start": 1453.479995727539,
+      "end": 1455.6399993896484,
+      "text": "Right, like, I still hate note taking,"
+    },
+    {
+      "start": 1455.6399993896484,
+      "end": 1457.7200012207031,
+      "text": "but I think what other people deem as note taking"
+    },
+    {
+      "start": 1457.7200012207031,
+      "end": 1459.6399993896484,
+      "text": "is something I consider, well, that's,"
+    },
+    {
+      "start": 1459.6399993896484,
+      "end": 1461,
+      "text": "you write, yes, that's note taking,"
+    },
+    {
+      "start": 1461,
+      "end": 1462.520004272461,
+      "text": "but it's also something that's useful."
+    },
+    {
+      "start": 1462.520004272461,
+      "end": 1464.0399932861328,
+      "text": "What if it's both, yeah?"
+    },
+    {
+      "start": 1464.0399932861328,
+      "end": 1465.3200073242188,
+      "text": "Then that's fine, then that's fine."
+    },
+    {
+      "start": 1465.3200073242188,
+      "end": 1467.759994506836,
+      "text": "But then you don't hate note taking."
+    },
+    {
+      "start": 1467.759994506836,
+      "end": 1469.479995727539,
+      "text": "I hate, okay, fine, okay, good."
+    },
+    {
+      "start": 1469.479995727539,
+      "end": 1471.8800048828125,
+      "text": "Okay, good, again, only with a philosophy major."
+    },
+    {
+      "start": 1475.1600036621094,
+      "end": 1476.4400024414062,
+      "text": "Yes, that's true, that's true."
+    },
+    {
+      "start": 1476.4400024414062,
+      "end": 1479.3200073242188,
+      "text": "I guess what I hate is the performative note taking."
+    },
+    {
+      "start": 1479.3600006103516,
+      "end": 1480.1999969482422,
+      "text": "Does that make sense?"
+    },
+    {
+      "start": 1480.1999969482422,
+      "end": 1481.0399932861328,
+      "text": "Yeah, I got you."
+    },
+    {
+      "start": 1481.0399932861328,
+      "end": 1481.8800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 1481.8800048828125,
+      "end": 1483,
+      "text": "Yeah, I mean, we're all like in a rehearsed,"
+    },
+    {
+      "start": 1483,
+      "end": 1485.2799987792969,
+      "text": "like, in a rehearsed ritual to take notes."
+    },
+    {
+      "start": 1485.2799987792969,
+      "end": 1486.6799926757812,
+      "text": "I think it sucks, and I actually think"
+    },
+    {
+      "start": 1486.6799926757812,
+      "end": 1488.4400024414062,
+      "text": "the professors encourage it, most of them."
+    },
+    {
+      "start": 1488.4400024414062,
+      "end": 1490.3600006103516,
+      "text": "Yeah, of course, yeah, for sure."
+    },
+    {
+      "start": 1490.3600006103516,
+      "end": 1491.9199981689453,
+      "text": "You know, it's insane, it's,"
+    },
+    {
+      "start": 1493.6000061035156,
+      "end": 1495.3600006103516,
+      "text": "just regurgitate what you hear."
+    },
+    {
+      "start": 1495.3600006103516,
+      "end": 1497.8000030517578,
+      "text": "It's like, yeah, that's exactly what you do in,"
+    },
+    {
+      "start": 1498.6399993896484,
+      "end": 1499.479995727539,
+      "text": "yeah, well, we learn."
+    },
+    {
+      "start": 1499.479995727539,
+      "end": 1500.6399993896484,
+      "text": "Certain societies."
+    },
+    {
+      "start": 1500.6399993896484,
+      "end": 1502.240005493164,
+      "text": "We learn how to."
+    },
+    {
+      "start": 1502.240005493164,
+      "end": 1503.1999969482422,
+      "text": "It's insane."
+    },
+    {
+      "start": 1503.1999969482422,
+      "end": 1508.1999969482422,
+      "text": "How to display learning, like, in print,"
+    },
+    {
+      "start": 1508.4400024414062,
+      "end": 1511.3200073242188,
+      "text": "like, yeah, like, in quotations, like, anything else."
+    },
+    {
+      "start": 1511.3200073242188,
+      "end": 1512.1600036621094,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 1512.1600036621094,
+      "end": 1515.0399932861328,
+      "text": "That's right, that's right, that's right."
+    },
+    {
+      "start": 1515.0399932861328,
+      "end": 1517.9199981689453,
+      "text": "We're all in a rehearsed, like, ritual every day."
+    },
+    {
+      "start": 1519.1600036621094,
+      "end": 1520,
+      "text": "That's true."
+    },
+    {
+      "start": 1520,
+      "end": 1521.1600036621094,
+      "text": "But, like, that's okay."
+    },
+    {
+      "start": 1521.1600036621094,
+      "end": 1523.0800018310547,
+      "text": "Like, the point is to figure out how to get out of it"
+    },
+    {
+      "start": 1523.0800018310547,
+      "end": 1525.1199951171875,
+      "text": "and how to, like, some parts of it,"
+    },
+    {
+      "start": 1525.1199951171875,
+      "end": 1526.6399993896484,
+      "text": "I would like to keep, and some parts of it,"
+    },
+    {
+      "start": 1526.6399993896484,
+      "end": 1527.8800048828125,
+      "text": "I wouldn't like to, and some parts of it,"
+    },
+    {
+      "start": 1527.8800048828125,
+      "end": 1529.8800048828125,
+      "text": "like, feel like me, and some parts don't."
+    },
+    {
+      "start": 1529.8800048828125,
+      "end": 1531.6000061035156,
+      "text": "The point is just to make as many of them"
+    },
+    {
+      "start": 1531.6000061035156,
+      "end": 1533.2799987792969,
+      "text": "feel like me as you can."
+    },
+    {
+      "start": 1533.2799987792969,
+      "end": 1535.6399993896484,
+      "text": "Or, like, rather, to change the ritual"
+    },
+    {
+      "start": 1535.6399993896484,
+      "end": 1537.2799987792969,
+      "text": "so that it feels like me."
+    },
+    {
+      "start": 1538.3999938964844,
+      "end": 1539.6399993896484,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 1539.6399993896484,
+      "end": 1541.9600067138672,
+      "text": "Yeah, that's kind of it."
+    },
+    {
+      "start": 1541.9600067138672,
+      "end": 1543.5599975585938,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 1543.5599975585938,
+      "end": 1545.9600067138672,
+      "text": "My note-taking looks different than most people's."
+    },
+    {
+      "start": 1545.9600067138672,
+      "end": 1546.8000030517578,
+      "text": "In what ways?"
+    },
+    {
+      "start": 1546.8000030517578,
+      "end": 1549.1199951171875,
+      "text": "My note-taking has a lot of boxes and arrows"
+    },
+    {
+      "start": 1549.1199951171875,
+      "end": 1551.8800048828125,
+      "text": "and few words, frankly."
+    },
+    {
+      "start": 1551.8800048828125,
+      "end": 1553.0399932861328,
+      "text": "I think that's actually a good idea,"
+    },
+    {
+      "start": 1553.0399932861328,
+      "end": 1555.8000030517578,
+      "text": "because it's fast to, like, actually, like,"
+    },
+    {
+      "start": 1555.8000030517578,
+      "end": 1559.7200012207031,
+      "text": "conceptualize very complex and abstract ideas quickly."
+    },
+    {
+      "start": 1559.7200012207031,
+      "end": 1562.6000061035156,
+      "text": "But also, like, it's not only that."
+    },
+    {
+      "start": 1562.6000061035156,
+      "end": 1564.520004272461,
+      "text": "Like, sometimes I go through a whole class"
+    },
+    {
+      "start": 1564.520004272461,
+      "end": 1566.239990234375,
+      "text": "and I've taken very few notes,"
+    },
+    {
+      "start": 1566.239990234375,
+      "end": 1567.239990234375,
+      "text": "and sometimes I go through a class"
+    },
+    {
+      "start": 1567.239990234375,
+      "end": 1568.7999877929688,
+      "text": "and I've taken a lot of notes."
+    },
+    {
+      "start": 1568.7999877929688,
+      "end": 1572.0799865722656,
+      "text": "And it just has to do with how much of it resonated with me."
+    },
+    {
+      "start": 1572.0799865722656,
+      "end": 1576.0400085449219,
+      "text": "I also go through my notes very little, to be honest."
+    },
+    {
+      "start": 1576.0400085449219,
+      "end": 1578.9599914550781,
+      "text": "But I figured, I also find that when I take longer notes,"
+    },
+    {
+      "start": 1578.9599914550781,
+      "end": 1580.4400024414062,
+      "text": "I remember more."
+    },
+    {
+      "start": 1580.4400024414062,
+      "end": 1582.3200073242188,
+      "text": "And the reason why is just because I'm more interested in it"
+    },
+    {
+      "start": 1582.3200073242188,
+      "end": 1584.6000061035156,
+      "text": "and writing it down does consolidate in here for me."
+    },
+    {
+      "start": 1584.6000061035156,
+      "end": 1585.8399963378906,
+      "text": "That's true, that's true."
+    },
+    {
+      "start": 1585.8399963378906,
+      "end": 1587.5199890136719,
+      "text": "And so, I don't know."
+    },
+    {
+      "start": 1587.5199890136719,
+      "end": 1589.3200073242188,
+      "text": "For me, that's the value in note-taking."
+    },
+    {
+      "start": 1589.3200073242188,
+      "end": 1590.8800048828125,
+      "text": "Just do it your own way, like."
+    },
+    {
+      "start": 1590.8800048828125,
+      "end": 1592.0799865722656,
+      "text": "You know what I've realized?"
+    },
+    {
+      "start": 1592.0799865722656,
+      "end": 1593.0400085449219,
+      "text": "What?"
+    },
+    {
+      "start": 1593.0400085449219,
+      "end": 1595.1600036621094,
+      "text": "I think you could get away with it in philosophy."
+    },
+    {
+      "start": 1595.1600036621094,
+      "end": 1596,
+      "text": "Oh my God."
+    },
+    {
+      "start": 1596,
+      "end": 1596.9200134277344,
+      "text": "What, with not taking notes?"
+    },
+    {
+      "start": 1596.9200134277344,
+      "end": 1599.3599853515625,
+      "text": "No, no, no, with taking or not taking notes."
+    },
+    {
+      "start": 1599.3599853515625,
+      "end": 1600.2000122070312,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 1600.2000122070312,
+      "end": 1601.2000122070312,
+      "text": "Because, okay, well."
+    },
+    {
+      "start": 1601.2000122070312,
+      "end": 1602.7999877929688,
+      "text": "And not in English?"
+    },
+    {
+      "start": 1602.7999877929688,
+      "end": 1604.2000122070312,
+      "text": "No, because in English, you always,"
+    },
+    {
+      "start": 1604.2000122070312,
+      "end": 1605.7200012207031,
+      "text": "well, tell me what you think."
+    },
+    {
+      "start": 1605.7200012207031,
+      "end": 1606.8399963378906,
+      "text": "This is just an idea."
+    },
+    {
+      "start": 1606.8399963378906,
+      "end": 1609.4800109863281,
+      "text": "Okay, the professor talks about the book."
+    },
+    {
+      "start": 1610.9599914550781,
+      "end": 1613.9200134277344,
+      "text": "And then maybe you, maybe you, like,"
+    },
+    {
+      "start": 1613.9200134277344,
+      "end": 1616.6000061035156,
+      "text": "take notes on what the professor thinks about the book."
+    },
+    {
+      "start": 1616.6000061035156,
+      "end": 1618.239990234375,
+      "text": "But the exam question is never"
+    },
+    {
+      "start": 1618.239990234375,
+      "end": 1620.6400146484375,
+      "text": "what the professor thinks about the book."
+    },
+    {
+      "start": 1620.6400146484375,
+      "end": 1623.2000122070312,
+      "text": "It's what do you think the book means?"
+    },
+    {
+      "start": 1623.2000122070312,
+      "end": 1625.5199890136719,
+      "text": "And so, you could always, your default,"
+    },
+    {
+      "start": 1625.5199890136719,
+      "end": 1626.9599914550781,
+      "text": "if you've never taken any notes,"
+    },
+    {
+      "start": 1626.9599914550781,
+      "end": 1628.7200012207031,
+      "text": "is just to read the book again."
+    },
+    {
+      "start": 1628.7200012207031,
+      "end": 1630.0400085449219,
+      "text": "And you could actually use the book"
+    },
+    {
+      "start": 1630.0400085449219,
+      "end": 1632,
+      "text": "as a basis for your analysis."
+    },
+    {
+      "start": 1632,
+      "end": 1633.239990234375,
+      "text": "Is it the same way in philosophy?"
+    },
+    {
+      "start": 1633.239990234375,
+      "end": 1635.4400024414062,
+      "text": "But is your analysis gonna get graded well?"
+    },
+    {
+      "start": 1637.9599914550781,
+      "end": 1639.6000061035156,
+      "text": "Well, well."
+    },
+    {
+      "start": 1639.6000061035156,
+      "end": 1642.6000061035156,
+      "text": "Does the teacher want to hear their own take back?"
+    },
+    {
+      "start": 1642.6000061035156,
+      "end": 1645.6400146484375,
+      "text": "Some do, but from my experience,"
+    },
+    {
+      "start": 1645.6400146484375,
+      "end": 1646.8399963378906,
+      "text": "and this is something I'll actually"
+    },
+    {
+      "start": 1646.8399963378906,
+      "end": 1649,
+      "text": "give the English professors credit for,"
+    },
+    {
+      "start": 1649,
+      "end": 1651.6799926757812,
+      "text": "is they leave it up to you."
+    },
+    {
+      "start": 1651.6799926757812,
+      "end": 1653.0799865722656,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1653.0799865722656,
+      "end": 1654.9200134277344,
+      "text": "Which is, now that you say it,"
+    },
+    {
+      "start": 1655.3200073242188,
+      "end": 1657.0799865722656,
+      "text": "I actually think it's a surprise, right?"
+    },
+    {
+      "start": 1657.0799865722656,
+      "end": 1658.6000061035156,
+      "text": "Because everything I've said about English literature,"
+    },
+    {
+      "start": 1658.6000061035156,
+      "end": 1660.3200073242188,
+      "text": "you wouldn't have expected that."
+    },
+    {
+      "start": 1660.3200073242188,
+      "end": 1664.5199890136719,
+      "text": "But they tend to say, what do you think about the mean?"
+    },
+    {
+      "start": 1664.5199890136719,
+      "end": 1667.0799865722656,
+      "text": "And so that's why English literature students,"
+    },
+    {
+      "start": 1667.0799865722656,
+      "end": 1670.760009765625,
+      "text": "and I'm calling them out, could do all the readings"
+    },
+    {
+      "start": 1670.760009765625,
+      "end": 1672.760009765625,
+      "text": "the last couple of days of the exams,"
+    },
+    {
+      "start": 1672.760009765625,
+      "end": 1674.5199890136719,
+      "text": "which is what most people do,"
+    },
+    {
+      "start": 1674.5199890136719,
+      "end": 1676.0799865722656,
+      "text": "because they realize that a book"
+    },
+    {
+      "start": 1676.0799865722656,
+      "end": 1678.0799865722656,
+      "text": "that they've read two months ago,"
+    },
+    {
+      "start": 1678.0799865722656,
+      "end": 1679.9599914550781,
+      "text": "even though they remember some details about it,"
+    },
+    {
+      "start": 1679.9599914550781,
+      "end": 1681.8399963378906,
+      "text": "they can't remember everything for an essay."
+    },
+    {
+      "start": 1681.8399963378906,
+      "end": 1683.1199951171875,
+      "text": "They have to do it all the night before."
+    },
+    {
+      "start": 1683.1199951171875,
+      "end": 1684.8800048828125,
+      "text": "So they actually just push all the readings"
+    },
+    {
+      "start": 1685.8399963378906,
+      "end": 1688.6000061035156,
+      "text": "right before the exams, which is awful."
+    },
+    {
+      "start": 1688.6000061035156,
+      "end": 1690.7200012207031,
+      "text": "It's awful, it's insane."
+    },
+    {
+      "start": 1690.7200012207031,
+      "end": 1693.5199890136719,
+      "text": "And the professors, the English professors are oblivious."
+    },
+    {
+      "start": 1696.0400085449219,
+      "end": 1697.0799865722656,
+      "text": "I don't think they're oblivious,"
+    },
+    {
+      "start": 1697.0799865722656,
+      "end": 1699.4400024414062,
+      "text": "I just don't know what they're supposed to do about it."
+    },
+    {
+      "start": 1701.0799865722656,
+      "end": 1704.8800048828125,
+      "text": "Definitely format your exams in a different way."
+    },
+    {
+      "start": 1707.239990234375,
+      "end": 1709.0400085449219,
+      "text": "I mean, how would you do it?"
+    },
+    {
+      "start": 1711.0799865722656,
+      "end": 1713.3599853515625,
+      "text": "Maybe not so much readings."
+    },
+    {
+      "start": 1713.3599853515625,
+      "end": 1715.6799926757812,
+      "text": "Maybe, you know what I mean?"
+    },
+    {
+      "start": 1715.6799926757812,
+      "end": 1718.0799865722656,
+      "text": "Like there's some ways, you could also just say,"
+    },
+    {
+      "start": 1718.0799865722656,
+      "end": 1720.7999877929688,
+      "text": "you could actually present quotes,"
+    },
+    {
+      "start": 1720.7999877929688,
+      "end": 1723.6400146484375,
+      "text": "and then you use them as analysis, right?"
+    },
+    {
+      "start": 1723.6400146484375,
+      "end": 1727.5199890136719,
+      "text": "Because my English literature exam last semester was,"
+    },
+    {
+      "start": 1727.5199890136719,
+      "end": 1730.6799926757812,
+      "text": "oh my God, I mean, 500 poems, different poems,"
+    },
+    {
+      "start": 1730.6799926757812,
+      "end": 1732.7200012207031,
+      "text": "different poets, and I'm not trying to,"
+    },
+    {
+      "start": 1732.7200012207031,
+      "end": 1734.8399963378906,
+      "text": "like philosophies are really hard."
+    },
+    {
+      "start": 1734.8399963378906,
+      "end": 1735.760009765625,
+      "text": "Yeah, yeah, yeah, yeah."
+    },
+    {
+      "start": 1735.760009765625,
+      "end": 1737.6799926757812,
+      "text": "Different poems, different titles."
+    },
+    {
+      "start": 1737.6799926757812,
+      "end": 1740.1199951171875,
+      "text": "And by the way, the titles weren't like one word things."
+    },
+    {
+      "start": 1740.1199951171875,
+      "end": 1741.9599914550781,
+      "text": "I mean, they were like sentences long."
+    },
+    {
+      "start": 1741.9599914550781,
+      "end": 1745.7999877929688,
+      "text": "Just the title, let alone the year and who wrote it."
+    },
+    {
+      "start": 1745.7999877929688,
+      "end": 1748.3200073242188,
+      "text": "And how do you know?"
+    },
+    {
+      "start": 1748.3200073242188,
+      "end": 1749.4400024414062,
+      "text": "Well, I give you four."
+    },
+    {
+      "start": 1749.4400024414062,
+      "end": 1752.6000061035156,
+      "text": "So out of those 500 poems, I pick 20."
+    },
+    {
+      "start": 1752.6000061035156,
+      "end": 1755.4400024414062,
+      "text": "I give you four lines of those 20,"
+    },
+    {
+      "start": 1755.4400024414062,
+      "end": 1757.239990234375,
+      "text": "and you have to come back to me."
+    },
+    {
+      "start": 1757.239990234375,
+      "end": 1758.0799865722656,
+      "text": "Oh, that's hard."
+    },
+    {
+      "start": 1758.0799865722656,
+      "end": 1760.239990234375,
+      "text": "Plus on top of that, four novels."
+    },
+    {
+      "start": 1760.239990234375,
+      "end": 1761.3999938964844,
+      "text": "Yeah, recognition passages."
+    },
+    {
+      "start": 1761.3999938964844,
+      "end": 1764.760009765625,
+      "text": "And then how are you gonna write an essay on it"
+    },
+    {
+      "start": 1764.760009765625,
+      "end": 1767.8800048828125,
+      "text": "if your quotations are literally,"
+    },
+    {
+      "start": 1767.8800048828125,
+      "end": 1770.2799987792969,
+      "text": "your quotations are literally from what you memorized?"
+    },
+    {
+      "start": 1770.2799987792969,
+      "end": 1771.3200073242188,
+      "text": "I'll tell you what."
+    },
+    {
+      "start": 1771.3599853515625,
+      "end": 1773.8800048828125,
+      "text": "I remember for one of my topic sentences,"
+    },
+    {
+      "start": 1773.8800048828125,
+      "end": 1776.3999938964844,
+      "text": "I wrote, to make a stretch here,"
+    },
+    {
+      "start": 1776.3999938964844,
+      "end": 1781.3999938964844,
+      "text": "this book A is similar to book B"
+    },
+    {
+      "start": 1781.9200134277344,
+      "end": 1785.6400146484375,
+      "text": "in their comparison of love."
+    },
+    {
+      "start": 1785.6400146484375,
+      "end": 1787.8800048828125,
+      "text": "Let's say something like that."
+    },
+    {
+      "start": 1787.8800048828125,
+      "end": 1790.2000122070312,
+      "text": "And I said, I'm making a stretch here"
+    },
+    {
+      "start": 1790.2000122070312,
+      "end": 1792.0799865722656,
+      "text": "because I shamefully have,"
+    },
+    {
+      "start": 1792.0799865722656,
+      "end": 1793.4400024414062,
+      "text": "I actually wrote this,"
+    },
+    {
+      "start": 1793.4400024414062,
+      "end": 1796.8399963378906,
+      "text": "my memory is failing me for the other book."
+    },
+    {
+      "start": 1796.8399963378906,
+      "end": 1797.6799926757812,
+      "text": "I actually wrote that."
+    },
+    {
+      "start": 1797.6799926757812,
+      "end": 1798.5199890136719,
+      "text": "My memory is failing me."
+    },
+    {
+      "start": 1798.5199890136719,
+      "end": 1799.7999877929688,
+      "text": "Okay, that is funny."
+    },
+    {
+      "start": 1799.7999877929688,
+      "end": 1800.6400146484375,
+      "text": "And that's only-"
+    },
+    {
+      "start": 1800.8399963378906,
+      "end": 1801.6799926757812,
+      "text": "I get marked."
+    },
+    {
+      "start": 1801.6799926757812,
+      "end": 1802.5199890136719,
+      "text": "Pretty good, actually."
+    },
+    {
+      "start": 1802.5199890136719,
+      "end": 1805.6000061035156,
+      "text": "I got like a, I think I got like a B."
+    },
+    {
+      "start": 1805.6000061035156,
+      "end": 1807.3999938964844,
+      "text": "Anyways, anyways, it was pretty good."
+    },
+    {
+      "start": 1807.3999938964844,
+      "end": 1808.9599914550781,
+      "text": "But it's so surprising, right?"
+    },
+    {
+      "start": 1808.9599914550781,
+      "end": 1811.3599853515625,
+      "text": "But I actually, I think I was smart here"
+    },
+    {
+      "start": 1811.3599853515625,
+      "end": 1816.3599853515625,
+      "text": "because what I've told the TAs is that I have read it."
+    },
+    {
+      "start": 1816.9599914550781,
+      "end": 1817.7999877929688,
+      "text": "I just forgot it."
+    },
+    {
+      "start": 1817.7999877929688,
+      "end": 1820,
+      "text": "Yeah, is that true?"
+    },
+    {
+      "start": 1820,
+      "end": 1820.8399963378906,
+      "text": "That is true."
+    },
+    {
+      "start": 1821.760009765625,
+      "end": 1822.719970703125,
+      "text": "Although that begs the question,"
+    },
+    {
+      "start": 1822.719970703125,
+      "end": 1824.1599731445312,
+      "text": "did you really read it, Ryan?"
+    },
+    {
+      "start": 1824.1599731445312,
+      "end": 1825.5999755859375,
+      "text": "Yeah."
+    },
+    {
+      "start": 1825.5999755859375,
+      "end": 1826.9600219726562,
+      "text": "I could tell you things about it."
+    },
+    {
+      "start": 1826.9600219726562,
+      "end": 1827.8800048828125,
+      "text": "Yeah."
+    },
+    {
+      "start": 1827.8800048828125,
+      "end": 1829.760009765625,
+      "text": "So I would say it's in between."
+    },
+    {
+      "start": 1829.760009765625,
+      "end": 1831.9199829101562,
+      "text": "But anyways, I thought that was a pretty smart move"
+    },
+    {
+      "start": 1831.9199829101562,
+      "end": 1832.760009765625,
+      "text": "on my part."
+    },
+    {
+      "start": 1832.760009765625,
+      "end": 1833.5999755859375,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 1833.5999755859375,
+      "end": 1835.6400146484375,
+      "text": "Just because my memory is failing me,"
+    },
+    {
+      "start": 1835.6400146484375,
+      "end": 1837.5999755859375,
+      "text": "so pretentious, it's so pretentious."
+    },
+    {
+      "start": 1837.5999755859375,
+      "end": 1839.4400024414062,
+      "text": "So pretentious."
+    },
+    {
+      "start": 1839.4400024414062,
+      "end": 1842.5599975585938,
+      "text": "It is because it differentiates you from the crowd."
+    },
+    {
+      "start": 1842.5599975585938,
+      "end": 1843.9600219726562,
+      "text": "It differentiates through crowd"
+    },
+    {
+      "start": 1843.9600219726562,
+      "end": 1845.8800048828125,
+      "text": "and it shows that you actually somewhat care"
+    },
+    {
+      "start": 1845.8800048828125,
+      "end": 1847.0800170898438,
+      "text": "and are putting in effort."
+    },
+    {
+      "start": 1847.0800170898438,
+      "end": 1849.8400268554688,
+      "text": "Yeah, yeah, I think so."
+    },
+    {
+      "start": 1849.8400268554688,
+      "end": 1851.9199829101562,
+      "text": "I, yeah, I don't know."
+    },
+    {
+      "start": 1851.9199829101562,
+      "end": 1852.7999877929688,
+      "text": "Where was I going with this?"
+    },
+    {
+      "start": 1852.7999877929688,
+      "end": 1853.6400146484375,
+      "text": "Okay, right."
+    },
+    {
+      "start": 1853.6400146484375,
+      "end": 1858.6400146484375,
+      "text": "Um, right, so a teacher could grade,"
+    },
+    {
+      "start": 1859.9600219726562,
+      "end": 1863.3599853515625,
+      "text": "a teacher could make their exams in a different way,"
+    },
+    {
+      "start": 1863.3599853515625,
+      "end": 1864.5599975585938,
+      "text": "maybe on one book,"
+    },
+    {
+      "start": 1864.5599975585938,
+      "end": 1868.5999755859375,
+      "text": "or maybe give quotations in the exam."
+    },
+    {
+      "start": 1868.5999755859375,
+      "end": 1871.7999877929688,
+      "text": "Or, ha ha, maybe no exams,"
+    },
+    {
+      "start": 1871.7999877929688,
+      "end": 1873.760009765625,
+      "text": "like how Dawson Literature did it,"
+    },
+    {
+      "start": 1873.760009765625,
+      "end": 1875.1599731445312,
+      "text": "and you write a paper on it."
+    },
+    {
+      "start": 1876.8400268554688,
+      "end": 1878.719970703125,
+      "text": "Well, AI, AI, it's like,"
+    },
+    {
+      "start": 1878.719970703125,
+      "end": 1880.5999755859375,
+      "text": "you're telling me after 30 years,"
+    },
+    {
+      "start": 1880.5999755859375,
+      "end": 1882.7999877929688,
+      "text": "most of them, 30 years of reading,"
+    },
+    {
+      "start": 1882.7999877929688,
+      "end": 1884.5599975585938,
+      "text": "God knows what, a lot of things,"
+    },
+    {
+      "start": 1884.5599975585938,
+      "end": 1887.3599853515625,
+      "text": "that you can't tell if it's AI or not?"
+    },
+    {
+      "start": 1888.3200073242188,
+      "end": 1890.3599853515625,
+      "text": "Like, tell me what you think about this, but."
+    },
+    {
+      "start": 1890.3599853515625,
+      "end": 1893.1199951171875,
+      "text": "No, I mean, I don't think essays are dead."
+    },
+    {
+      "start": 1893.1199951171875,
+      "end": 1894.8800048828125,
+      "text": "Like, I don't think that's the."
+    },
+    {
+      "start": 1894.8800048828125,
+      "end": 1896,
+      "text": "Right, do you, okay, okay."
+    },
+    {
+      "start": 1896,
+      "end": 1897.4000244140625,
+      "text": "Let me ask you a question."
+    },
+    {
+      "start": 1897.4000244140625,
+      "end": 1900,
+      "text": "If I AI'd an essay, if someone,"
+    },
+    {
+      "start": 1900,
+      "end": 1904.4400024414062,
+      "text": "could you tell if there's an AI-generated essay?"
+    },
+    {
+      "start": 1904.4400024414062,
+      "end": 1906.4000244140625,
+      "text": "I think there's, I think the problem is less"
+    },
+    {
+      "start": 1906.4000244140625,
+      "end": 1909.5999755859375,
+      "text": "about AI-generated essays and more AI-assisted essays."
+    },
+    {
+      "start": 1911.5599975585938,
+      "end": 1912.47998046875,
+      "text": "Okay, go for it."
+    },
+    {
+      "start": 1913.1599731445312,
+      "end": 1917.7999877929688,
+      "text": "I mean, you, like, we shouldn't have access to,"
+    },
+    {
+      "start": 1917.7999877929688,
+      "end": 1921.0399780273438,
+      "text": "like AI, like, revising each sentence."
+    },
+    {
+      "start": 1921.0399780273438,
+      "end": 1922.239990234375,
+      "text": "And like, you could like."
+    },
+    {
+      "start": 1922.239990234375,
+      "end": 1923.0800170898438,
+      "text": "Oh, I see what you mean."
+    },
+    {
+      "start": 1923.0800170898438,
+      "end": 1925.2000122070312,
+      "text": "You could insert like three sentences from AI in a paper,"
+    },
+    {
+      "start": 1925.2000122070312,
+      "end": 1927.5999755859375,
+      "text": "like one there, one here, one there,"
+    },
+    {
+      "start": 1927.5999755859375,
+      "end": 1928.4400024414062,
+      "text": "you know what I mean?"
+    },
+    {
+      "start": 1928.4400024414062,
+      "end": 1929.280029296875,
+      "text": "And you still wouldn't know."
+    },
+    {
+      "start": 1929.280029296875,
+      "end": 1930.3599853515625,
+      "text": "And nobody would know."
+    },
+    {
+      "start": 1930.3599853515625,
+      "end": 1932.239990234375,
+      "text": "But like, if you're missing the words,"
+    },
+    {
+      "start": 1932.239990234375,
+      "end": 1933.5599975585938,
+      "text": "that should come through in your essay."
+    },
+    {
+      "start": 1933.5599975585938,
+      "end": 1935.0800170898438,
+      "text": "But it doesn't, it doesn't have to."
+    },
+    {
+      "start": 1935.0800170898438,
+      "end": 1936.4400024414062,
+      "text": "If you have access to AI."
+    },
+    {
+      "start": 1936.4400024414062,
+      "end": 1937.6799926757812,
+      "text": "If you're missing the words."
+    },
+    {
+      "start": 1937.6799926757812,
+      "end": 1938.6799926757812,
+      "text": "What does that mean?"
+    },
+    {
+      "start": 1938.6799926757812,
+      "end": 1941.760009765625,
+      "text": "Like, if you can't eloquently explain an idea."
+    },
+    {
+      "start": 1941.8400268554688,
+      "end": 1942.6799926757812,
+      "text": "Then don't use it, yeah."
+    },
+    {
+      "start": 1942.6799926757812,
+      "end": 1944.4000244140625,
+      "text": "And you would use it."
+    },
+    {
+      "start": 1944.4000244140625,
+      "end": 1945.239990234375,
+      "text": "You shouldn't."
+    },
+    {
+      "start": 1945.239990234375,
+      "end": 1946.6799926757812,
+      "text": "Like, that should come through in your essay."
+    },
+    {
+      "start": 1946.6799926757812,
+      "end": 1947.7999877929688,
+      "text": "The point is to."
+    },
+    {
+      "start": 1947.7999877929688,
+      "end": 1948.6400146484375,
+      "text": "Yeah."
+    },
+    {
+      "start": 1948.6400146484375,
+      "end": 1950.4000244140625,
+      "text": "Like, really, if that's the problem,"
+    },
+    {
+      "start": 1950.4000244140625,
+      "end": 1951.239990234375,
+      "text": "you know what I mean?"
+    },
+    {
+      "start": 1951.239990234375,
+      "end": 1954.4400024414062,
+      "text": "If the problem is that you actually are missing"
+    },
+    {
+      "start": 1954.4400024414062,
+      "end": 1955.6799926757812,
+      "text": "the idea, it's not complete,"
+    },
+    {
+      "start": 1955.6799926757812,
+      "end": 1957.4000244140625,
+      "text": "you could develop it more, but like,"
+    },
+    {
+      "start": 1957.4000244140625,
+      "end": 1959.4000244140625,
+      "text": "that's the point, that's what you're getting graded on,"
+    },
+    {
+      "start": 1959.4000244140625,
+      "end": 1960.239990234375,
+      "text": "ideally."
+    },
+    {
+      "start": 1961.8800048828125,
+      "end": 1964.1199951171875,
+      "text": "But AI can help you do that for you."
+    },
+    {
+      "start": 1964.1199951171875,
+      "end": 1965.3599853515625,
+      "text": "And then typically it'll."
+    },
+    {
+      "start": 1965,
+      "end": 1971.119999885559,
+      "text": "help you by just giving you like a very shallow idea or a hollow idea like that"
+    },
+    {
+      "start": 1971.119999885559,
+      "end": 1974.539999961853,
+      "text": "has the appearance of an idea and then you like knock on it with like Nietzsche's"
+    },
+    {
+      "start": 1974.539999961853,
+      "end": 1981.8600006103516,
+      "text": "hammer and then it like falls apart. Yeah like that's that's kind of what I'm"
+    },
+    {
+      "start": 1981.8600006103516,
+      "end": 1990.4799995422363,
+      "text": "saying. AI-assisted yeah. I think that's the bigger problem because in terms of"
+    },
+    {
+      "start": 1990.4799995422363,
+      "end": 1993.840000152588,
+      "text": "ideas yeah that's right okay well okay I'll tell you something so for my"
+    },
+    {
+      "start": 1993.840000152588,
+      "end": 1997.840000152588,
+      "text": "research project yeah I'm proud to admit this I didn't even like okay so I'm"
+    },
+    {
+      "start": 1997.840000152588,
+      "end": 2003.439998626709,
+      "text": "writing the quotes right yeah I'll actually use the AI to help me with this"
+    },
+    {
+      "start": 2003.439998626709,
+      "end": 2008,
+      "text": "I'll tell you in what way not in that it generates the text for me because I'm"
+    },
+    {
+      "start": 2008,
+      "end": 2015.3600006103516,
+      "text": "against that but you know I'm writing something so I take the quote mm-hmm but"
+    },
+    {
+      "start": 2015.3600006103516,
+      "end": 2020.400001525879,
+      "text": "since it was all since it was middle English I really don't understand what"
+    },
+    {
+      "start": 2020.400001525879,
+      "end": 2024.0400009155273,
+      "text": "I'm reading half the times I have to go for a modern English translation and"
+    },
+    {
+      "start": 2024.0400009155273,
+      "end": 2027.7200012207031,
+      "text": "then come back to the middle English to understand what it actually means and"
+    },
+    {
+      "start": 2027.7200012207031,
+      "end": 2032.8399963378906,
+      "text": "even then it's hard because they're two different versions yeah right so you"
+    },
+    {
+      "start": 2032.8399963378906,
+      "end": 2036.120002746582,
+      "text": "might have a paragraph here that's not in there yeah so sometimes I can't find"
+    },
+    {
+      "start": 2036.120002746582,
+      "end": 2040.8399963378906,
+      "text": "it mm-hmm so I say I actually write in well where's this passage and it points"
+    },
+    {
+      "start": 2040.8399963378906,
+      "end": 2048.3600006103516,
+      "text": "me to it with not a hundred percent a but like 70% accuracy it tells me in the"
+    },
+    {
+      "start": 2048.3600006103516,
+      "end": 2051.680000305176,
+      "text": "general range of where it's in so then so then I could actually you know do"
+    },
+    {
+      "start": 2051.680000305176,
+      "end": 2055.279998779297,
+      "text": "some more research I save time here's something else here's something else"
+    },
+    {
+      "start": 2055.279998779297,
+      "end": 2059.0800018310547,
+      "text": "something we think of this where I'm writing something and then I think hmm"
+    },
+    {
+      "start": 2059.0800018310547,
+      "end": 2064.3600006103516,
+      "text": "has anyone else talked about this yeah well instead of instead of doing the"
+    },
+    {
+      "start": 2064.3600006103516,
+      "end": 2067.800003051758,
+      "text": "basic thing which I would have done before which is search it up on like"
+    },
+    {
+      "start": 2067.800003051758,
+      "end": 2071.599998474121,
+      "text": "just a Google search general Google search seeing what people might have"
+    },
+    {
+      "start": 2071.599998474121,
+      "end": 2077.0800018310547,
+      "text": "talked about mm-hmm I actually write into the a the LLM on Google are there"
+    },
+    {
+      "start": 2077.0800018310547,
+      "end": 2082.8399963378906,
+      "text": "any good or what are the best literary sources mm-hmm for like what are the"
+    },
+    {
+      "start": 2082.8399963378906,
+      "end": 2086.4400024414062,
+      "text": "literary I don't say best I say what are the literary source what literary"
+    },
+    {
+      "start": 2086.4400024414062,
+      "end": 2089.9199981689453,
+      "text": "criticism has there been on this idea and it points me to a whole bunch of"
+    },
+    {
+      "start": 2089.9199981689453,
+      "end": 2094.5599975585938,
+      "text": "ideas gives me a little summary and then I read the summaries and I think oh this"
+    },
+    {
+      "start": 2094.5599975585938,
+      "end": 2099.199996948242,
+      "text": "might be cool this might be interesting and so then I go into the book online"
+    },
+    {
+      "start": 2099.199996948242,
+      "end": 2103.199996948242,
+      "text": "through McGill McGill e-library which I cannot believe I haven't used before"
+    },
+    {
+      "start": 2103.3999938964844,
+      "end": 2107.240005493164,
+      "text": "yeah because all the books that you could get in physical print you could"
+    },
+    {
+      "start": 2107.240005493164,
+      "end": 2111.960006713867,
+      "text": "actually do all of them not all of them most of them a lot of them a lot of them"
+    },
+    {
+      "start": 2111.960006713867,
+      "end": 2116,
+      "text": "you could just look at the e-book okay well that's cool because then then I"
+    },
+    {
+      "start": 2116,
+      "end": 2123.520004272461,
+      "text": "search back into the AI I search back into the AI what chapter talks about the"
+    },
+    {
+      "start": 2123.520004272461,
+      "end": 2126.800003051758,
+      "text": "idea I want to talk about it points me to the chapter and then I say what page"
+    },
+    {
+      "start": 2126.800003051758,
+      "end": 2130.3999938964844,
+      "text": "points because these are long the chapters are like 40 pages what page"
+    },
+    {
+      "start": 2130.3999938964844,
+      "end": 2133.8800048828125,
+      "text": "talks about this and it points me to a whole bunch of pages and then I just"
+    },
+    {
+      "start": 2133.8800048828125,
+      "end": 2138.8399963378906,
+      "text": "read the pages so it saves me a lot of time yeah is that cheating I I don't"
+    },
+    {
+      "start": 2138.8399963378906,
+      "end": 2145.4400024414062,
+      "text": "think so the point is that you're doing the work if like okay if I'm a yeah if"
+    },
+    {
+      "start": 2145.4400024414062,
+      "end": 2150.520004272461,
+      "text": "I'm a soccer player and I hire a physical therapist to like condition me"
+    },
+    {
+      "start": 2150.520004272461,
+      "end": 2156.240005493164,
+      "text": "better am I cheating like no I wouldn't say so right like you're helping you're"
+    },
+    {
+      "start": 2156.240005493164,
+      "end": 2162.8399963378906,
+      "text": "getting somebody to help you if I get a like if I get an implant that like gives"
+    },
+    {
+      "start": 2162.8399963378906,
+      "end": 2169.279998779297,
+      "text": "me a robot leg like and I can kick harder that's the point okay fair if I'm"
+    },
+    {
+      "start": 2169.279998779297,
+      "end": 2173.1199951171875,
+      "text": "if it's developing ideas for me if it's a writing for me if it's kicking for me"
+    },
+    {
+      "start": 2173.1199951171875,
+      "end": 2179.6799926757812,
+      "text": "I say it's cheating if I ask it how what workout to do I have to do to get"
+    },
+    {
+      "start": 2179.6799926757812,
+      "end": 2186.3200073242188,
+      "text": "stronger so for example where which pages is this in so that I can read it"
+    },
+    {
+      "start": 2186.3200073242188,
+      "end": 2190.4400024414062,
+      "text": "myself and figure out what I think about it mm-hmm"
+    },
+    {
+      "start": 2190.4400024414062,
+      "end": 2194.520004272461,
+      "text": "let me tell you something else yeah okay sometimes I've played with it sorry I"
+    },
+    {
+      "start": 2194.520004272461,
+      "end": 2199.6399993896484,
+      "text": "sound I sound like I sound yeah you could tell I'm not as a dad yeah by the"
+    },
+    {
+      "start": 2199.6399993896484,
+      "end": 2204.800003051758,
+      "text": "way of talking about it well okay so I played with it in what ways sometimes"
+    },
+    {
+      "start": 2204.800003051758,
+      "end": 2209.759994506836,
+      "text": "I'd actually say just this quote what does this mean what tell me the actual"
+    },
+    {
+      "start": 2209.759994506836,
+      "end": 2215.520004272461,
+      "text": "ideas it gives me ideas and then I think no no no it's actually talking about the"
+    },
+    {
+      "start": 2215.520004272461,
+      "end": 2220.240005493164,
+      "text": "opposite so sometimes I have fun with it and I actually go one level up where I"
+    },
+    {
+      "start": 2220.240005493164,
+      "end": 2224.5599975585938,
+      "text": "actually analyze their ideas and I take it for what it is the hard thing about"
+    },
+    {
+      "start": 2224.5599975585938,
+      "end": 2228.4400024414062,
+      "text": "that though is that if you agree with the idea then you're fucked mm-hmm right"
+    },
+    {
+      "start": 2228.4400024414062,
+      "end": 2232.3999938964844,
+      "text": "because then you're fine so so when I do that you always have to make an"
+    },
+    {
+      "start": 2232.3999938964844,
+      "end": 2236.7999877929688,
+      "text": "unconscious effort to not to make a conscious effort to disagree with it in"
+    },
+    {
+      "start": 2236.7999877929688,
+      "end": 2245.8399963378906,
+      "text": "some way it's that cheating which part the disagreeing with it see that's"
+    },
+    {
+      "start": 2245.8399963378906,
+      "end": 2250.760009765625,
+      "text": "really interesting that way because recap it for me again okay so you read"
+    },
+    {
+      "start": 2250.760009765625,
+      "end": 2257.9200134277344,
+      "text": "quote go search into AI what does this what does this quote mean you read would"
+    },
+    {
+      "start": 2257.9200134277344,
+      "end": 2262,
+      "text": "you read what the quote means and already there you have some problems with"
+    },
+    {
+      "start": 2262,
+      "end": 2265.8399963378906,
+      "text": "the what does this quote me okay okay we're going and then let's say you read"
+    },
+    {
+      "start": 2265.8399963378906,
+      "end": 2270.2000122070312,
+      "text": "it and then you say you might just you disagree with what the AI is presenting"
+    },
+    {
+      "start": 2270.2000122070312,
+      "end": 2274.959991455078,
+      "text": "to you yeah is that cheating I mean disagreeing can never be cheating I"
+    },
+    {
+      "start": 2274.959991455078,
+      "end": 2279.0799865722656,
+      "text": "don't get what you're saying okay well I guess I guess what I think some people"
+    },
+    {
+      "start": 2279.0799865722656,
+      "end": 2284.459991455078,
+      "text": "think well here's an idea I guess my my devil's advocate here is for the"
+    },
+    {
+      "start": 2284.459991455078,
+      "end": 2289.8399963378906,
+      "text": "disagreement to even take place yeah you needed to have the AI generated idea in"
+    },
+    {
+      "start": 2289.8399963378906,
+      "end": 2293.519989013672,
+      "text": "the first place right but the problem would be generating the idea and not"
+    },
+    {
+      "start": 2293.519989013672,
+      "end": 2297.040008544922,
+      "text": "disagreeing with it okay okay fair enough so you don't think that's okay"
+    },
+    {
+      "start": 2297.040008544922,
+      "end": 2302.6000061035156,
+      "text": "okay I mean disagreeing how can you how can disagreeing be not allowed like yeah"
+    },
+    {
+      "start": 2302.6000061035156,
+      "end": 2308.519989013672,
+      "text": "hey it's just an idea yeah yeah I guess I just I guess I was just thinking more"
+    },
+    {
+      "start": 2308.519989013672,
+      "end": 2312.1600036621094,
+      "text": "like it prompted your it prompted your disagreement if that makes sense well"
+    },
+    {
+      "start": 2312.1600036621094,
+      "end": 2316.3599853515625,
+      "text": "the problem is more so you wouldn't have that what does this quote mean that's"
+    },
+    {
+      "start": 2316.3599853515625,
+      "end": 2319.9200134277344,
+      "text": "that's more of the problem is you're having a new interpretation for you and"
+    },
+    {
+      "start": 2319.9200134277344,
+      "end": 2323.7999877929688,
+      "text": "it's again I don't like I don't necessarily even like discourage that"
+    },
+    {
+      "start": 2323.7999877929688,
+      "end": 2328,
+      "text": "like I think it's okay if you have given it a shot yourself and then you're like"
+    },
+    {
+      "start": 2328,
+      "end": 2332.3999938964844,
+      "text": "what does this mean because I'm really confused I agree there aren't like human"
+    },
+    {
+      "start": 2332.3999938964844,
+      "end": 2337.6400146484375,
+      "text": "sources out there that can agree question for you so in that case if"
+    },
+    {
+      "start": 2337.6400146484375,
+      "end": 2341.720001220703,
+      "text": "you've exhausted all your other options and I think you're good yeah I don't"
+    },
+    {
+      "start": 2341.720001220703,
+      "end": 2346.6000061035156,
+      "text": "know yeah yeah I don't think you know I think I know I agree I agree anyways"
+    },
+    {
+      "start": 2346.6000061035156,
+      "end": 2351.6799926757812,
+      "text": "it's been a huge time saver for me yeah my god yeah I mean and not only that you"
+    },
+    {
+      "start": 2351.6799926757812,
+      "end": 2358.3599853515625,
+      "text": "get the best sources yeah right but of course of course me personally you go"
+    },
+    {
+      "start": 2358.3599853515625,
+      "end": 2362.5599975585938,
+      "text": "best sources it's like no it's hard though because once you find a really"
+    },
+    {
+      "start": 2362.5599975585938,
+      "end": 2366.8800048828125,
+      "text": "good source you actually find that that really good source for references other"
+    },
+    {
+      "start": 2366.8800048828125,
+      "end": 2369.9200134277344,
+      "text": "really good sources and then you go check them out and then it's a like I"
+    },
+    {
+      "start": 2369.9200134277344,
+      "end": 2375.3599853515625,
+      "text": "like I thought about it as like so imagine like circles yeah and then as"
+    },
+    {
+      "start": 2375.3599853515625,
+      "end": 2379.1600036621094,
+      "text": "you get to the middle of the circles become smaller yeah okay well well the"
+    },
+    {
+      "start": 2379.1600036621094,
+      "end": 2384.1199951171875,
+      "text": "smaller circles exactly where you want to be if you're like an expert right"
+    },
+    {
+      "start": 2384.1199951171875,
+      "end": 2387.6799926757812,
+      "text": "because they all reference each other and even though you have some on the"
+    },
+    {
+      "start": 2387.6799926757812,
+      "end": 2394.0799865722656,
+      "text": "outside yeah that reference in the point is that they don't reverence everyone on"
+    },
+    {
+      "start": 2394.0799865722656,
+      "end": 2398.0799865722656,
+      "text": "the inside and so that's what makes them go on the outside and so I've like I've"
+    },
+    {
+      "start": 2398.0799865722656,
+      "end": 2402.6799926757812,
+      "text": "like hovered in on the on the on the little circle yeah yeah I thought it was"
+    },
+    {
+      "start": 2402.6799926757812,
+      "end": 2406.9200134277344,
+      "text": "amazing I cannot believe I haven't done this before and and what's really funny"
+    },
+    {
+      "start": 2406.9200134277344,
+      "end": 2414.0799865722656,
+      "text": "is that it's like books um what's ebooks now too yeah it's like oh my god just"
+    },
+    {
+      "start": 2414.0799865722656,
+      "end": 2418.5599975585938,
+      "text": "search up just search up where is this so I don't have to spend God knows like"
+    },
+    {
+      "start": 2418.5599975585938,
+      "end": 2424.1199951171875,
+      "text": "date literally weeks by the way reading what this is about to not even use it"
+    },
+    {
+      "start": 2424.1199951171875,
+      "end": 2428.279998779297,
+      "text": "yeah no no it's because cuz right so it's a time saver yeah it's like a fast"
+    },
+    {
+      "start": 2428.279998779297,
+      "end": 2433.2000122070312,
+      "text": "research assistant yeah and I thought oh my god oh my god that's true I don't"
+    },
+    {
+      "start": 2433.2000122070312,
+      "end": 2437.7999877929688,
+      "text": "think it's cheating no I think I agree no I agree with you if it generates your"
+    },
+    {
+      "start": 2437.7999877929688,
+      "end": 2441.720001220703,
+      "text": "text big right yeah big red flag I mean the point is that it just helps you do"
+    },
+    {
+      "start": 2441.720001220703,
+      "end": 2449.6000061035156,
+      "text": "the work yeah like yeah like every like famous media personality has like teams"
+    },
+    {
+      "start": 2449.6000061035156,
+      "end": 2453,
+      "text": "behind them and they like to pretend that they're the only ones doing their"
+    },
+    {
+      "start": 2453,
+      "end": 2457.3200073242188,
+      "text": "job that's a really good point but there's students to the same like of"
+    },
+    {
+      "start": 2457.3200073242188,
+      "end": 2461.8800048828125,
+      "text": "course I mean many students to the same like any student yeah tutor like I don't"
+    },
+    {
+      "start": 2461.8800048828125,
+      "end": 2466.6000061035156,
+      "text": "have a tutor oh my god and guess what I present the tests the same way as a"
+    },
+    {
+      "start": 2466.6000061035156,
+      "end": 2471.6000061035156,
+      "text": "student with the tutor I was just a guy with an ID and a pencil right do you"
+    },
+    {
+      "start": 2471.6000061035156,
+      "end": 2478.0800170898438,
+      "text": "know do you know people who have tutors yeah oh yeah yeah no way I know who"
+    },
+    {
+      "start": 2478.0800170898438,
+      "end": 2482.4400024414062,
+      "text": "tutors like private tutors they just pay them to yeah they I mean they've had to"
+    },
+    {
+      "start": 2482.4400024414062,
+      "end": 2485.8800048828125,
+      "text": "because they did poorly in a class or something and so they feel like they had"
+    },
+    {
+      "start": 2485.8800048828125,
+      "end": 2490.1199951171875,
+      "text": "you by by no by their own by their own like thing okay I'm gonna fail if I"
+    },
+    {
+      "start": 2490.1199951171875,
+      "end": 2493.6799926757812,
+      "text": "don't get a tutor and so they got a tutor I thought that was a philosophy"
+    },
+    {
+      "start": 2493.6799926757812,
+      "end": 2499,
+      "text": "thing or if you did poorly they send you to I was a tutor really I wish I wish"
+    },
+    {
+      "start": 2499,
+      "end": 2505.2000122070312,
+      "text": "they gave you one yeah for free would be cool yeah but like I didn't I mean like"
+    },
+    {
+      "start": 2505.2000122070312,
+      "end": 2509.9199829101562,
+      "text": "oh my god I mean the same thing that people with disadvantages like like"
+    },
+    {
+      "start": 2509.9199829101562,
+      "end": 2514.4400024414062,
+      "text": "health problems present the same in many cases especially in mental health"
+    },
+    {
+      "start": 2514.4400024414062,
+      "end": 2521.0399780273438,
+      "text": "cases as you or I who have less of those problems you know I mean like that's not"
+    },
+    {
+      "start": 2521.0399780273438,
+      "end": 2524.47998046875,
+      "text": "cheating yeah it's it's not and you're not on a"
+    },
+    {
+      "start": 2524.47998046875,
+      "end": 2529.5999755859375,
+      "text": "fair ground either but I wouldn't call it cheating there's no there's no"
+    },
+    {
+      "start": 2529.5999755859375,
+      "end": 2536.6799926757812,
+      "text": "advantage that was gained unfairly it just wasn't necessarily merited which I"
+    },
+    {
+      "start": 2536.6799926757812,
+      "end": 2539.47998046875,
+      "text": "think is the same okay that's so interesting I don't know how to"
+    },
+    {
+      "start": 2539.47998046875,
+      "end": 2544.52001953125,
+      "text": "differentiate those two words oh that's so interesting now cuz cuz I cuz okay"
+    },
+    {
+      "start": 2544.52001953125,
+      "end": 2551.1199951171875,
+      "text": "let's take this let's roll with this yeah help me out here yeah no no this is"
+    },
+    {
+      "start": 2551.1199951171875,
+      "end": 2555.719970703125,
+      "text": "really good right cuz cuz I was yeah I was unconsciously thinking about this"
+    },
+    {
+      "start": 2555.719970703125,
+      "end": 2561.6400146484375,
+      "text": "too right right it's not cheating but it's not merited and that's not on fair"
+    },
+    {
+      "start": 2561.6400146484375,
+      "end": 2565.9600219726562,
+      "text": "grounds right okay well let's say merited and not on fair grounds cuz I"
+    },
+    {
+      "start": 2565.9600219726562,
+      "end": 2570.4400024414062,
+      "text": "think most people like to say cheating is that you're not on fair ground so I"
+    },
+    {
+      "start": 2570.4400024414062,
+      "end": 2576.7999877929688,
+      "text": "say merited instead yeah okay okay we agree okay okay oh my god yeah that's"
+    },
+    {
+      "start": 2576.7999877929688,
+      "end": 2581.280029296875,
+      "text": "right well okay let's go back to the a I think real quick where I think well is"
+    },
+    {
+      "start": 2581.280029296875,
+      "end": 2585.9199829101562,
+      "text": "it is it is it merited no but everyone else could do that so if everyone else"
+    },
+    {
+      "start": 2585.9199829101562,
+      "end": 2589.9199829101562,
+      "text": "could do that does it then become everyone else can but only in the sense"
+    },
+    {
+      "start": 2589.9199829101562,
+      "end": 2596.9600219726562,
+      "text": "of those who choose to right like oh that's if I if I say for example I'm a"
+    },
+    {
+      "start": 2596.9600219726562,
+      "end": 2600.0399780273438,
+      "text": "philosophy student and I will never use AI because I disagree with everything"
+    },
+    {
+      "start": 2600.0399780273438,
+      "end": 2605.1599731445312,
+      "text": "about it then in that same way I cannot wait sorry say that again if I decide"
+    },
+    {
+      "start": 2605.1599731445312,
+      "end": 2610.47998046875,
+      "text": "that I will never use AI then I cannot use AI but great right great and so"
+    },
+    {
+      "start": 2610.47998046875,
+      "end": 2617.239990234375,
+      "text": "therefore you decided you can it's kind of like eating meat right like you decide"
+    },
+    {
+      "start": 2617.239990234375,
+      "end": 2621.9600219726562,
+      "text": "that you can you're like oh everybody can but"
+    },
+    {
+      "start": 2620,
+      "end": 2624.239999771118,
+      "text": "It's like, what if some people decide that they can't?"
+    },
+    {
+      "start": 2624.239999771118,
+      "end": 2626.340000152588,
+      "text": "OK, but by personal conviction, sure."
+    },
+    {
+      "start": 2626.340000152588,
+      "end": 2626.840000152588,
+      "text": "Yeah."
+    },
+    {
+      "start": 2626.840000152588,
+      "end": 2632.279999732971,
+      "text": "But OK, to take a really philosophical idea,"
+    },
+    {
+      "start": 2632.279999732971,
+      "end": 2633.880000114441,
+      "text": "let's really hone in on the can."
+    },
+    {
+      "start": 2633.880000114441,
+      "end": 2634.9399995803833,
+      "text": "OK."
+    },
+    {
+      "start": 2634.9399995803833,
+      "end": 2635.4799995422363,
+      "text": "Like the can."
+    },
+    {
+      "start": 2635.4799995422363,
+      "end": 2638.0400009155273,
+      "text": "So you dismiss people's personal."
+    },
+    {
+      "start": 2638.0400009155273,
+      "end": 2640.159999847412,
+      "text": "I mean, it's just a question of definition"
+    },
+    {
+      "start": 2640.159999847412,
+      "end": 2643.1200008392334,
+      "text": "of what able to means."
+    },
+    {
+      "start": 2643.1200008392334,
+      "end": 2643.680000305176,
+      "text": "Right."
+    },
+    {
+      "start": 2643.680000305176,
+      "end": 2645.2000007629395,
+      "text": "And so OK, OK, fine."
+    },
+    {
+      "start": 2645.2000007629395,
+      "end": 2647,
+      "text": "Here's just an idea."
+    },
+    {
+      "start": 2647,
+      "end": 2650.840000152588,
+      "text": "If you actually take just the definition of able to,"
+    },
+    {
+      "start": 2650.840000152588,
+      "end": 2656.319999694824,
+      "text": "and that you can, well, then it's merited."
+    },
+    {
+      "start": 2656.319999694824,
+      "end": 2661.159999847412,
+      "text": "Just because one person does it, everyone else can,"
+    },
+    {
+      "start": 2661.159999847412,
+      "end": 2666.3600006103516,
+      "text": "the definition of can, well then, is it merited?"
+    },
+    {
+      "start": 2666.3600006103516,
+      "end": 2668.2000007629395,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 2668.2000007629395,
+      "end": 2673.9199981689453,
+      "text": "Yes, it's merited in that if everyone can do it,"
+    },
+    {
+      "start": 2673.9199981689453,
+      "end": 2676.240001678467,
+      "text": "then it's fine."
+    },
+    {
+      "start": 2676.240001678467,
+      "end": 2677.0800018310547,
+      "text": "That made no sense."
+    },
+    {
+      "start": 2677.0800018310547,
+      "end": 2677.6399993896484,
+      "text": "OK, wait, wait, wait."
+    },
+    {
+      "start": 2677.6399993896484,
+      "end": 2678.3600006103516,
+      "text": "Right, let me go again."
+    },
+    {
+      "start": 2678.3600006103516,
+      "end": 2679.2000007629395,
+      "text": "That made no sense."
+    },
+    {
+      "start": 2679.2000007629395,
+      "end": 2684.279998779297,
+      "text": "What if I, for example, I sneak into a bunch of concerts"
+    },
+    {
+      "start": 2684.279998779297,
+      "end": 2688.120002746582,
+      "text": "by telling the security guard that I'm"
+    },
+    {
+      "start": 2688.120002746582,
+      "end": 2690.8399963378906,
+      "text": "like part of a photography team."
+    },
+    {
+      "start": 2690.8399963378906,
+      "end": 2694.400001525879,
+      "text": "And they let me in, because it's Montreal."
+    },
+    {
+      "start": 2694.400001525879,
+      "end": 2696.599998474121,
+      "text": "That is not illegal."
+    },
+    {
+      "start": 2696.599998474121,
+      "end": 2698.800003051758,
+      "text": "I just did some social engineering."
+    },
+    {
+      "start": 2698.800003051758,
+      "end": 2699.7600021362305,
+      "text": "I don't have a ticket."
+    },
+    {
+      "start": 2699.7600021362305,
+      "end": 2700.319999694824,
+      "text": "They let me in."
+    },
+    {
+      "start": 2700.319999694824,
+      "end": 2701.4400024414062,
+      "text": "Security let me in."
+    },
+    {
+      "start": 2701.4400024414062,
+      "end": 2703.599998474121,
+      "text": "I don't know what to tell you, right?"
+    },
+    {
+      "start": 2703.599998474121,
+      "end": 2706.7600021362305,
+      "text": "Many people would not do that."
+    },
+    {
+      "start": 2706.7600021362305,
+      "end": 2708.599998474121,
+      "text": "Doesn't mean they can't."
+    },
+    {
+      "start": 2708.599998474121,
+      "end": 2710.6399993896484,
+      "text": "In a literal sense, it doesn't."
+    },
+    {
+      "start": 2710.6399993896484,
+      "end": 2711.1600036621094,
+      "text": "But."
+    },
+    {
+      "start": 2711.1600036621094,
+      "end": 2713.6399993896484,
+      "text": "No, but I think the literal sense matters here."
+    },
+    {
+      "start": 2713.6399993896484,
+      "end": 2714.879997253418,
+      "text": "That's what you're focused on?"
+    },
+    {
+      "start": 2714.879997253418,
+      "end": 2715.5199966430664,
+      "text": "I think so."
+    },
+    {
+      "start": 2715.5199966430664,
+      "end": 2717.4400024414062,
+      "text": "OK, just tell me where you're going with it."
+    },
+    {
+      "start": 2720.5599975585938,
+      "end": 2723.0400009155273,
+      "text": "I just don't think that's really what I"
+    },
+    {
+      "start": 2723.0400009155273,
+      "end": 2725,
+      "text": "think of when I think of can."
+    },
+    {
+      "start": 2725,
+      "end": 2729.3600006103516,
+      "text": "Like, I think that's a good reason not to do something."
+    },
+    {
+      "start": 2729.3600006103516,
+      "end": 2730.400001525879,
+      "text": "What?"
+    },
+    {
+      "start": 2730.400001525879,
+      "end": 2732.6399993896484,
+      "text": "I think it's an OK reason not to do something,"
+    },
+    {
+      "start": 2732.680000305176,
+      "end": 2736.319999694824,
+      "text": "because in that case, then, we should all own guns,"
+    },
+    {
+      "start": 2736.319999694824,
+      "end": 2737.4400024414062,
+      "text": "because we can."
+    },
+    {
+      "start": 2737.4400024414062,
+      "end": 2739.279998779297,
+      "text": "And because other people can, and we can,"
+    },
+    {
+      "start": 2739.279998779297,
+      "end": 2742.0400009155273,
+      "text": "then we're all at risk, because other people can't."
+    },
+    {
+      "start": 2742.0400009155273,
+      "end": 2743.7600021362305,
+      "text": "No, but you can."
+    },
+    {
+      "start": 2743.7600021362305,
+      "end": 2744.279998779297,
+      "text": "What?"
+    },
+    {
+      "start": 2744.279998779297,
+      "end": 2746.4800033569336,
+      "text": "But you can."
+    },
+    {
+      "start": 2746.4800033569336,
+      "end": 2747.6399993896484,
+      "text": "Everyone can."
+    },
+    {
+      "start": 2747.6399993896484,
+      "end": 2748.4400024414062,
+      "text": "Well."
+    },
+    {
+      "start": 2748.4400024414062,
+      "end": 2752,
+      "text": "Well, everybody who's legally able to own guns."
+    },
+    {
+      "start": 2752,
+      "end": 2752.8399963378906,
+      "text": "Can own guns."
+    },
+    {
+      "start": 2752.8399963378906,
+      "end": 2753.759994506836,
+      "text": "Exactly."
+    },
+    {
+      "start": 2753.759994506836,
+      "end": 2754.8800048828125,
+      "text": "But that's what I'm saying."
+    },
+    {
+      "start": 2754.8800048828125,
+      "end": 2756.279998779297,
+      "text": "Then we should all."
+    },
+    {
+      "start": 2756.279998779297,
+      "end": 2759.6000061035156,
+      "text": "Because it's a security risk if other people do and we don't."
+    },
+    {
+      "start": 2759.6000061035156,
+      "end": 2761.960006713867,
+      "text": "Sure, but it's that idea."
+    },
+    {
+      "start": 2761.960006713867,
+      "end": 2763.6799926757812,
+      "text": "The point is that I refuse to own a gun,"
+    },
+    {
+      "start": 2763.6799926757812,
+      "end": 2765,
+      "text": "because I think it's stupid."
+    },
+    {
+      "start": 2765,
+      "end": 2765.759994506836,
+      "text": "Sure."
+    },
+    {
+      "start": 2765.759994506836,
+      "end": 2768.6399993896484,
+      "text": "So let's say you have someone that"
+    },
+    {
+      "start": 2768.6399993896484,
+      "end": 2772.279998779297,
+      "text": "uses AI for their research, and someone who says,"
+    },
+    {
+      "start": 2772.279998779297,
+      "end": 2773.199996948242,
+      "text": "no, I'm not going to."
+    },
+    {
+      "start": 2773.199996948242,
+      "end": 2776.4400024414062,
+      "text": "The philosophy major, who says, I'm not going to use AI."
+    },
+    {
+      "start": 2776.4400024414062,
+      "end": 2778.520004272461,
+      "text": "Well, OK."
+    },
+    {
+      "start": 2778.520004272461,
+      "end": 2780.960006713867,
+      "text": "Is it merited?"
+    },
+    {
+      "start": 2780.960006713867,
+      "end": 2782.960006713867,
+      "text": "Is it merited for, sorry."
+    },
+    {
+      "start": 2782.960006713867,
+      "end": 2786.960006713867,
+      "text": "But does it matter if the other can or can't?"
+    },
+    {
+      "start": 2786.960006713867,
+      "end": 2789.800003051758,
+      "text": "You can also get a tutor."
+    },
+    {
+      "start": 2789.800003051758,
+      "end": 2790.4400024414062,
+      "text": "Yes."
+    },
+    {
+      "start": 2790.4400024414062,
+      "end": 2792.3600006103516,
+      "text": "You just choose not to every day."
+    },
+    {
+      "start": 2792.3600006103516,
+      "end": 2792.8800048828125,
+      "text": "Yes."
+    },
+    {
+      "start": 2792.8800048828125,
+      "end": 2794.759994506836,
+      "text": "You make an active choice every second of your life"
+    },
+    {
+      "start": 2794.759994506836,
+      "end": 2795.479995727539,
+      "text": "not to get a tutor."
+    },
+    {
+      "start": 2795.479995727539,
+      "end": 2795.720001220703,
+      "text": "And then you."
+    },
+    {
+      "start": 2795.720001220703,
+      "end": 2796.4400024414062,
+      "text": "Sorry."
+    },
+    {
+      "start": 2796.4400024414062,
+      "end": 2797.520004272461,
+      "text": "If you complain about your grades"
+    },
+    {
+      "start": 2797.520004272461,
+      "end": 2798.8800048828125,
+      "text": "and you don't have a tutor, then this"
+    },
+    {
+      "start": 2798.8800048828125,
+      "end": 2800.6799926757812,
+      "text": "goes to everybody who's ever complained about their grade"
+    },
+    {
+      "start": 2800.6799926757812,
+      "end": 2801.6799926757812,
+      "text": "and doesn't have a tutor."
+    },
+    {
+      "start": 2801.6799926757812,
+      "end": 2802.8399963378906,
+      "text": "So most of the population."
+    },
+    {
+      "start": 2802.8399963378906,
+      "end": 2803.6399993896484,
+      "text": "That's a good point."
+    },
+    {
+      "start": 2803.6399993896484,
+      "end": 2805.240005493164,
+      "text": "They make an active choice every second"
+    },
+    {
+      "start": 2805.240005493164,
+      "end": 2808.1600036621094,
+      "text": "not to make their grades better."
+    },
+    {
+      "start": 2808.1600036621094,
+      "end": 2809.3600006103516,
+      "text": "Right?"
+    },
+    {
+      "start": 2809.3600006103516,
+      "end": 2811.3600006103516,
+      "text": "That's a really silly argument."
+    },
+    {
+      "start": 2811.3600006103516,
+      "end": 2812,
+      "text": "Maybe."
+    },
+    {
+      "start": 2812,
+      "end": 2812.759994506836,
+      "text": "Right."
+    },
+    {
+      "start": 2812.759994506836,
+      "end": 2814.6399993896484,
+      "text": "It's not because you can do something."
+    },
+    {
+      "start": 2814.6399993896484,
+      "end": 2815.3200073242188,
+      "text": "I actually think."
+    },
+    {
+      "start": 2815.3200073242188,
+      "end": 2817.6000061035156,
+      "text": "That the people who don't do that thing are at fault."
+    },
+    {
+      "start": 2817.6000061035156,
+      "end": 2818.3999938964844,
+      "text": "Sorry, say that again."
+    },
+    {
+      "start": 2818.3999938964844,
+      "end": 2820.039993286133,
+      "text": "It is not because you can do something"
+    },
+    {
+      "start": 2820.039993286133,
+      "end": 2822.3200073242188,
+      "text": "that the people that choose not to are at fault."
+    },
+    {
+      "start": 2822.3200073242188,
+      "end": 2823.0800018310547,
+      "text": "That's true."
+    },
+    {
+      "start": 2823.0800018310547,
+      "end": 2823.9199981689453,
+      "text": "I agree."
+    },
+    {
+      "start": 2823.9199981689453,
+      "end": 2824.4400024414062,
+      "text": "I agree."
+    },
+    {
+      "start": 2824.4400024414062,
+      "end": 2825.4400024414062,
+      "text": "Sorry, what's merited?"
+    },
+    {
+      "start": 2825.4400024414062,
+      "end": 2826.199996948242,
+      "text": "Wait, wait, wait."
+    },
+    {
+      "start": 2826.199996948242,
+      "end": 2826.6799926757812,
+      "text": "Sorry."
+    },
+    {
+      "start": 2826.6799926757812,
+      "end": 2828.199996948242,
+      "text": "What was our initial question?"
+    },
+    {
+      "start": 2828.199996948242,
+      "end": 2832.3200073242188,
+      "text": "Like, when you have a tutor and you have better grades."
+    },
+    {
+      "start": 2832.3200073242188,
+      "end": 2833.6799926757812,
+      "text": "Yeah, that's right."
+    },
+    {
+      "start": 2833.6799926757812,
+      "end": 2835.8800048828125,
+      "text": "When you, like, that is."
+    },
+    {
+      "start": 2835.8800048828125,
+      "end": 2837.039993286133,
+      "text": "When you don't have a tutor."
+    },
+    {
+      "start": 2837.039993286133,
+      "end": 2837.5599975585938,
+      "text": "Right."
+    },
+    {
+      "start": 2837.5599975585938,
+      "end": 2839.6399993896484,
+      "text": "Or like, if you have mental health disabilities."
+    },
+    {
+      "start": 2839.6399993896484,
+      "end": 2842.6399993896484,
+      "text": "Like, the disadvantage slash advantage that you have"
+    },
+    {
+      "start": 2842.6399993896484,
+      "end": 2846.039993286133,
+      "text": "is not, you didn't, nothing."
+    },
+    {
+      "start": 2846.039993286133,
+      "end": 2847.3600006103516,
+      "text": "No, it's that you had the tutor."
+    },
+    {
+      "start": 2847.3600006103516,
+      "end": 2852.4400024414062,
+      "text": "You never did any action that merited you to deserve"
+    },
+    {
+      "start": 2852.4400024414062,
+      "end": 2855.800003051758,
+      "text": "that help or that hurt, right?"
+    },
+    {
+      "start": 2855.800003051758,
+      "end": 2858.0800018310547,
+      "text": "It came to you because of external means."
+    },
+    {
+      "start": 2858.0800018310547,
+      "end": 2859.4400024414062,
+      "text": "One of which is money."
+    },
+    {
+      "start": 2859.4400024414062,
+      "end": 2862.199996948242,
+      "text": "The other of which is just probably genetics"
+    },
+    {
+      "start": 2862.199996948242,
+      "end": 2865.9199981689453,
+      "text": "and unlucky, whatever, whatever, whatever."
+    },
+    {
+      "start": 2865.9199981689453,
+      "end": 2866.6000061035156,
+      "text": "My point is that."
+    },
+    {
+      "start": 2866.6000061035156,
+      "end": 2868.520004272461,
+      "text": "In terms of the people who don't want to do it?"
+    },
+    {
+      "start": 2868.520004272461,
+      "end": 2870.3999938964844,
+      "text": "No, in terms of the people who have mental health problems."
+    },
+    {
+      "start": 2870.3999938964844,
+      "end": 2871.1600036621094,
+      "text": "OK, OK."
+    },
+    {
+      "start": 2871.1600036621094,
+      "end": 2873.3600006103516,
+      "text": "And who experience a disadvantage in that sense."
+    },
+    {
+      "start": 2873.3600006103516,
+      "end": 2873.8399963378906,
+      "text": "OK."
+    },
+    {
+      "start": 2873.8399963378906,
+      "end": 2879.1600036621094,
+      "text": "And so because of that, like, they still present,"
+    },
+    {
+      "start": 2879.1600036621094,
+      "end": 2881.6400146484375,
+      "text": "they still are evaluated by the exact same criteria"
+    },
+    {
+      "start": 2881.6400146484375,
+      "end": 2882.6000061035156,
+      "text": "as everybody else."
+    },
+    {
+      "start": 2885.6000061035156,
+      "end": 2886.8399963378906,
+      "text": "OK, but that's different."
+    },
+    {
+      "start": 2886.8399963378906,
+      "end": 2889.480010986328,
+      "text": "Because I think, I actually think this is different."
+    },
+    {
+      "start": 2889.480010986328,
+      "end": 2891.7999877929688,
+      "text": "Because I think they're evaluated differently"
+    },
+    {
+      "start": 2891.7999877929688,
+      "end": 2893.3599853515625,
+      "text": "because they precisely."
+    },
+    {
+      "start": 2893.3599853515625,
+      "end": 2894.760009765625,
+      "text": "They're not evaluated differently."
+    },
+    {
+      "start": 2894.760009765625,
+      "end": 2895.6000061035156,
+      "text": "Oh, they're not?"
+    },
+    {
+      "start": 2895.6000061035156,
+      "end": 2897.3999938964844,
+      "text": "That's the point."
+    },
+    {
+      "start": 2897.3999938964844,
+      "end": 2899.0799865722656,
+      "text": "A guy with a tutor is evaluated the same"
+    },
+    {
+      "start": 2899.0799865722656,
+      "end": 2900.3599853515625,
+      "text": "as a guy without a tutor."
+    },
+    {
+      "start": 2900.3599853515625,
+      "end": 2901.1199951171875,
+      "text": "OK, that's a good point."
+    },
+    {
+      "start": 2901.1199951171875,
+      "end": 2901.5599975585938,
+      "text": "Right."
+    },
+    {
+      "start": 2901.5599975585938,
+      "end": 2902.040008544922,
+      "text": "That's a good point."
+    },
+    {
+      "start": 2902.040008544922,
+      "end": 2902.959991455078,
+      "text": "So his advantage."
+    },
+    {
+      "start": 2902.959991455078,
+      "end": 2903.7999877929688,
+      "text": "Why?"
+    },
+    {
+      "start": 2904.6000061035156,
+      "end": 2907.239990234375,
+      "text": "Because we all show up to the test room."
+    },
+    {
+      "start": 2907.239990234375,
+      "end": 2910.3999938964844,
+      "text": "Like, that's kind of the name of the game."
+    },
+    {
+      "start": 2910.3999938964844,
+      "end": 2910.9200134277344,
+      "text": "Yeah."
+    },
+    {
+      "start": 2916.2000122070312,
+      "end": 2917.9200134277344,
+      "text": "Yeah, I mean, yeah."
+    },
+    {
+      "start": 2917.9200134277344,
+      "end": 2919.239990234375,
+      "text": "It's true."
+    },
+    {
+      "start": 2919.239990234375,
+      "end": 2920.040008544922,
+      "text": "No, I know it's true."
+    },
+    {
+      "start": 2920.040008544922,
+      "end": 2923.3200073242188,
+      "text": "I know it's obvious, but no, I feel like."
+    },
+    {
+      "start": 2923.3200073242188,
+      "end": 2924.2000122070312,
+      "text": "OK, yeah, sorry, go."
+    },
+    {
+      "start": 2924.2000122070312,
+      "end": 2925.1199951171875,
+      "text": "Yeah, I mean."
+    },
+    {
+      "start": 2928.040008544922,
+      "end": 2929.6400146484375,
+      "text": "I don't like."
+    },
+    {
+      "start": 2929.6400146484375,
+      "end": 2930.6000061035156,
+      "text": "See, but this is the thing."
+    },
+    {
+      "start": 2930.6000061035156,
+      "end": 2931.480010986328,
+      "text": "OK, yeah, yeah."
+    },
+    {
+      "start": 2931.480010986328,
+      "end": 2933.8399963378906,
+      "text": "The why is, of course, everyone does the test,"
+    },
+    {
+      "start": 2933.8399963378906,
+      "end": 2936.519989013672,
+      "text": "but why is it that you put everyone"
+    },
+    {
+      "start": 2936.519989013672,
+      "end": 2938,
+      "text": "under the same umbrella?"
+    },
+    {
+      "start": 2938,
+      "end": 2939.959991455078,
+      "text": "No, more of an abstract question."
+    },
+    {
+      "start": 2939.959991455078,
+      "end": 2941,
+      "text": "How would you not?"
+    },
+    {
+      "start": 2945.239990234375,
+      "end": 2946.239990234375,
+      "text": "That's some."
+    },
+    {
+      "start": 2947.9200134277344,
+      "end": 2949.3599853515625,
+      "text": "OK, this is getting intense."
+    },
+    {
+      "start": 2951.8399963378906,
+      "end": 2955.040008544922,
+      "text": "Tell me what criteria you would use to adjust"
+    },
+    {
+      "start": 2955.040008544922,
+      "end": 2956.720001220703,
+      "text": "and who would decide?"
+    },
+    {
+      "start": 2956.720001220703,
+      "end": 2957.239990234375,
+      "text": "Yeah, that's right."
+    },
+    {
+      "start": 2957.239990234375,
+      "end": 2957.6000061035156,
+      "text": "That's right."
+    },
+    {
+      "start": 2957.6000061035156,
+      "end": 2958.760009765625,
+      "text": "That's right."
+    },
+    {
+      "start": 2958.760009765625,
+      "end": 2960.279998779297,
+      "text": "OK, good point."
+    },
+    {
+      "start": 2960.279998779297,
+      "end": 2961.6000061035156,
+      "text": "OK, good point."
+    },
+    {
+      "start": 2961.6000061035156,
+      "end": 2963,
+      "text": "OK, OK, OK, that's true."
+    },
+    {
+      "start": 2963,
+      "end": 2965.2000122070312,
+      "text": "Huh, I actually haven't thought about this,"
+    },
+    {
+      "start": 2965.2000122070312,
+      "end": 2967.7999877929688,
+      "text": "where you do put people under the same umbrella"
+    },
+    {
+      "start": 2967.7999877929688,
+      "end": 2969.6000061035156,
+      "text": "because you don't want to give."
+    },
+    {
+      "start": 2969.6000061035156,
+      "end": 2972,
+      "text": "It's impossible to make a fair umbrella."
+    },
+    {
+      "start": 2972,
+      "end": 2974.8800048828125,
+      "text": "And who says who gets to decide what fair means?"
+    },
+    {
+      "start": 2974.8800048828125,
+      "end": 2975.3599853515625,
+      "text": "That's right."
+    },
+    {
+      "start": 2975.3599853515625,
+      "end": 2975.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 2975.8399963378906,
+      "end": 2976.3200073242188,
+      "text": "That's right."
+    },
+    {
+      "start": 2976.3200073242188,
+      "end": 2977.6400146484375,
+      "text": "You're never going to make everyone happy."
+    },
+    {
+      "start": 2977.6400146484375,
+      "end": 2978.3999938964844,
+      "text": "So you're just going to put."
+    },
+    {
+      "start": 2978.3999938964844,
+      "end": 2978.7999877929688,
+      "text": "Yeah."
+    },
+    {
+      "start": 2978.7999877929688,
+      "end": 2980.8800048828125,
+      "text": "For example, like there are computer science classes"
+    },
+    {
+      "start": 2980.8800048828125,
+      "end": 2985,
+      "text": "that people from plenty of different majors have to take"
+    },
+    {
+      "start": 2985,
+      "end": 2988.6400146484375,
+      "text": "and also that all the computer science majors have to take."
+    },
+    {
+      "start": 2988.6400146484375,
+      "end": 2989.9200134277344,
+      "text": "It's the same class."
+    },
+    {
+      "start": 2990.040008544922,
+      "end": 2991.959991455078,
+      "text": "And a lot of the computer science majors"
+    },
+    {
+      "start": 2991.959991455078,
+      "end": 2994.4400024414062,
+      "text": "come in with a lot of comp sci experience."
+    },
+    {
+      "start": 2994.4400024414062,
+      "end": 2996.1600036621094,
+      "text": "And so they do really well in the class,"
+    },
+    {
+      "start": 2996.1600036621094,
+      "end": 2998.6799926757812,
+      "text": "whereas other people are barely scraping by."
+    },
+    {
+      "start": 2998.6799926757812,
+      "end": 3000.720001220703,
+      "text": "And the teacher right now for that class,"
+    },
+    {
+      "start": 3000.720001220703,
+      "end": 3003.6000061035156,
+      "text": "after the midterm, goes, hey, our average is really good."
+    },
+    {
+      "start": 3003.6000061035156,
+      "end": 3005.3200073242188,
+      "text": "I must have done a good job teaching."
+    },
+    {
+      "start": 3005.3200073242188,
+      "end": 3007.1199951171875,
+      "text": "This actually has happened this semester."
+    },
+    {
+      "start": 3010.1600036621094,
+      "end": 3013.0799865722656,
+      "text": "And what she's not realizing, the teacher,"
+    },
+    {
+      "start": 3013.0799865722656,
+      "end": 3014.480010986328,
+      "text": "is that there are a bunch of kids"
+    },
+    {
+      "start": 3014.480010986328,
+      "end": 3016.4400024414062,
+      "text": "who already had learned this years ago."
+    },
+    {
+      "start": 3016.4400024414062,
+      "end": 3016.959991455078,
+      "text": "That's right."
+    },
+    {
+      "start": 3016.959991455078,
+      "end": 3017.4400024414062,
+      "text": "Right?"
+    },
+    {
+      "start": 3017.4400024414062,
+      "end": 3017.959991455078,
+      "text": "That's right."
+    },
+    {
+      "start": 3017.959991455078,
+      "end": 3019.8800048828125,
+      "text": "And all the other kids are scraping by."
+    },
+    {
+      "start": 3019.8800048828125,
+      "end": 3021.519989013672,
+      "text": "And she's like, oh, wow."
+    },
+    {
+      "start": 3021.519989013672,
+      "end": 3022.2000122070312,
+      "text": "Bounces out."
+    },
+    {
+      "start": 3022.2000122070312,
+      "end": 3023.1199951171875,
+      "text": "Yeah."
+    },
+    {
+      "start": 3023.1199951171875,
+      "end": 3024.8399963378906,
+      "text": "But that's not how it."
+    },
+    {
+      "start": 3024.8399963378906,
+      "end": 3026.6000061035156,
+      "text": "Obviously, that's not fair."
+    },
+    {
+      "start": 3026.6000061035156,
+      "end": 3030.3200073242188,
+      "text": "What she's realizing is that she can ignore all the kids who"
+    },
+    {
+      "start": 3030.3200073242188,
+      "end": 3033.239990234375,
+      "text": "already know stuff, which is a large proportion of the class."
+    },
+    {
+      "start": 3033.239990234375,
+      "end": 3035.7999877929688,
+      "text": "She should be, to evaluate how well she's teaching,"
+    },
+    {
+      "start": 3035.7999877929688,
+      "end": 3039.6400146484375,
+      "text": "she should focus on the kids who are learning from her."
+    },
+    {
+      "start": 3039.6400146484375,
+      "end": 3040.2000122070312,
+      "text": "That's right."
+    },
+    {
+      "start": 3040.2000122070312,
+      "end": 3041.0799865722656,
+      "text": "Right."
+    },
+    {
+      "start": 3041.0799865722656,
+      "end": 3045.239990234375,
+      "text": "So that's kind of my point, is that it's OK still for them"
+    },
+    {
+      "start": 3045.239990234375,
+      "end": 3047.480010986328,
+      "text": "to be evaluated on the same curve."
+    },
+    {
+      "start": 3047.480010986328,
+      "end": 3049.0799865722656,
+      "text": "We should just all be aware of that"
+    },
+    {
+      "start": 3049.0799865722656,
+      "end": 3052,
+      "text": "and discard them if we're evaluating."
+    },
+    {
+      "start": 3052,
+      "end": 3056.519989013672,
+      "text": "Like, the test, if you say the test should be on a bell curve"
+    },
+    {
+      "start": 3056.519989013672,
+      "end": 3058.3200073242188,
+      "text": "because the average was really low."
+    },
+    {
+      "start": 3058.3200073242188,
+      "end": 3059.519989013672,
+      "text": "Which is crazy."
+    },
+    {
+      "start": 3059.519989013672,
+      "end": 3060.2000122070312,
+      "text": "What?"
+    },
+    {
+      "start": 3060.2000122070312,
+      "end": 3060.720001220703,
+      "text": "What's crazy?"
+    },
+    {
+      "start": 3060.720001220703,
+      "end": 3061.6799926757812,
+      "text": "The bell curving."
+    },
+    {
+      "start": 3061.6799926757812,
+      "end": 3062.760009765625,
+      "text": "What's crazy about it?"
+    },
+    {
+      "start": 3062.760009765625,
+      "end": 3066.7999877929688,
+      "text": "No, like the fact that these don't certain,"
+    },
+    {
+      "start": 3066.7999877929688,
+      "end": 3068.7999877929688,
+      "text": "don't business professors have to match a curve"
+    },
+    {
+      "start": 3068.7999877929688,
+      "end": 3070.760009765625,
+      "text": "like every class?"
+    },
+    {
+      "start": 3070.760009765625,
+      "end": 3071.4400024414062,
+      "text": "I don't know."
+    },
+    {
+      "start": 3071.4400024414062,
+      "end": 3072.959991455078,
+      "text": "I think it's one of the departments"
+    },
+    {
+      "start": 3072.959991455078,
+      "end": 3074.519989013672,
+      "text": "where they actually."
+    },
+    {
+      "start": 3074.519989013672,
+      "end": 3077.8800048828125,
+      "text": "What's wrong with that?"
+    },
+    {
+      "start": 3077.8800048828125,
+      "end": 3082.1199951171875,
+      "text": "I guess nothing's wrong with it, but if they bump you up,"
+    },
+    {
+      "start": 3082.1199951171875,
+      "end": 3084,
+      "text": "because who's going to complain about that?"
+    },
+    {
+      "start": 3084,
+      "end": 3090.6400146484375,
+      "text": "But what's wrong about that is that for, let's say it's good."
+    },
+    {
+      "start": 3090.6400146484375,
+      "end": 3092.0799865722656,
+      "text": "So this is the bell curve."
+    },
+    {
+      "start": 3092.0799865722656,
+      "end": 3096.0799865722656,
+      "text": "It's good for the first half of the bell curve."
+    },
+    {
+      "start": 3096.0799865722656,
+      "end": 3098.0799865722656,
+      "text": "But it's bad for the last half of the bell curve"
+    },
+    {
+      "start": 3098.0799865722656,
+      "end": 3101.3200073242188,
+      "text": "because that only implies that if you're like only,"
+    },
+    {
+      "start": 3101.3200073242188,
+      "end": 3103.3200073242188,
+      "text": "like what is it, only a certain amount of people"
+    },
+    {
+      "start": 3103.3200073242188,
+      "end": 3104.5599975585938,
+      "text": "get the highest mark?"
+    },
+    {
+      "start": 3104.5599975585938,
+      "end": 3109.6000061035156,
+      "text": "When if more people deservedly got the high mark,"
+    },
+    {
+      "start": 3109.6000061035156,
+      "end": 3112,
+      "text": "they somehow have to be bumped down or something."
+    },
+    {
+      "start": 3112,
+      "end": 3112.9200134277344,
+      "text": "Or they do something."
+    },
+    {
+      "start": 3112.9200134277344,
+      "end": 3113.6400146484375,
+      "text": "I'm not sure."
+    },
+    {
+      "start": 3113.6400146484375,
+      "end": 3114.6799926757812,
+      "text": "I get you."
+    },
+    {
+      "start": 3114.6799926757812,
+      "end": 3116.0799865722656,
+      "text": "I mean, I think different teachers"
+    },
+    {
+      "start": 3116.0799865722656,
+      "end": 3118,
+      "text": "have it in different ways."
+    },
+    {
+      "start": 3118,
+      "end": 3118.720001220703,
+      "text": "OK."
+    },
+    {
+      "start": 3118.720001220703,
+      "end": 3121.519989013672,
+      "text": "Three approaches I've heard is that one."
+    },
+    {
+      "start": 3121.519989013672,
+      "end": 3124.519989013672,
+      "text": "The second one is that, for example, the top kids"
+    },
+    {
+      "start": 3124.519989013672,
+      "end": 3127.6400146484375,
+      "text": "would just get zero added or removed."
+    },
+    {
+      "start": 3127.6400146484375,
+      "end": 3129.8399963378906,
+      "text": "And so nobody can lose, right?"
+    },
+    {
+      "start": 3129.8399963378906,
+      "end": 3130.959991455078,
+      "text": "Only people can gain."
+    },
+    {
+      "start": 3130.959991455078,
+      "end": 3133.2000122070312,
+      "text": "So you're kind of just moving everybody in the positive"
+    },
+    {
+      "start": 3133.239990234375,
+      "end": 3133.760009765625,
+      "text": "direction."
+    },
+    {
+      "start": 3133.760009765625,
+      "end": 3134.239990234375,
+      "text": "Oh, I see."
+    },
+    {
+      "start": 3134.239990234375,
+      "end": 3134.760009765625,
+      "text": "Oh, OK."
+    },
+    {
+      "start": 3134.760009765625,
+      "end": 3138.3200073242188,
+      "text": "The third one is, for example, if your top student got a 99,"
+    },
+    {
+      "start": 3138.3200073242188,
+      "end": 3141,
+      "text": "then you would bump everybody up by one."
+    },
+    {
+      "start": 3141,
+      "end": 3142.4400024414062,
+      "text": "If your top student got a 95, you"
+    },
+    {
+      "start": 3142.4400024414062,
+      "end": 3145.280029296875,
+      "text": "would bump everybody up by five, right?"
+    },
+    {
+      "start": 3145.280029296875,
+      "end": 3147.7999877929688,
+      "text": "So it's the distance from the top student to 100."
+    },
+    {
+      "start": 3147.7999877929688,
+      "end": 3148.760009765625,
+      "text": "Oh, that makes it cool."
+    },
+    {
+      "start": 3148.760009765625,
+      "end": 3150.760009765625,
+      "text": "It's the same amount that everybody gets."
+    },
+    {
+      "start": 3150.760009765625,
+      "end": 3152.5999755859375,
+      "text": "I like that too."
+    },
+    {
+      "start": 3152.5999755859375,
+      "end": 3155.47998046875,
+      "text": "Right, yeah, because now if you get 80, right?"
+    },
+    {
+      "start": 3155.47998046875,
+      "end": 3158.3599853515625,
+      "text": "Someone gets an 80 and someone else gets a 40, well then"
+    },
+    {
+      "start": 3158.3599853515625,
+      "end": 3161.9199829101562,
+      "text": "If 80 is the highest grade, then everybody gets 20, right?"
+    },
+    {
+      "start": 3161.9199829101562,
+      "end": 3162.9199829101562,
+      "text": "And somebody gets a 100."
+    },
+    {
+      "start": 3163.8800048828125,
+      "end": 3164.8400268554688,
+      "text": "Oh, wait, wait, wait."
+    },
+    {
+      "start": 3164.8400268554688,
+      "end": 3168.3599853515625,
+      "text": "I get really frustrated when nobody gets a 100."
+    },
+    {
+      "start": 3168.3599853515625,
+      "end": 3172.9600219726562,
+      "text": "Like, OK, I understand."
+    },
+    {
+      "start": 3172.9600219726562,
+      "end": 3178.280029296875,
+      "text": "I guess what I'm saying is, I like"
+    },
+    {
+      "start": 3178.280029296875,
+      "end": 3182.4400024414062,
+      "text": "that more than one person or a very few select amount of"
+    },
+    {
+      "start": 3182.4400024414062,
+      "end": 3184.9600219726562,
+      "text": "people should be able to get the highest grade."
+    },
+    {
+      "start": 3184.9600219726562,
+      "end": 3187.4000244140625,
+      "text": "I like that if people deserve it, they get the highest grade."
+    },
+    {
+      "start": 3187.4000244140625,
+      "end": 3192.280029296875,
+      "text": "The problem is, we're redefining what deservedly means here."
+    },
+    {
+      "start": 3192.280029296875,
+      "end": 3196.5999755859375,
+      "text": "Because deserve, based on what?"
+    },
+    {
+      "start": 3196.5999755859375,
+      "end": 3198.47998046875,
+      "text": "Based on how much work you put in?"
+    },
+    {
+      "start": 3198.47998046875,
+      "end": 3200,
+      "text": "Based on whatever, whatever, whatever."
+    },
+    {
+      "start": 3200,
+      "end": 3202.2000122070312,
+      "text": "Then I give you the idea that we all"
+    },
+    {
+      "start": 3202.2000122070312,
+      "end": 3203.719970703125,
+      "text": "came from different starting points, right?"
+    },
+    {
+      "start": 3203.719970703125,
+      "end": 3205.8800048828125,
+      "text": "We didn't have access to the same education."
+    },
+    {
+      "start": 3205.8800048828125,
+      "end": 3209.1199951171875,
+      "text": "We don't have access to the same financial access."
+    },
+    {
+      "start": 3209.1199951171875,
+      "end": 3210.7999877929688,
+      "text": "We don't have all tutors."
+    },
+    {
+      "start": 3210.7999877929688,
+      "end": 3211.760009765625,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 3211.760009765625,
+      "end": 3216.0800170898438,
+      "text": "So deservedly getting a 100 means what now, right?"
+    },
+    {
+      "start": 3216.0800170898438,
+      "end": 3216.7999877929688,
+      "text": "That's a good point."
+    },
+    {
+      "start": 3216.7999877929688,
+      "end": 3217.4400024414062,
+      "text": "That's a good point."
+    },
+    {
+      "start": 3217.4400024414062,
+      "end": 3220.280029296875,
+      "text": "And so if we don't know what that means,"
+    },
+    {
+      "start": 3220.280029296875,
+      "end": 3224.4400024414062,
+      "text": "then how can you say that the five kids who got the 100"
+    },
+    {
+      "start": 3224.4400024414062,
+      "end": 3225.719970703125,
+      "text": "deserved it?"
+    },
+    {
+      "start": 3225.719970703125,
+      "end": 3229.0399780273438,
+      "text": "And what if there's a kid who got a 95 who worked so much"
+    },
+    {
+      "start": 3229.0399780273438,
+      "end": 3233.0399780273438,
+      "text": "harder than those two, doesn't have money to access a tutor,"
+    },
+    {
+      "start": 3233.0399780273438,
+      "end": 3235.0800170898438,
+      "text": "and went to every other free resource"
+    },
+    {
+      "start": 3235.0800170898438,
+      "end": 3237.4000244140625,
+      "text": "that the school gave them, except that the kids who"
+    },
+    {
+      "start": 3237.4000244140625,
+      "end": 3240.2000122070312,
+      "text": "got the 100 just had access to tutors, right?"
+    },
+    {
+      "start": 3240.2000122070312,
+      "end": 3242.3599853515625,
+      "text": "Which one deserved it?"
+    },
+    {
+      "start": 3242.3599853515625,
+      "end": 3245.3200073242188,
+      "text": "And how could you possibly evaluate that as a teacher?"
+    },
+    {
+      "start": 3245.3200073242188,
+      "end": 3247.6799926757812,
+      "text": "The answer, I don't think you can."
+    },
+    {
+      "start": 3247.760009765625,
+      "end": 3250.3599853515625,
+      "text": "And so the bell curve kind of works to stabilize these things."
+    },
+    {
+      "start": 3250.3599853515625,
+      "end": 3251.239990234375,
+      "text": "OK, OK, fine."
+    },
+    {
+      "start": 3251.239990234375,
+      "end": 3254.0800170898438,
+      "text": "And so people win less and people lose less."
+    },
+    {
+      "start": 3254.0800170898438,
+      "end": 3254.6400146484375,
+      "text": "That's right."
+    },
+    {
+      "start": 3254.6400146484375,
+      "end": 3255.0399780273438,
+      "text": "That's right."
+    },
+    {
+      "start": 3255.0399780273438,
+      "end": 3256.0800170898438,
+      "text": "Yeah, that's a good way to put it."
+    },
+    {
+      "start": 3256.0800170898438,
+      "end": 3257.2000122070312,
+      "text": "That's a good way to put it."
+    },
+    {
+      "start": 3257.2000122070312,
+      "end": 3259,
+      "text": "I frankly care more about that."
+    },
+    {
+      "start": 3259,
+      "end": 3259.760009765625,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 3259.760009765625,
+      "end": 3264.719970703125,
+      "text": "I care more about, I care less that the top five white rich"
+    },
+    {
+      "start": 3264.719970703125,
+      "end": 3270.0399780273438,
+      "text": "kids are getting the 100 than that the poor people who"
+    },
+    {
+      "start": 3270.0399780273438,
+      "end": 3272.2000122070312,
+      "text": "are working very hard are failing."
+    },
+    {
+      "start": 3272.2000122070312,
+      "end": 3272.9600219726562,
+      "text": "I agree with that."
+    },
+    {
+      "start": 3272.9600219726562,
+      "end": 3273.6799926757812,
+      "text": "I agree with that."
+    },
+    {
+      "start": 3273.6799926757812,
+      "end": 3276.280029296875,
+      "text": "So I'd rather bump the people up."
+    },
+    {
+      "start": 3275,
+      "end": 3279.159999847412,
+      "text": "yes it doesn't mean that we should bell curve everything all the time it just means that you"
+    },
+    {
+      "start": 3279.159999847412,
+      "end": 3284.6000003814697,
+      "text": "have a significant population that is complaining i can make a case for it yes okay we agree we"
+    },
+    {
+      "start": 3284.6000003814697,
+      "end": 3292.760000228882,
+      "text": "agree pretty solidly here yeah okay okay good um again let's go back to someone using ai yeah"
+    },
+    {
+      "start": 3293.7199993133545,
+      "end": 3300.840000152588,
+      "text": "and someone not using ai and because because they they're a philosophy major yeah um okay"
+    },
+    {
+      "start": 3300.840000152588,
+      "end": 3308.0400009155273,
+      "text": "okay it's okay so it's not on fair grounds i mean i've we let's just get rid of that yeah"
+    },
+    {
+      "start": 3308.0400009155273,
+      "end": 3313.7999992370605,
+      "text": "what's merited here wait sorry what was that phrase you said again uh deserve it no no the"
+    },
+    {
+      "start": 3313.7999992370605,
+      "end": 3323.400001525879,
+      "text": "merit it's oh yeah the people who don't do it um something like oh my god what was it"
+    },
+    {
+      "start": 3323.9599990844727,
+      "end": 3331.240001678467,
+      "text": "something like um the people yeah the people who um who don't do it aren't merited to do"
+    },
+    {
+      "start": 3331.240001678467,
+      "end": 3335.240001678467,
+      "text": "just because you can't yeah just because you can do it doesn't mean you're merited to do it"
+    },
+    {
+      "start": 3335.240001678467,
+      "end": 3341.9599990844727,
+      "text": "or something like that was it something like that anyways yeah yeah i got you yeah okay okay"
+    },
+    {
+      "start": 3341.9599990844727,
+      "end": 3348.680000305176,
+      "text": "right right right see i guess okay my first idea was well if you can't do it then you can"
+    },
+    {
+      "start": 3349.2399978637695,
+      "end": 3355.400001525879,
+      "text": "do it which i'm still not letting go of okay surprisingly okay i don't know why"
+    },
+    {
+      "start": 3355.9599990844727,
+      "end": 3362.599998474121,
+      "text": "no i why would you ever pay for a concert again if you could just sneak in well you could okay"
+    },
+    {
+      "start": 3362.599998474121,
+      "end": 3366.680000305176,
+      "text": "why would you ever pay for a concert again and why wouldn't you use that money to pay for yourself a"
+    },
+    {
+      "start": 3366.680000305176,
+      "end": 3370.3600006103516,
+      "text": "tutor so really it's morally indefensible that you don't have a tutor right now ryan"
+    },
+    {
+      "start": 3370.9199981689453,
+      "end": 3372.9199981689453,
+      "text": "whoa whoa whoa"
+    },
+    {
+      "start": 3375.1600036621094,
+      "end": 3379.5599975585938,
+      "text": "in that i can get a tutor yeah you could because you go away you could save all your concert money"
+    },
+    {
+      "start": 3379.5599975585938,
+      "end": 3384.279998779297,
+      "text": "here's our problem by by just going for free here's our problem yeah um what you can do"
+    },
+    {
+      "start": 3384.279998779297,
+      "end": 3391.800003051758,
+      "text": "doesn't correlate with moral um exactly okay that's the point so if i morally disagree with"
+    },
+    {
+      "start": 3391.800003051758,
+      "end": 3399.6399993896484,
+      "text": "the use of ai just because i can use it doesn't mean that like i should i agree right i well i"
+    },
+    {
+      "start": 3399.720001220703,
+      "end": 3404.6799926757812,
+      "text": "agree right and okay but then but then you have a but the problem is that you have a person who does"
+    },
+    {
+      "start": 3404.6799926757812,
+      "end": 3411.3200073242188,
+      "text": "okay and in relation to you is that fair or is it not fair i don't because you can't see it's not"
+    },
+    {
+      "start": 3411.3200073242188,
+      "end": 3415.5599975585938,
+      "text": "fair just based off your personal convictions i don't think it can be fair or not fair i think"
+    },
+    {
+      "start": 3415.5599975585938,
+      "end": 3421.240005493164,
+      "text": "you need more details i don't like i don't think just because okay i agree disagrees with you"
+    },
+    {
+      "start": 3421.240005493164,
+      "end": 3426.8399963378906,
+      "text": "doesn't mean that it's fair or not fair like it just is right now i agree right i agree"
+    },
+    {
+      "start": 3427.720001220703,
+      "end": 3433.800003051758,
+      "text": "okay then what are the basis for so what so what details so maybe they tell you how they use the ai"
+    },
+    {
+      "start": 3433.800003051758,
+      "end": 3440.8399963378906,
+      "text": "um they didn't use it to generate it um they used it for like fast research they use it for fast"
+    },
+    {
+      "start": 3440.8399963378906,
+      "end": 3446.039993286133,
+      "text": "research they use it to disagree with the ai a whole bunch of things yeah so they gave you details"
+    },
+    {
+      "start": 3446.039993286133,
+      "end": 3452.759994506836,
+      "text": "on how they do it yeah is that fair well i don't know you need more details why does the other"
+    },
+    {
+      "start": 3452.759994506836,
+      "end": 3457.5599975585938,
+      "text": "person not use them because the other person's a philosophy major and decides not to why"
+    },
+    {
+      "start": 3459.0800018310547,
+      "end": 3461.479995727539,
+      "text": "personal convictions why which ones"
+    },
+    {
+      "start": 3463.960006713867,
+      "end": 3470.6799926757812,
+      "text": "whatever well did they flip a coin one day and decide in 2023 and they're so head okay"
+    },
+    {
+      "start": 3470.6799926757812,
+      "end": 3474.6799926757812,
+      "text": "but but this but we're getting more abstract now and we're getting we're becoming more general in"
+    },
+    {
+      "start": 3474.6799926757812,
+      "end": 3479.240005493164,
+      "text": "that we're we're trying to what's the point like no but we're trying but what we're trying to do"
+    },
+    {
+      "start": 3479.240005493164,
+      "end": 3485.240005493164,
+      "text": "but what we're trying to do here now is well what what what's a moral what's a good um"
+    },
+    {
+      "start": 3486.3600006103516,
+      "end": 3494.3600006103516,
+      "text": "what's a good um fuck what's the word what's a good um moral idea to have right that's what we're"
+    },
+    {
+      "start": 3494.3600006103516,
+      "end": 3500.3600006103516,
+      "text": "doing but assuming but assuming that we're not yeah going up there but i but that could be"
+    },
+    {
+      "start": 3500.3600006103516,
+      "end": 3507.0800018310547,
+      "text": "interesting and if we go back down yeah person who doesn't do ai because of moral convictions yeah"
+    },
+    {
+      "start": 3508.039993286133,
+      "end": 3513,
+      "text": "or maybe or maybe it could be a reason why other people think it's not fair no because i think you"
+    },
+    {
+      "start": 3513,
+      "end": 3518.6799926757812,
+      "text": "could no wait wait we might actually have to define what we're gonna are tutors unfair should"
+    },
+    {
+      "start": 3518.6799926757812,
+      "end": 3524.6799926757812,
+      "text": "we ban tutors i wouldn't say so okay so then we can't ban ai personal conviction i don't have a"
+    },
+    {
+      "start": 3524.6799926757812,
+      "end": 3530.8399963378906,
+      "text": "tutor for example sure right yeah then does that mean that everybody who uses a tutor is unfair"
+    },
+    {
+      "start": 3530.8399963378906,
+      "end": 3534.760009765625,
+      "text": "no that would be ridiculous yeah right so you can't just decide that things are unfair because"
+    },
+    {
+      "start": 3534.9200134277344,
+      "end": 3541.5599975585938,
+      "text": "one person disagrees with it right right okay i agree okay so someone using ai for frustration"
+    },
+    {
+      "start": 3543.0799865722656,
+      "end": 3548.040008544922,
+      "text": "it's pretty much fair game and that it's well now you're making a different judgment no wait wait"
+    },
+    {
+      "start": 3548.040008544922,
+      "end": 3558.9200134277344,
+      "text": "wait wait wait someone using ai is fair game because other whoa no it it just doesn't just"
+    },
+    {
+      "start": 3558.9200134277344,
+      "end": 3563.8800048828125,
+      "text": "because it's not fair or disagree with it does not mean that it's not fair that's the only thing"
+    },
+    {
+      "start": 3563.8800048828125,
+      "end": 3575.5599975585938,
+      "text": "you can conclude so so not fair so not unfair means fair not necessarily okay you just you're"
+    },
+    {
+      "start": 3575.5599975585938,
+      "end": 3582.519989013672,
+      "text": "unable to conclude that it is not fair but you don't know how okay well wait you're able to"
+    },
+    {
+      "start": 3582.519989013672,
+      "end": 3588.4400024414062,
+      "text": "conclude that you're you're not able to go you're okay that it's not fair that's it that's the only"
+    },
+    {
+      "start": 3588.4400024414062,
+      "end": 3597.1600036621094,
+      "text": "judgment you can make you wouldn't wait you're you're not you're not able to conclude that it's"
+    },
+    {
+      "start": 3597.1600036621094,
+      "end": 3606.6000061035156,
+      "text": "not fair right nor are you able to say that it's fair it just still it just is just because one"
+    },
+    {
+      "start": 3606.6000061035156,
+      "end": 3611.8800048828125,
+      "text": "okay you know what imagine i give you i say i think we can solve this i own a gun right 25"
+    },
+    {
+      "start": 3611.8800048828125,
+      "end": 3617.239990234375,
+      "text": "people next to me own guns you don't own a gun because of personal conviction does that mean"
+    },
+    {
+      "start": 3617.239990234375,
+      "end": 3625.1600036621094,
+      "text": "it's not fair if i own a gun does that mean it's not fair so there's so it means it's no it doesn't"
+    },
+    {
+      "start": 3625.1600036621094,
+      "end": 3629.1600036621094,
+      "text": "it doesn't mean anything i don't like it doesn't it literally has no impact on whether it's fair or"
+    },
+    {
+      "start": 3629.1600036621094,
+      "end": 3635.3999938964844,
+      "text": "not if there's no additional contact it just is exactly just because one person disagrees does"
+    },
+    {
+      "start": 3635.3999938964844,
+      "end": 3639.959991455078,
+      "text": "not mean that anything is okay good or not fair right so it's not even so it's not even fair or"
+    },
+    {
+      "start": 3639.959991455078,
+      "end": 3646.040008544922,
+      "text": "not fair it just says you are but right so the person using fast ai is just it just is well no"
+    },
+    {
+      "start": 3646.040008544922,
+      "end": 3650.2000122070312,
+      "text": "that's not what i'm saying what i'm saying is the fact that one person disagrees with it does not"
+    },
+    {
+      "start": 3650.2000122070312,
+      "end": 3654.760009765625,
+      "text": "change whether it's fair or not oh fair enough we haven't decided we haven't made a moral judgment"
+    },
+    {
+      "start": 3654.760009765625,
+      "end": 3659.480010986328,
+      "text": "yet based on whether the person using it for fast research is fair or not good point what we have"
+    },
+    {
+      "start": 3659.480010986328,
+      "end": 3663.1600036621094,
+      "text": "said is that the person does okay i like this space does not change the conclusion i like this"
+    },
+    {
+      "start": 3663.1600036621094,
+      "end": 3668.519989013672,
+      "text": "space this is a good base okay good foundation you poured in the concrete good uh i'm pouring"
+    },
+    {
+      "start": 3668.519989013672,
+      "end": 3675.8800048828125,
+      "text": "in the logic for real okay well okay then then assume we ask the question is it fair or not"
+    },
+    {
+      "start": 3675.8800048828125,
+      "end": 3684.2000122070312,
+      "text": "because because i sorry not that if if it's fair or not is it merited is it because that's what"
+    },
+    {
+      "start": 3684.2000122070312,
+      "end": 3689.1600036621094,
+      "text": "you asked and then so that's a really good question to ask because because well in some"
+    },
+    {
+      "start": 3689.1600036621094,
+      "end": 3696.8399963378906,
+      "text": "ways it's not merited because you could do it all by yourself but but you know but it could be"
+    },
+    {
+      "start": 3696.8399963378906,
+      "end": 3704.1199951171875,
+      "text": "merited in that i'm you know it can be merited in that you have a lot of other things to do and"
+    },
+    {
+      "start": 3704.1199951171875,
+      "end": 3711.3999938964844,
+      "text": "you need to you need to save time here so i like this idea of details actually to see how you to"
+    },
+    {
+      "start": 3711.3999938964844,
+      "end": 3718.8399963378906,
+      "text": "see if someone yeah okay so okay i like this it's not fair nor is it fair is it merited or not well"
+    },
+    {
+      "start": 3718.8399963378906,
+      "end": 3723.3200073242188,
+      "text": "then you need details yeah i mean i don't think it's up to us to decide frankly"
+    },
+    {
+      "start": 3725.959991455078,
+      "end": 3729.959991455078,
+      "text": "do you maybe we could decide it or give an idea but why would that matter"
+    },
+    {
+      "start": 3730.6000061035156,
+      "end": 3733.959991455078,
+      "text": "it's the same thing what if we decided it was well because what if we come to the conclusion"
+    },
+    {
+      "start": 3733.959991455078,
+      "end": 3739.3999938964844,
+      "text": "that if when we debate our moral convictions if when we talk when we discuss what a good"
+    },
+    {
+      "start": 3739.3999938964844,
+      "end": 3748.040008544922,
+      "text": "moral conviction is well if when if we just let's say we discuss what good moral convictions are"
+    },
+    {
+      "start": 3748.040008544922,
+      "end": 3753.8800048828125,
+      "text": "and what bad moral convictions are they might apply back into whether that guy using ai for"
+    },
+    {
+      "start": 3753.8800048828125,
+      "end": 3760.519989013672,
+      "text": "fast research is good or bad in the in the moral sense and then hence in the merited sense"
+    },
+    {
+      "start": 3762.1199951171875,
+      "end": 3766.2000122070312,
+      "text": "so sorry i i dismissed the sorry i said we should keep going back up but you're actually"
+    },
+    {
+      "start": 3767,
+      "end": 3771.6400146484375,
+      "text": "i'm realizing now that we should have actually just discussed what a moral conviction is"
+    },
+    {
+      "start": 3771.6400146484375,
+      "end": 3777.8800048828125,
+      "text": "i think it's the way to solve it no i don't think so no why not and we'll conclude with this"
+    },
+    {
+      "start": 3777.8800048828125,
+      "end": 3784.2000122070312,
+      "text": "it's not up to us to decide whether the dude using ai is fair or not like we could but what"
+    },
+    {
+      "start": 3784.2000122070312,
+      "end": 3789.4000244140625,
+      "text": "would that do for anything it would just help us decide what we should do and that's not what we're"
+    },
+    {
+      "start": 3789.4000244140625,
+      "end": 3795.8800048828125,
+      "text": "talking about right now that's your point that's what i'm saying like actually but i want to know"
+    },
+    {
+      "start": 3795.8800048828125,
+      "end": 3802.760009765625,
+      "text": "what i should do okay no really or i guess the bigger question is on um when we decide we already"
+    },
+    {
+      "start": 3802.760009765625,
+      "end": 3806.9199829101562,
+      "text": "we talked about what you should do and we both agree that we think i we think it's okay how you"
+    },
+    {
+      "start": 3806.9199829101562,
+      "end": 3812.8400268554688,
+      "text": "use it good point yeah good point but i i think what is it we were getting at was yeah is it"
+    },
+    {
+      "start": 3812.8400268554688,
+      "end": 3823,
+      "text": "merited yeah i think merit is stupid like in general it's a stupid idea yeah yeah yeah so"
+    },
+    {
+      "start": 3823,
+      "end": 3828.6799926757812,
+      "text": "so it just is we just have to live like like i i just yeah i i don't okay you know what i think"
+    },
+    {
+      "start": 3828.6799926757812,
+      "end": 3832.760009765625,
+      "text": "i think this is i don't think it's stupid i think it's impractical i think in today's world there"
+    },
+    {
+      "start": 3832.760009765625,
+      "end": 3835.719970703125,
+      "text": "are so many things but i think we'd love to keep track but i think when you think that"
+    },
+    {
+      "start": 3836.52001953125,
+      "end": 3842.280029296875,
+      "text": "this applies to a whole bunch of other things yeah but no no but not yeah because"
+    },
+    {
+      "start": 3843.7999877929688,
+      "end": 3849.239990234375,
+      "text": "you didn't like that no i didn't like that because i don't know i don't know what are"
+    },
+    {
+      "start": 3849.239990234375,
+      "end": 3855.0800170898438,
+      "text": "you your existentialism class yeah i think it's a really play i'm not judging it okay i'm not"
+    },
+    {
+      "start": 3855.0800170898438,
+      "end": 3859.719970703125,
+      "text": "judging it but what don't you like about well because i've realized that it's like well think"
+    },
+    {
+      "start": 3859.719970703125,
+      "end": 3865.6400146484375,
+      "text": "about it and so rationally what matters what actually matters if you think rationally nothing"
+    },
+    {
+      "start": 3866.2000122070312,
+      "end": 3873.6400146484375,
+      "text": "well nothing it depends on me matters for who for you let's say what what matters what's that"
+    },
+    {
+      "start": 3873.6400146484375,
+      "end": 3880.280029296875,
+      "text": "i care about being alive rationalize it you're going to get to a point where you realize that"
+    },
+    {
+      "start": 3880.280029296875,
+      "end": 3886.760009765625,
+      "text": "the most god the most rational thing you should do is just to end your life i'm sorry i disagree"
+    },
+    {
+      "start": 3886.760009765625,
+      "end": 3890.52001953125,
+      "text": "okay right now i'm under the impression that i can help people in my life"
+    },
+    {
+      "start": 3891.9600219726562,
+      "end": 3895.239990234375,
+      "text": "therefore i should not end my life because i will not be able to help them"
+    },
+    {
+      "start": 3897.5599975585938,
+      "end": 3903.6400146484375,
+      "text": "okay this is really interesting because you have a lot of things that are okay you have a lot of"
+    },
+    {
+      "start": 3903.6400146484375,
+      "end": 3909.8800048828125,
+      "text": "things that are impractical through rationalization that other people would deem meaningful and or"
+    },
+    {
+      "start": 3909.8800048828125,
+      "end": 3914.760009765625,
+      "text": "practical but you have a tiny select few of things that you really hold dear"
+    },
+    {
+      "start": 3917.0800170898438,
+      "end": 3922.280029296875,
+      "text": "sorry to like show sorry that was just an idea i didn't mean to like but what's wrong with this"
+    },
+    {
+      "start": 3922.280029296875,
+      "end": 3928.0399780273438,
+      "text": "whole like merit is impractical thing no i don't think anything okay then why didn't you like it"
+    },
+    {
+      "start": 3930,
+      "end": 3945.039999961853,
+      "text": "Merit is impractical, right, right, right, right, well, I think just saying, something"
+    },
+    {
+      "start": 3945.039999961853,
+      "end": 3949.920000076294,
+      "text": "that is impractical, right, I think could be generalized to a whole bunch of other things,"
+    },
+    {
+      "start": 3949.920000076294,
+      "end": 3951.4799995422363,
+      "text": "like that's the issue."
+    },
+    {
+      "start": 3951.4799995422363,
+      "end": 3952.4799995422363,
+      "text": "Okay."
+    },
+    {
+      "start": 3952.4799995422363,
+      "end": 3954.680000305176,
+      "text": "Well, and impractical."
+    },
+    {
+      "start": 3954.680000305176,
+      "end": 3955.680000305176,
+      "text": "Tell me something."
+    },
+    {
+      "start": 3956,
+      "end": 3961.7999992370605,
+      "text": "Okay, well, an ideal, tell me what you think, but an ideal like, well, meritocracy, sorry,"
+    },
+    {
+      "start": 3961.7999992370605,
+      "end": 3969.759998321533,
+      "text": "merit is impractical, it's like, sure, but then through that line of reasoning, a lot"
+    },
+    {
+      "start": 3969.759998321533,
+      "end": 3972.2000007629395,
+      "text": "of other things become impractical now, too."
+    },
+    {
+      "start": 3972.2000007629395,
+      "end": 3974.319999694824,
+      "text": "There are a lot of impractical things, yeah."
+    },
+    {
+      "start": 3974.319999694824,
+      "end": 3975.319999694824,
+      "text": "Go on."
+    },
+    {
+      "start": 3975.319999694824,
+      "end": 3976.319999694824,
+      "text": "Yeah."
+    },
+    {
+      "start": 3976.319999694824,
+      "end": 3977.319999694824,
+      "text": "Go on."
+    },
+    {
+      "start": 3977.319999694824,
+      "end": 3978.319999694824,
+      "text": "Yeah."
+    },
+    {
+      "start": 3978.319999694824,
+      "end": 3979.319999694824,
+      "text": "No, no, no, I'm just thinking."
+    },
+    {
+      "start": 3979.319999694824,
+      "end": 3982.9199981689453,
+      "text": "Do you disagree that a perfect meritocracy is impractical?"
+    },
+    {
+      "start": 3982.9199981689453,
+      "end": 3983.9199981689453,
+      "text": "No."
+    },
+    {
+      "start": 3983.9199981689453,
+      "end": 3984.9199981689453,
+      "text": "Okay."
+    },
+    {
+      "start": 3985.159999847412,
+      "end": 3987.560001373291,
+      "text": "Okay, then we agree."
+    },
+    {
+      "start": 3987.560001373291,
+      "end": 3990.5200004577637,
+      "text": "You agree with everything I've said about meritocracy so far today?"
+    },
+    {
+      "start": 3990.5200004577637,
+      "end": 3991.5200004577637,
+      "text": "Yeah."
+    },
+    {
+      "start": 3991.5200004577637,
+      "end": 3992.5200004577637,
+      "text": "Yeah."
+    },
+    {
+      "start": 3992.5200004577637,
+      "end": 3993.5200004577637,
+      "text": "Yeah."
+    },
+    {
+      "start": 3993.5200004577637,
+      "end": 3995.4800033569336,
+      "text": "Because really, I haven't said anything controversial yet."
+    },
+    {
+      "start": 3995.4800033569336,
+      "end": 3996.4800033569336,
+      "text": "That's right."
+    },
+    {
+      "start": 3996.4800033569336,
+      "end": 3999.8399963378906,
+      "text": "You are just projecting what you think I think onto me."
+    },
+    {
+      "start": 3999.8399963378906,
+      "end": 4000.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 4000.8399963378906,
+      "end": 4001.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 4001.8399963378906,
+      "end": 4002.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 4002.8399963378906,
+      "end": 4003.8399963378906,
+      "text": "That's right."
+    },
+    {
+      "start": 4003.8399963378906,
+      "end": 4004.8399963378906,
+      "text": "Okay."
+    },
+    {
+      "start": 4004.8399963378906,
+      "end": 4005.8399963378906,
+      "text": "Okay, that's a good place to stop."
+    },
+    {
+      "start": 4005.8399963378906,
+      "end": 4006.8399963378906,
+      "text": "Yeah, we'll leave it there."
+    },
+    {
+      "start": 4006.8399963378906,
+      "end": 4006.8399963378906,
+      "text": ""
+    }
+  ]
+}
